@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-28T03:53:40.263229+00:00",
-  "checkedAt": "2026-11-28T03:53:40.263229+00:00",
+  "updatedAt": "2026-11-28T13:53:01.901418+00:00",
+  "checkedAt": "2026-11-28T13:53:01.901418+00:00",
   "status": "ok",
   "sources": [
     {
@@ -9,10 +9,10 @@
       "label": "Texas religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (Texas OR \"Fifth Circuit\" OR \"5th Circuit\") when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28Texas+OR+%22Fifth+Circuit%22+OR+%225th+Circuit%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-11-28T03:53:40.263229+00:00",
+      "checkedAt": "2026-11-28T13:53:01.901418+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-28T03:53:40.263229+00:00",
-      "count": 23
+      "lastSuccessAt": "2026-11-28T13:53:01.901418+00:00",
+      "count": 19
     },
     {
       "id": "national",
@@ -20,10 +20,10 @@
       "label": "United States religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (\"United States\" OR U.S. OR \"U.S. Supreme Court\" OR Congress OR federal) when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28%22United+States%22+OR+U.S.+OR+%22U.S.+Supreme+Court%22+OR+Congress+OR+federal%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-11-28T03:53:40.263229+00:00",
+      "checkedAt": "2026-11-28T13:53:01.901418+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-28T03:53:40.263229+00:00",
-      "count": 22
+      "lastSuccessAt": "2026-11-28T13:53:01.901418+00:00",
+      "count": 24
     },
     {
       "id": "cns-texas-rss",
@@ -32,9 +32,9 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2026-11-28T03:53:40.263229+00:00",
+      "checkedAt": "2026-11-28T13:53:01.901418+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-28T03:53:40.263229+00:00",
+      "lastSuccessAt": "2026-11-28T13:53:01.901418+00:00",
       "count": 0
     },
     {
@@ -44,25 +44,25 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2026-11-28T03:53:40.263229+00:00",
+      "checkedAt": "2026-11-28T13:53:01.901418+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-28T03:53:40.263229+00:00",
+      "lastSuccessAt": "2026-11-28T13:53:01.901418+00:00",
       "count": 0
     }
   ],
   "items": [
     {
-      "id": "90dbf403243d33c7",
-      "title": "Are Texas Republicans Trying to Criminalize Same-Sex Weddings?",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeXVPbFV0YmtxREJHUV9OdWtya3MwZTNOdXU0dEVrWTlkaFh1b0Z6dEx3WEZ5c2I1Y3lmSXVrNWpCQXAyZzMybzNLNFQxcFN3VGduM2JnRUhEdzVPWXYzS0I5TXByVU5pbjVXRkQ0aE5uWUhjd2RET2oySXBQMXpUelFPWWtHVXVCTWU4VmhVVWthYkxaQ1p6VXJqUQ?oc=5",
-      "publisher": "Newsweek",
-      "publishedAt": "2026-11-26T20:37:00+00:00",
+      "id": "9aa068a0d67bbbb0",
+      "title": "“Absolute religious freedom in Tamil Nadu”: Congress MP Karti Chidambaram says traditions followed without hindrance",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOc0NWaHpQdFhYMWZEY1g1S1NzQ1hVTy1fMTVqMGg1bWlNUDlfcUFnUHVNODZNcnlxNE84R1dYSllwdEIwcmN0QzdPNXhuNEhSV3Z0R01mYldhd2gxNDJYenBkVlN6U2w4bm1LaElXUkE5UmFIckRtTFdEV0dWejZQSF9sZGk2YlBwWGJsLVo3NG1hOEFrR1cyOGFpQ0t4SGxKQnRhS2Y4eHJHSFI1amw1elVRZ3hLYnNSaUQ5bEE4Y2JzWkJRdGJRQmtpZ1Z1Z0otMjJWMVNwTGdxQTEwTkFJQjFoVzN1dTRmTVl6aGtzRXNzV25YSG1KU2lDRlplQTA3WTJxZHV0MThELW1jeVlOSVhPOA?oc=5",
+      "publisher": "ANI News",
+      "publishedAt": "2026-11-28T05:38:00+00:00",
       "scopes": [
-        "Texas"
+        "National"
       ],
       "scopeVersion": 1,
       "feedIds": [
-        "texas"
+        "national"
       ]
     },
     {
@@ -92,20 +92,6 @@
       "scopeVersion": 1,
       "feedIds": [
         "national"
-      ]
-    },
-    {
-      "id": "6a357cb6df284345",
-      "title": "After blue wave, Texas Democrats plan to ‘keep the church’ out of the classroom",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVm8tbWE0Z0Y1aldsM0pFUVVXZndSbS1taDhjcVNVU3RVT1ZnYnZHN1NfQldaZHIwSjNaRFhDb3Y0c1hPTFR1dEhqUVNVblVfTG5iSHp5RGRBZHc5RUFUTXFfZUVWaVBxMUYwSzhKVDZDZG43R1hqMUl6ek84R3BxdHVLbWpqZw?oc=5",
-      "publisher": "The Forward",
-      "publishedAt": "2026-11-23T21:46:37+00:00",
-      "scopes": [
-        "Texas"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "texas"
       ]
     },
     {
@@ -193,20 +179,6 @@
       ]
     },
     {
-      "id": "61fc4cd33b8adcad",
-      "title": "Texas woman who organized Muslim-only event at taxpayer-funded waterpark sues Governor Greg Abbott for canceling event featuring modest swimwear and Halal meat",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZ0xpWUd3NFYzOXBNMlBNTkpHX1p5MkxKZ2trQm9TNGJlV25zb2F1SnpsMVpRdkY2MUw5N0c4YVBxMWZIWTQ0b1NTZXRFVHZjVm9UVC1LaS1FclFZTnAyckxicURLa08tTGZtSlU5LXh3R0Y3VG8zOEVvYVR2dXFFMExzSzJmSEoyN2tURmJ3aU5FTnlPaVhXTGVmNm56LVZhUjA0bVNHMWhXbzRUNFFrNlM5RDdLa05lMVZ6b2xXM2ExVHNhZFBaajk4cWVOcVoyMmdqbW5lTEXSAd4BQVVfeXFMTWlRWFVIUk1BclJmSjk5SnhQQkZ0UGZNaEk1WE5WX3o2X1kwb0JmMXo2dHFzNURvdXA2UVRUWUlpay1DQnVQV1pRT2c5cVMtNm84UGNZdHUySDltb3J1aEtod29MdEg1THJ4ZFJJUGpiOVByZURZejJ5WjhLWVdqSUZFSVlCeHp1elBYUGdOWnNHUUF0OVQyWW1qM2Z3M3Q3QTVGWjhKZklOQVBURWYyMW81OU5TMjhfN3VKalNDWnRPckNNbmdCa2hpSXZFdnBfVFRDYWhvZVRiYTlra3BB?oc=5",
-      "publisher": "Daily Mail",
-      "publishedAt": "2026-11-18T08:00:00+00:00",
-      "scopes": [
-        "Texas"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "texas"
-      ]
-    },
-    {
       "id": "784c2441ceecb70d",
       "title": "State Department presses Egypt to respect religious freedom as Christian convert faces possible execution",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVnE5YkNnc1JVTFIyNV9iaFVMYVFISFBkTG52UmwxMDd0am9lSkpXLXlaNTdHWmZjbHFXVWQyY0dyTDBoOEtqMTYzYzZWWHJFR2t6X0thRzhybDNkZjJ2T1NmTlRmZmZVR3hNaFkzNEJYTVl6b3dTcWtoTi1iUklYazRkaVNUTmstQ2dLd3ZzUm5jTWpSMGViNVpuZDk2a1ZQZ2RsZTZSSnZJWGlVMllvQ3A0OFVlQk52Ykp1MFktRURFcnlOdnF2UdIBzgFBVV95cUxQYnc1a2JjdHdtMTJzLWFKMDdxcFNRYmdhamhLOXdWNFVDWkpxVlpFeTNqS1BfdjRhbG9qSFJqZTY3Zi1zY2hvSy11SHBTQW95aW5hWktRM2NGTUJIQVM0WlJIS2hBU24wbTZVSHJJVzdhUGVzVzVQSHV6VUVCTDlON2ZxY0R6eGl1YkxGcldYTlJ5SzBrN3plMFpvTTE5VWVjMDNtdjd0dG11cXN0YnpLQXAzbWxlX2NpSS1SOV9aVWxsc1dnOUJDMlBJLVJvUQ?oc=5",
@@ -275,6 +247,20 @@
       "feedIds": [
         "national",
         "texas"
+      ]
+    },
+    {
+      "id": "38c22bac1e1d58fb",
+      "title": "New Religious Freedom Rankings Reveal Surprising Divide Between States Across America",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOGtkR3Z3TDY5c3dlNXhpbW9WUmQzTG9fWVF1cG9XeFRGX1BpYnBIMFdqMy1TblhvLVRxUWJDUjhwWXU5V3V1X3dJclpndGN4MUdla1pqaXdMQUdJQkUwaGVNLXJlSGZ4R2l4Q0ZndVl6dWQ2Nko1SjVxZ1RUcWEyZGRrSk1RNmNpbkFfT3NIZHkwWGFacmJsbVpNMVZpYzg?oc=5",
+      "publisher": "Yahoo",
+      "publishedAt": "2026-11-16T08:00:00+00:00",
+      "scopes": [
+        "National"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "national"
       ]
     },
     {
@@ -387,20 +373,6 @@
       "scopeVersion": 1,
       "feedIds": [
         "national"
-      ]
-    },
-    {
-      "id": "105a74c949d0d0ad",
-      "title": "Texas’ Flip to Blue Is Major Blow to Red States’ Legal Fights",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMmwxQ3lPVnFNMXR0U3VDMVpaWDB1MnF4R0huQThHSTJtSnVHYUZFOXg5UlpocTJYeHpkdDcxcUcyRTBudEFVeDlHbDBfUTEyZnZaRFliZTAtdkVpVjNQWVhRZGtPR1JrUjhPM3lwMUwzYm1CbmxmblB2R0lVR1hUUml5QTJHSjdCSjN1V3NGMEJQTm80WkVYaUxzdE9SQzJGME5F?oc=5",
-      "publisher": "Bloomberg Law News",
-      "publishedAt": "2026-11-09T08:00:00+00:00",
-      "scopes": [
-        "Texas"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "texas"
       ]
     },
     {
