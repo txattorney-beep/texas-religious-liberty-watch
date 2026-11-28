@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-28T13:53:01.901418+00:00",
-  "checkedAt": "2026-11-28T13:53:01.901418+00:00",
+  "updatedAt": "2026-11-28T20:24:09.045571+00:00",
+  "checkedAt": "2026-11-28T20:24:09.045571+00:00",
   "status": "ok",
   "sources": [
     {
@@ -9,10 +9,10 @@
       "label": "Texas religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (Texas OR \"Fifth Circuit\" OR \"5th Circuit\") when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28Texas+OR+%22Fifth+Circuit%22+OR+%225th+Circuit%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-11-28T13:53:01.901418+00:00",
+      "checkedAt": "2026-11-28T20:24:09.045571+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-28T13:53:01.901418+00:00",
-      "count": 19
+      "lastSuccessAt": "2026-11-28T20:24:09.045571+00:00",
+      "count": 22
     },
     {
       "id": "national",
@@ -20,10 +20,10 @@
       "label": "United States religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (\"United States\" OR U.S. OR \"U.S. Supreme Court\" OR Congress OR federal) when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28%22United+States%22+OR+U.S.+OR+%22U.S.+Supreme+Court%22+OR+Congress+OR+federal%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-11-28T13:53:01.901418+00:00",
+      "checkedAt": "2026-11-28T20:24:09.045571+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-28T13:53:01.901418+00:00",
-      "count": 24
+      "lastSuccessAt": "2026-11-28T20:24:09.045571+00:00",
+      "count": 25
     },
     {
       "id": "cns-texas-rss",
@@ -32,9 +32,9 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2026-11-28T13:53:01.901418+00:00",
+      "checkedAt": "2026-11-28T20:24:09.045571+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-28T13:53:01.901418+00:00",
+      "lastSuccessAt": "2026-11-28T20:24:09.045571+00:00",
       "count": 0
     },
     {
@@ -44,9 +44,9 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2026-11-28T13:53:01.901418+00:00",
+      "checkedAt": "2026-11-28T20:24:09.045571+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-28T13:53:01.901418+00:00",
+      "lastSuccessAt": "2026-11-28T20:24:09.045571+00:00",
       "count": 0
     }
   ],
@@ -95,6 +95,20 @@
       ]
     },
     {
+      "id": "6a357cb6df284345",
+      "title": "After blue wave, Texas Democrats plan to ‘keep the church’ out of the classroom",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVm8tbWE0Z0Y1aldsM0pFUVVXZndSbS1taDhjcVNVU3RVT1ZnYnZHN1NfQldaZHIwSjNaRFhDb3Y0c1hPTFR1dEhqUVNVblVfTG5iSHp5RGRBZHc5RUFUTXFfZUVWaVBxMUYwSzhKVDZDZG43R1hqMUl6ek84R3BxdHVLbWpqZw?oc=5",
+      "publisher": "The Forward",
+      "publishedAt": "2026-11-23T21:46:37+00:00",
+      "scopes": [
+        "Texas"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
+      ]
+    },
+    {
       "id": "c49464a44f572595",
       "title": "‘Selection Is Based on Merit’: Rijiju Hits Back at Congress MP’s Religious Discrimination Claim Over Siraj",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOT0xjY29sdUZTdlY3NDlHOWM1ZjJ6UV8zeXJZc0RMcnhET3diSHZPWVZGMzFwS3VkMlprd1dFdDByYUw3ZmtkU2liQlhEUktiQW5HYUJMeWZyRnZKelRGTlVJVzBoSzZXN2VrcFNkWkhsQmhtbUVHNkxBNklTYlBWelM2Q0FfdDQxcTZyNWNsWFJvSWRwM2Rqbk5SMS1WMGgxN0ZabUZiazR3VlJxcHVBbnJYZHlfY0pxS1l3emZhTFhrVkxHREo2VmpRTQ?oc=5",
@@ -127,7 +141,7 @@
       "title": "A 'Muslim-only' event at a waterpark in Texas was canceled in June. Now organizer Aminah Knight sues Greg",
       "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxPUzlqeGFTV0kwZzZadGZtbWRnSktPWnNyekl3eFVtZ0plNFRJQXlGbnJFRk9FN1FORG5zZldvS3hLdHdPSDhRTnhsbmxtQjVFOWpmVVh1U0Zuajc3eFZnX3VQTFEtOWxZVU1UOENKbGFITGpFTld2MUdXMlRKakltZjAybzd1d2E5TEpVMzhSZGdfZFJQMEtaQWFWNjJTWWYzdlFkUzJ1anJ4czMwYUY0MGQ3TEMxMFpWbkxpcThRcnRNVVA2V21NVHBxVjdHX05sU292ZXRJdG5YbmtXSGxZaTU2cUVnTk9mdVREWTl6dWxRa0U5UFVBcHFNLVF0dWk2bGV3UDZPcks3TTctY3JMNDBkcF9nQXJiMEszdWVUN1QtOVNvdWt0VEo2X2I2Q2U4dWxMcnJtSl82M1dJYURucC1HejhsYThSRXFRak5zUmtDNERRazVXRThNTWzSAeICQVVfeXFMTWZ5bXNRN2FGMkVaSUFwR1NNLWwwbVN2eEpVa3VFdTAtakpqdjNkdDVobi1VQURiY00zdWwtWlA2bXBxdy1YN2tPNzlDQmZoNURpbjJXTFJwamhuOFp6OGxlRmd0WXlBYXFQcnp3TlZ0dTdpb3hQR3JkalR5YnhsTWo0czJsV0d3Q0JnVllLVHN0cDdPWGlxN1ZkbC00VVBraWRiQ1ZFRHN3dVhyUHVJb3l1QTVzc2tqZWdEa0dXSGZkT3oyZXd6bEdRaEFWei1CRm1Rc1hwYndmUTV5Wm54T1ljLWFIa1ZBRUJVMkNHS0tDM29rb01DaUFHLUhWei05VXpFUTNFNHNvVEhJMzFoamg1NmNIelozTG9nM3Z3amlNaWwtdnhMM0lzbnNheXdSeVUxai1PaUNLSmFIUlRFakU1aGJOYVpiNm9IbTlQTzlTN1RhZ2dfbmtqQTdnV0xQcjdB?oc=5",
       "publisher": "The Times of India",
-      "publishedAt": "2026-11-19T12:29:00+00:00",
+      "publishedAt": "2026-11-19T08:00:00+00:00",
       "scopes": [
         "Texas"
       ],
@@ -170,6 +184,20 @@
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbm1WUG94RVpvaHI1b2RfYmJSR2pWcUc1R1U0LVo4cWxBYmVzWWloTFpoYndkNW1LVU13d1NteFBRQkl6OF9xN1N5VXdTSWtWdXlwVHdIY1A1X0RyZ3h0d3lReDMxTjFPQ0IxZVVmYUlwWFNkNnNjMktTUEN1dkxsTTBYV2oyQ3F2cFBBUg?oc=5",
       "publisher": "Christian Post",
       "publishedAt": "2026-11-18T15:02:00+00:00",
+      "scopes": [
+        "Texas"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
+      ]
+    },
+    {
+      "id": "61fc4cd33b8adcad",
+      "title": "Texas woman who organized Muslim-only event at taxpayer-funded waterpark sues Governor Greg Abbott for canceling event featuring modest swimwear and Halal meat",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZ0xpWUd3NFYzOXBNMlBNTkpHX1p5MkxKZ2trQm9TNGJlV25zb2F1SnpsMVpRdkY2MUw5N0c4YVBxMWZIWTQ0b1NTZXRFVHZjVm9UVC1LaS1FclFZTnAyckxicURLa08tTGZtSlU5LXh3R0Y3VG8zOEVvYVR2dXFFMExzSzJmSEoyN2tURmJ3aU5FTnlPaVhXTGVmNm56LVZhUjA0bVNHMWhXbzRUNFFrNlM5RDdLa05lMVZ6b2xXM2ExVHNhZFBaajk4cWVOcVoyMmdqbW5lTEXSAd4BQVVfeXFMTWlRWFVIUk1BclJmSjk5SnhQQkZ0UGZNaEk1WE5WX3o2X1kwb0JmMXo2dHFzNURvdXA2UVRUWUlpay1DQnVQV1pRT2c5cVMtNm84UGNZdHUySDltb3J1aEtod29MdEg1THJ4ZFJJUGpiOVByZURZejJ5WjhLWVdqSUZFSVlCeHp1elBYUGdOWnNHUUF0OVQyWW1qM2Z3M3Q3QTVGWjhKZklOQVBURWYyMW81OU5TMjhfN3VKalNDWnRPckNNbmdCa2hpSXZFdnBfVFRDYWhvZVRiYTlra3BB?oc=5",
+      "publisher": "Daily Mail",
+      "publishedAt": "2026-11-18T08:00:00+00:00",
       "scopes": [
         "Texas"
       ],
@@ -376,6 +404,20 @@
       ]
     },
     {
+      "id": "105a74c949d0d0ad",
+      "title": "Texas’ Flip to Blue Is Major Blow to Red States’ Legal Fights",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMmwxQ3lPVnFNMXR0U3VDMVpaWDB1MnF4R0huQThHSTJtSnVHYUZFOXg5UlpocTJYeHpkdDcxcUcyRTBudEFVeDlHbDBfUTEyZnZaRFliZTAtdkVpVjNQWVhRZGtPR1JrUjhPM3lwMUwzYm1CbmxmblB2R0lVR1hUUml5QTJHSjdCSjN1V3NGMEJQTm80WkVYaUxzdE9SQzJGME5F?oc=5",
+      "publisher": "Bloomberg Law News",
+      "publishedAt": "2026-11-09T08:00:00+00:00",
+      "scopes": [
+        "Texas"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
+      ]
+    },
+    {
       "id": "eaff23b27f9dc4c5",
       "title": "Statement Regarding Texas Supreme Court Justice-Elect’s Comments About Marriage Officiants",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOS2tyYkNOLUlzVExHZmR6czRSUUFNVjNtYktqckMwQy10alNia01KX3JZZnZzNERFZURKcUc1R3BTWUVaOWNaQVhnbDhpSVBLUzdlNGluQi1SMW9XTTBxT1FpOUc4cTRGZWxZUUF5Q2pDdjlJU05ndllBQlFXNnptcWJLMmRGR1d3dzZrcWNHUEJ2ZDlxbGNSbzNLR0thYmcxcTRWUjJWSGNmc0RxMEpPblNPR3RRSDUxRXAtQzRR?oc=5",
@@ -506,6 +548,20 @@
       "title": "Supreme Court takes up religious liberty, LGBTQ rights in Catholic preschool case",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT0U0b19ySGk4eUJIbHREaVA1X2paaVc4ZjdFd21sUmhZV09fUVpJZ2hVWE5uX0ItOWRoMHpyTFFWNUdMekVSVEZTcVlmR3U5bjR0T0hJalR6eldTUkh0Vm13N2ZlcVpxVU5PS2FJLUc3WGdjcFhvSGp3WktoY1pOOXI0Q3J5SUNwM2phdkc0TnI0UjR6UVF2ZE1PUi1iZWN2ZFhxRml6NGs?oc=5",
       "publisher": "National Catholic Reporter",
+      "publishedAt": "2026-11-03T08:00:00+00:00",
+      "scopes": [
+        "National"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "national"
+      ]
+    },
+    {
+      "id": "8ec25f6c78046856",
+      "title": "Listen live: Supreme Court weighs religious freedom, LGBTQ rights in Colorado case",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYVlIWGU1SEdyaUphc2pudkhQckdvWk15ekdXNVVyXzVhQUZOZEZ6VHVXdjYxYmRVOE9pMWpKMHIySEZHZXlNLThzM2lRUkhreXZyT3kwaWpZXzJxVjc1V2hIM3hEYVl3MWJlU21yOS15ekY2UExVbmY4UE9QYThzcDJ6T3lTYkRRRUthS1NSWTVKenFlOWgwOTJ3Q1gxbGQtVlJfQjNxUGJndTJJWDZKMjJWMWRWekJsNlBTMmVaRXRHZ9IBxwFBVV95cUxOdDJ1QlRfVU4tcHJpbWJaM0l6T3N0bXowX3p2SWxzZi1CSHRfSTJvWWREcnRLQU10ek1qbS1UZ3oyeXpJWlVBaW1GSFV5TTZtUFhHOHpNZUc3aXZzZkt4UXZOcjE5YjV2aXgxdjZoUGkyVGEzcUJKaGpKaXNqSkJLTEJPb3hqRkZLb3dQOF9ReTR6WFB3ckJBU0lzR2ltdkVYdExQTWxsTUltZTJabGVGcUNtdFNQdGNTaEF5Zzl3ZHVOZElmTHVV?oc=5",
+      "publisher": "The Hill",
       "publishedAt": "2026-11-03T08:00:00+00:00",
       "scopes": [
         "National"
