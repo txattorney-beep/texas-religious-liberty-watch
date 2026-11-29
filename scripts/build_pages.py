@@ -95,6 +95,8 @@ def news_page(home, data, scope=None):
 def build(root=ROOT):
     home_path = root / 'dist/index.html'
     home = home_path.read_text()
+    if 'href="/90r/briefing/"' not in home:
+        home = home.replace('<a href="/hearings/">Hearings & committee notices →</a>', '<a href="/90r/briefing/">90R Religious Liberty Briefing →</a><a href="/hearings/">Hearings & committee notices →</a>', 1)
     if 'href="/sponsor/"' not in home:
         menu_end = home.index('</nav>', home.index('<nav aria-label="Main navigation">'))
         home = home[:menu_end] + '  <a class="nav-item" href="/sponsor/"><span aria-hidden="true">10</span> Sponsor</a>\n  ' + home[menu_end:]
@@ -112,6 +114,13 @@ def build(root=ROOT):
         rulings = json.loads(ruling_path.read_text())
         pages['/rulings/'] = ruling_page(home, rulings, shell)
     resource_content = '''<section class="news-hero"><div><p class="eyebrow">THE ISSUES & THE SOURCES</p><h1>Religious liberty in Texas<br>and the United States.</h1><p>A starting point for following religious freedom, constitutional rights, legislation, and the public debate.</p></div></section><div class="resource-layout"><article class="content-card resource-copy"><h2>What this site follows</h2><p>Religious liberty questions reach beyond worship services.  They arise in education, public benefits, professional licensing, employment, land use, and the treatment of religious institutions.  Texas Religious Liberty Watch brings together official legislative records and daily news coverage to make those developments easier to follow.</p><p>The focus extends across faiths.  A proposed law affecting one religious community can raise questions relevant to others.  The tracker identifies measures for closer examination; inclusion does not express support or opposition.</p><h2>Texas legislation and state law</h2><p>The bill tracker covers the 90th Regular Session of the Texas Legislature.  It includes potentially relevant bills and proposed constitutional amendments, links to official text and history, and a personal watchlist.  A filed proposal is not an enacted law.  Review labels distinguish screened captions from reviewed text.</p><p>For the underlying Texas legal sources, start with <a href="https://tcss.legis.texas.gov/resources/CN/htm/CN.1.htm#1.6" target="_blank" rel="noopener">Texas Constitution article I, section 6</a>, and the <a href="https://tcss.legis.texas.gov/resources/CP/htm/CP.110.htm" target="_blank" rel="noopener">Texas Religious Freedom Restoration Act, Civil Practice and Remedies Code chapter 110</a>.  The official text is the source to consult when evaluating a particular provision.</p><h2>National developments</h2><p>The First Amendment addresses both the free exercise of religion and governmental establishment of religion.  Federal litigation and national policy debates can affect how religious liberty questions arise in Texas.  The <a href="https://www.archives.gov/founding-docs/bill-of-rights-transcript" target="_blank" rel="noopener">National Archives’ Bill of Rights transcript</a> provides the constitutional text.</p><p>Our news watch gathers Texas and national headlines with publisher attribution and links to the coverage.  Reporting, opinion, advocacy, proposed legislation, and court decisions are different kinds of sources.  Read the underlying text and relevant decisions before drawing conclusions about legal effect.</p><h2>Follow an issue from source to discussion</h2><ol><li>Find a proposal in the bill tracker and read its official text.</li><li>Save it to your browser’s watchlist and add private working notes.</li><li>Use the news watch to follow related reporting and public debate.</li><li>Check the linked official record for current legislative action.</li></ol></article><aside class="news-aside"><section class="contact-card"><p class="eyebrow">EXPLORE THE SITE</p><h2>Keep the sources close.</h2><a class="text-button light" href="/#tracker">Texas 90R bill tracker →</a><a class="text-button light" href="/news/texas/">Texas religious liberty news →</a><a class="text-button light" href="/news/national/">National religious liberty news →</a><a class="text-button light" href="/about/">About Eric Hudson →</a></section></aside></div>'''
+    briefing_path = '/90r/briefing/'
+    briefing_content = (root / 'scripts/briefing.html').read_text(encoding='utf-8')
+    pages[briefing_path] = shell(home, '90th Texas Legislature Religious Liberty Briefing', 'A source-linked briefing on religious liberty bills in the 90th Texas Legislature: worship sites, religious holidays, foster care, and school choice.', briefing_path, briefing_content)
+    briefing_link = '<p><a href="' + briefing_path + '">Read the 90R Religious Liberty Briefing →</a></p>'
+    resource_content = resource_content.replace('</article>', briefing_link + '</article>', 1)
+    if '/news/' in pages:
+        pages['/news/'] = pages['/news/'].replace('Open the 90R tracker →</a>', 'Open the 90R tracker →</a>' + briefing_link, 1)
     pages['/religious-liberty/'] = shell(home, 'Religious liberty in Texas and the United States', 'Follow religious liberty in Texas and nationally through official legislative sources, a 90R bill tracker, and daily religious freedom news.', '/religious-liberty/', resource_content)
     app = (root / 'dist/app.js').read_text()
     biography = re.search(r'function about\(\) \{\s+return `(.*?)`;\s*\}', app, re.S)
@@ -151,6 +160,10 @@ def build(root=ROOT):
             continue  # The installable tracker uses the homepage as its canonical URL.
         url = ET.SubElement(sitemap, 'url')
         ET.SubElement(url, 'loc').text = SITE + path
+        if path == briefing_path:
+            date_match = re.search(r'<time datetime="(\d{4}-\d{2}-\d{2})">', briefing_content)
+            if date_match:
+                ET.SubElement(url, 'lastmod').text = date_match[1]
         if path.startswith('/news/') and data['updatedAt']:
             ET.SubElement(url, 'lastmod').text = data['updatedAt']
     ET.ElementTree(sitemap).write(root / 'dist/sitemap.xml', encoding='utf-8', xml_declaration=True)
@@ -184,7 +197,7 @@ def build_search_pages():
         def handle_data(self, text):
             self.parts.append(text)
     pages = []
-    for path, title in [('about/', 'About Eric A. Hudson'), ('religious-liberty/', 'Religious liberty: issues and sources'), ('90r/install/', 'Install the 90R tracker')]:
+    for path, title in [('about/', 'About Eric A. Hudson'), ('religious-liberty/', 'Religious liberty: issues and sources'), ('90r/install/', 'Install the 90R tracker'), ('90r/briefing/', '90th Texas Legislature Religious Liberty Briefing')]:
         html = (ROOT / 'dist' / path / 'index.html').read_text()
         content = re.search(r'<main[^>]*>(.*?)<div class="contact-strip">', html, re.S).group(1)
         parser = Text(); parser.feed(content)
