@@ -118,7 +118,7 @@ def build(root=ROOT):
     if not biography:
         raise ValueError('The existing verified biography was not found.')
     about = '<section class="intro"><div><p class="eyebrow">ABOUT THE EDITOR</p><h1>Eric A. Hudson</h1><p>Commercial trial lawyer.  Constitutional advocate.</p></div></section><div style="height:24px"></div>' + biography.group(1)
-    pages['/about/'] = shell(home, 'Eric A. Hudson, Texas litigation attorney', 'Eric A. Hudson is an Austin litigation partner at Arambula Terrazas PLLC and the creator of Texas Religious Liberty Watch.', '/about/', about)
+    pages['/about/'] = shell(home, 'Eric A. Hudson, Texas First Amendment Attorney', 'Eric A. Hudson is an Austin litigation partner who handles First Amendment, religious liberty, and constitutional cases in Texas state and federal courts.', '/about/', about)
     person_markup = {'@context':'https://schema.org', '@type':'ProfilePage', 'mainEntity':PERSON}
     pages['/about/'] = pages['/about/'].replace('</head>', '<script type="application/ld+json">' + json.dumps(person_markup) + '</script></head>')
     sponsorship = (
