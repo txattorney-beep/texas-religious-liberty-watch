@@ -80,12 +80,14 @@ class NewsTests(unittest.TestCase):
             (root / 'dist/data').mkdir(parents=True)
             for name in ['index.html','app.js']:
                 shutil.copy(source / 'dist' / name, root / 'dist' / name)
+            (root / 'scripts').mkdir()
+            shutil.copy(source / 'scripts/briefing.html', root / 'scripts/briefing.html')
             sync_news.sync(root, NOW, lambda feed: feed_xml(feed['scope'] + ' religious liberty'))
             build_pages.build(root)
             once = (root / 'dist/index.html').read_text()
             build_pages.build(root)
             self.assertEqual(once, (root / 'dist/index.html').read_text())
-            for path in ['news/index.html','news/texas/index.html','news/national/index.html','about/index.html','religious-liberty/index.html','sponsor/index.html']:
+            for path in ['news/index.html','news/texas/index.html','news/national/index.html','about/index.html','religious-liberty/index.html','sponsor/index.html','90r/briefing/index.html']:
                 html = (root / 'dist' / path).read_text()
                 self.assertEqual(html.count('rel="canonical"'), 1)
                 self.assertNotIn('<script src="app.js"', html)
@@ -96,7 +98,13 @@ class NewsTests(unittest.TestCase):
             self.assertIn('Texas religious liberty', texas)
             self.assertNotIn('National religious liberty</a>', texas)
             urls = ET.parse(root / 'dist/sitemap.xml').getroot()
-            self.assertEqual(len(urls), 7)
+            self.assertEqual(len(urls), 8)
+            self.assertIn('https://texasreligiouslibertywatch.org/90r/briefing/', {node.text for node in urls.iter() if node.tag.endswith('loc')})
+            briefing = (root / 'dist/90r/briefing/index.html').read_text()
+            self.assertIn('These are proposals, not law.', briefing)
+            self.assertIn('Read HB 649 as filed', briefing)
+            self.assertEqual(once.count('href="/90r/briefing/"'), 1)
+            self.assertIn('Also by Eric A. Hudson:', (root / 'dist/about/index.html').read_text())
 
     def test_scope_is_evidence_based_not_inherited_from_search(self):
         cases = [
