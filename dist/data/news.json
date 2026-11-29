@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-29T20:52:26.999876+00:00",
-  "checkedAt": "2026-11-29T20:52:26.999876+00:00",
+  "updatedAt": "2026-11-29T21:07:17.653131+00:00",
+  "checkedAt": "2026-11-29T21:07:17.653131+00:00",
   "status": "ok",
   "sources": [
     {
@@ -9,9 +9,9 @@
       "label": "Texas religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (Texas OR \"Fifth Circuit\" OR \"5th Circuit\") when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28Texas+OR+%22Fifth+Circuit%22+OR+%225th+Circuit%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-11-29T20:52:26.999876+00:00",
+      "checkedAt": "2026-11-29T21:07:17.653131+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-29T20:52:26.999876+00:00",
+      "lastSuccessAt": "2026-11-29T21:07:17.653131+00:00",
       "count": 19
     },
     {
@@ -20,10 +20,10 @@
       "label": "United States religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (\"United States\" OR U.S. OR \"U.S. Supreme Court\" OR Congress OR federal) when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28%22United+States%22+OR+U.S.+OR+%22U.S.+Supreme+Court%22+OR+Congress+OR+federal%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-11-29T20:52:26.999876+00:00",
+      "checkedAt": "2026-11-29T21:07:17.653131+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-29T20:52:26.999876+00:00",
-      "count": 26
+      "lastSuccessAt": "2026-11-29T21:07:17.653131+00:00",
+      "count": 25
     },
     {
       "id": "cns-texas-rss",
@@ -32,9 +32,9 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2026-11-29T20:52:26.999876+00:00",
+      "checkedAt": "2026-11-29T21:07:17.653131+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-29T20:52:26.999876+00:00",
+      "lastSuccessAt": "2026-11-29T21:07:17.653131+00:00",
       "count": 0
     },
     {
@@ -44,27 +44,13 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2026-11-29T20:52:26.999876+00:00",
+      "checkedAt": "2026-11-29T21:07:17.653131+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-29T20:52:26.999876+00:00",
+      "lastSuccessAt": "2026-11-29T21:07:17.653131+00:00",
       "count": 0
     }
   ],
   "items": [
-    {
-      "id": "e2eefdeda2f19181",
-      "title": "Kentucky Attorney General Leads 18-State Coalition in U.S. Supreme Court Religious Liberty Case",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeTYyd0g5M1pkS1F1R3NPTjN4ZnJ5eHBiOU9ZNExTZER3alVqRWdwdE5KSHBlUExyS1psTnNPWkJwS1hwRl9aeGJuZ3VIbU1rWnhPQUJ6YmNIbTBkdlNFWHg2N1lhZGtLeVdDbVM3blBnRHZDalIyQnFSeTJCcFRvZWVHb19TaURYWkxNTk55TDROeENVd1E2OXlTVkk0UncyZlVCQ1NFQzJNZkJOLUdJT0JBNEQwSWV5MEUwTmZOUk9BY1Rq?oc=5",
-      "publisher": "ClayCoNews",
-      "publishedAt": "2026-11-29T06:02:07+00:00",
-      "scopes": [
-        "National"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "national"
-      ]
-    },
     {
       "id": "9aa068a0d67bbbb0",
       "title": "“Absolute religious freedom in Tamil Nadu”: Congress MP Karti Chidambaram says traditions followed without hindrance",
@@ -530,10 +516,10 @@
       ]
     },
     {
-      "id": "77d4106f9563c11f",
-      "title": "Supreme Court takes up religious liberty, LGBTQ rights in Catholic preschool case",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT0U0b19ySGk4eUJIbHREaVA1X2paaVc4ZjdFd21sUmhZV09fUVpJZ2hVWE5uX0ItOWRoMHpyTFFWNUdMekVSVEZTcVlmR3U5bjR0T0hJalR6eldTUkh0Vm13N2ZlcVpxVU5PS2FJLUc3WGdjcFhvSGp3WktoY1pOOXI0Q3J5SUNwM2phdkc0TnI0UjR6UVF2ZE1PUi1iZWN2ZFhxRml6NGs?oc=5",
-      "publisher": "National Catholic Reporter",
+      "id": "cab82ba9aff1920b",
+      "title": "US Supreme Court leans toward Catholic preschools' challenge to LGBT protections",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMWNXTWlKX2RidWxwem9kbTNLdFhKTkVDMHNvbU5PNGVrdzJmaC1YSExYYWUwNE9Ib2dyN2VWckg2UDdfNGU0dVpzWEV2d1BQQVJzczZUMm1FbC1hRFphOXJNSHRvT2twRUdMS3VLaEh2ay1Lcl9wYnM1TS1YWlpqSWM5UE9TRTd0SXNrWU9YOUw2T05GYUtVeFhyR056WTdCTm5fMDdoUnEybjNVN2pMaGFXVW55bkFSQnZyRmVJUQ?oc=5",
+      "publisher": "Reuters",
       "publishedAt": "2026-11-03T08:00:00+00:00",
       "scopes": [
         "National"
@@ -544,10 +530,10 @@
       ]
     },
     {
-      "id": "cab82ba9aff1920b",
-      "title": "US Supreme Court leans toward Catholic preschools' challenge to LGBT protections",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMWNXTWlKX2RidWxwem9kbTNLdFhKTkVDMHNvbU5PNGVrdzJmaC1YSExYYWUwNE9Ib2dyN2VWckg2UDdfNGU0dVpzWEV2d1BQQVJzczZUMm1FbC1hRFphOXJNSHRvT2twRUdMS3VLaEh2ay1Lcl9wYnM1TS1YWlpqSWM5UE9TRTd0SXNrWU9YOUw2T05GYUtVeFhyR056WTdCTm5fMDdoUnEybjNVN2pMaGFXVW55bkFSQnZyRmVJUQ?oc=5",
-      "publisher": "Reuters",
+      "id": "77d4106f9563c11f",
+      "title": "Supreme Court takes up religious liberty, LGBTQ rights in Catholic preschool case",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT0U0b19ySGk4eUJIbHREaVA1X2paaVc4ZjdFd21sUmhZV09fUVpJZ2hVWE5uX0ItOWRoMHpyTFFWNUdMekVSVEZTcVlmR3U5bjR0T0hJalR6eldTUkh0Vm13N2ZlcVpxVU5PS2FJLUc3WGdjcFhvSGp3WktoY1pOOXI0Q3J5SUNwM2phdkc0TnI0UjR6UVF2ZE1PUi1iZWN2ZFhxRml6NGs?oc=5",
+      "publisher": "National Catholic Reporter",
       "publishedAt": "2026-11-03T08:00:00+00:00",
       "scopes": [
         "National"
