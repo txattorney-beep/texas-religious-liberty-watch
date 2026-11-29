@@ -1,5 +1,5 @@
 {
-  "submittedAt": "2026-11-29T21:17:28.812823+00:00",
+  "submittedAt": "2026-11-29T22:32:27.848688+00:00",
   "httpStatus": 200,
   "submittedUrls": [
     "https://texasreligiouslibertywatch.org/",
@@ -7,19 +7,16 @@
     "https://texasreligiouslibertywatch.org/news/texas/",
     "https://texasreligiouslibertywatch.org/news/national/",
     "https://texasreligiouslibertywatch.org/hearings/",
-    "https://texasreligiouslibertywatch.org/rulings/",
-    "https://texasreligiouslibertywatch.org/90r/briefing/",
-    "https://texasreligiouslibertywatch.org/religious-liberty/",
-    "https://texasreligiouslibertywatch.org/about/"
+    "https://texasreligiouslibertywatch.org/rulings/"
   ],
   "pages": {
-    "https://texasreligiouslibertywatch.org/": "bf73d356e2950e380fad54198012b48617818dacc02b67e2645bb67904601b81",
-    "https://texasreligiouslibertywatch.org/news/": "5232da43696146cf9e3e88e78a01cae908ebc914d8125e1b0e449ce571a009a1",
-    "https://texasreligiouslibertywatch.org/news/texas/": "e407af7f283be111821361ba70217c74b15681ef5c32228ab444d924139798eb",
-    "https://texasreligiouslibertywatch.org/news/national/": "6722d695ee2b749863fdd55acb86283e7f9ec486bac66b73e55bb61d96476493",
+    "https://texasreligiouslibertywatch.org/": "547f6fc13692ee3a1497ffbd04d4b279efa8c9c9c77706e5326b4246e991d2cb",
+    "https://texasreligiouslibertywatch.org/news/": "97f6e369c284e6ab6c096f8a2a77d13f89f351db8939c3bb59eb6cf35b3da41b",
+    "https://texasreligiouslibertywatch.org/news/texas/": "677a1d9806ce1cb8c07c3d860e4974017d1d03d24b0e9da46c260769c079c9b8",
+    "https://texasreligiouslibertywatch.org/news/national/": "88c2d560f2186b38874a9dba8f6081a900337c217074624b182ccb1c731718ce",
     "https://texasreligiouslibertywatch.org/90r/install/": "87cb2a0405112374780a26e27af818bb81df883ba5ac9f1594018f7c68ec2ccf",
-    "https://texasreligiouslibertywatch.org/hearings/": "f39404852e3510df5cf4db521597c6fb6bd5a73ebcf977f65239bc38104b4c33",
-    "https://texasreligiouslibertywatch.org/rulings/": "9f5b6296a5d04732ebd4627b0f8142fff8e50a337d96e090d985e425a8948c26",
+    "https://texasreligiouslibertywatch.org/hearings/": "1ae39ad5a841a422b4184013df26f248c14ab8e175850d320224db1bd24a0c4f",
+    "https://texasreligiouslibertywatch.org/rulings/": "afb771aab97398afdbfd104c2fbdd5490f34e72e03217da3624270263ae4d00c",
     "https://texasreligiouslibertywatch.org/90r/briefing/": "97c7f1051f3ffb5b9a8450963245d957b89466eace37125a56959316888296ac",
     "https://texasreligiouslibertywatch.org/religious-liberty/": "9f166220661d0b81c3cb498a78b4b55fd3aa5ba3353bd9e859717354eeaa5a7d",
     "https://texasreligiouslibertywatch.org/about/": "22af689320799b0104ef62aa97c0492771a4dcac6139b2442996990325f90ba2",
