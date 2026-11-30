@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-30T13:34:32.431781+00:00",
-  "checkedAt": "2026-11-30T13:34:32.431781+00:00",
+  "updatedAt": "2026-11-30T22:30:47.338185+00:00",
+  "checkedAt": "2026-11-30T22:30:47.338185+00:00",
   "status": "ok",
   "sources": [
     {
@@ -9,10 +9,10 @@
       "label": "Texas religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (Texas OR \"Fifth Circuit\" OR \"5th Circuit\") when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28Texas+OR+%22Fifth+Circuit%22+OR+%225th+Circuit%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-11-30T13:34:32.431781+00:00",
+      "checkedAt": "2026-11-30T22:30:47.338185+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T13:34:32.431781+00:00",
-      "count": 39
+      "lastSuccessAt": "2026-11-30T22:30:47.338185+00:00",
+      "count": 41
     },
     {
       "id": "national",
@@ -20,10 +20,10 @@
       "label": "United States religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (\"United States\" OR U.S. OR \"U.S. Supreme Court\" OR Congress OR federal) when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28%22United+States%22+OR+U.S.+OR+%22U.S.+Supreme+Court%22+OR+Congress+OR+federal%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-11-30T13:34:32.431781+00:00",
+      "checkedAt": "2026-11-30T22:30:47.338185+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T13:34:32.431781+00:00",
-      "count": 26
+      "lastSuccessAt": "2026-11-30T22:30:47.338185+00:00",
+      "count": 25
     },
     {
       "id": "cns-texas-rss",
@@ -32,9 +32,9 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2026-11-30T13:34:32.431781+00:00",
+      "checkedAt": "2026-11-30T22:30:47.338185+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T13:34:32.431781+00:00",
+      "lastSuccessAt": "2026-11-30T22:30:47.338185+00:00",
       "count": 0
     },
     {
@@ -44,13 +44,27 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2026-11-30T13:34:32.431781+00:00",
+      "checkedAt": "2026-11-30T22:30:47.338185+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-11-30T13:34:32.431781+00:00",
+      "lastSuccessAt": "2026-11-30T22:30:47.338185+00:00",
       "count": 0
     }
   ],
   "items": [
+    {
+      "id": "57e9557df0a9f955",
+      "title": "Texas’ new attorney general won’t defend the Ten Commandments-in-Classrooms law",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1pOERKODFLQjdTdTJDamEtR3ZTaUtObGROS1N5LTg1MlN6RFZSOWthYi1BVWZDdEdyRGh6enVGajNReTRXQXk2V245Yzd1T19LQ2RPTEh4c0otVU85RllGTmdkaGpIV0txZE9XWFlDRDZ0SThOdTRnTXM3eGU?oc=5",
+      "publisher": "Friendly Atheist | Hemant Mehta",
+      "publishedAt": "2026-11-30T14:04:06+00:00",
+      "scopes": [
+        "Texas"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
+      ]
+    },
     {
       "id": "e2eefdeda2f19181",
       "title": "Kentucky Attorney General Leads 18-State Coalition in U.S. Supreme Court Religious Liberty Case",
@@ -67,9 +81,9 @@
       ]
     },
     {
-      "id": "04bd305b7ca9351d",
-      "title": "Texas El fiscal general electo se niega a defender la ley sobre los Diez Mandamientos en las aulas",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdTJkaHBRNlQ0d0wwdzNGSXZhc2JrMkJfMEswRmFrbG9PbzZNOFBPQTBZVGxNejlPZk0wc0FBRGZWRVQtMk1kMUV2aUo2WENhUFBMZWx1Z2J6c0xnQXM0VzdXREZhN2FmVHJSNFhrSkYxRW9DNXRHLVJIRHZfdkluQjZFc2xOX09Icm5FQVJFdTg5YWdHYVItSDZQMzR2ZjZTNF9zcU9GRklabm9WNk5lbkR30gG3AUFVX3lxTFBPYTcweElaMWw1aWE2Q1FaT0Z3b1EzM0EweDRKTjBLbVBfNUp5a0dDZ0hxcmViT21GYWc1ajFTTF9rMEIzQjRlanQ5cjZLc28wSnlpbjloNEFZUWdyQU1GclB3VWlNMFN2aHlPbGQyVHJRVmdqNkNIUEdlSWlyRl9SOWp0UmY1QVFtdDFkWXk0MTNTUndVUGxaT05SdWFHRXpsQjZpOFpFLXRMZ3dCbHdfNjVHTlBUOA?oc=5",
+      "id": "9c5b763fb684d17e",
+      "title": "Texas attorney general-elect refuses to defend Ten Commandments classroom law",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYU5Dbk5RaC1sY2d5UktveE0tcmlmQUI2LTF6bi1JTW1ONXg1ZGg2WlNBN0dld2F0ejdoMFkzdC15WTRLS1J5T0xLcW42dnBvLU84SXFBeXU2M3VVNmxta1E1QkNwQVhrclNnVFV6bmFkVGFPTlFnUjZ6V1NNOFdDd2pEVllrRS1SVWFOVUdHRk9MWDBmMG1aS1pFNEJzWUZxZng2cS1LMHJKQ2vSAbABQVVfeXFMTlpjMHJsUDFMTE1tSHlyaUNIc1kzeXRGQ2t5VEROVUxEQzA4UlVXWHJuNDdseE5COXJ4b29Yc0RNZFVLeWJNVjB4WThlUllvMGFBTHZSTTdmNHdQWUJYS2RZNzdtdW5KakM3NGMyTFYwcUtlVzBvZ2RnS3RmT2hMdWpCa1FZUmhsMkVrOWFCSWhVRFFZVDk4ejBOWndpNVp2al9CZU1ubGNmbFlmSkt2OGM?oc=5",
       "publisher": "Fox News",
       "publishedAt": "2026-11-28T10:32:06+00:00",
       "scopes": [
@@ -100,6 +114,20 @@
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeXVPbFV0YmtxREJHUV9OdWtya3MwZTNOdXU0dEVrWTlkaFh1b0Z6dEx3WEZ5c2I1Y3lmSXVrNWpCQXAyZzMybzNLNFQxcFN3VGduM2JnRUhEdzVPWXYzS0I5TXByVU5pbjVXRkQ0aE5uWUhjd2RET2oySXBQMXpUelFPWWtHVXVCTWU4VmhVVWthYkxaQ1p6VXJqUQ?oc=5",
       "publisher": "Newsweek",
       "publishedAt": "2026-11-26T20:37:00+00:00",
+      "scopes": [
+        "Texas"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
+      ]
+    },
+    {
+      "id": "dcfe20c2693c3110",
+      "title": "Texas AG-Elect Won’t Defend Ten Commandments School Law",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRlhWdUQ4VVNjM1BoSlFPQk9TMWl1c3FSck5kM1YtU2JXNmtGb2RqU2txSDN1eFNWcUItdlBNRXlLVjNvaU92Q3h2YmxTazBoLVRkRk40ZlNFaC1KX2NNZ3R4T1pXb1Y5UHJfYVpRMFpLT3pnZmlad3Uxb3NmNnVsTQ?oc=5",
+      "publisher": "Law Commentary",
+      "publishedAt": "2026-11-25T12:37:00+00:00",
       "scopes": [
         "Texas"
       ],
@@ -170,7 +198,7 @@
       "title": "What’s BGCT’s Texas Baptist Confession of Faith project about? Why it matters.",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZkR2QjZQUFdWcmdhVTJlU3FBdHpSS1JDTVlEZVBaRzlURTNlX3ZMa3ROcWpzNG9MbUlJaVJTaXVRYnlIM19hQlI3RTFGdkticlJJT2lZM094S0MzNTJSUGgyZmVfRTM0T0FxdmJQUmJiVndMVURfb0k4Nm9taXNhYjhnUm5ZX0lRaEYxc3FvOGFZRGVNdkNGdUJBakEtTTJOTGJmMW1n?oc=5",
       "publisher": "The Baptist Paper",
-      "publishedAt": "2026-11-20T15:20:29+00:00",
+      "publishedAt": "2026-11-20T08:00:00+00:00",
       "scopes": [
         "Texas"
       ],
@@ -296,6 +324,20 @@
       "title": "Texas Muslim group sues Abbott over 'unconstitutional' water park shutdown",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd0NlRGtDM1F6VXJoUktER3g0YXpVXzFOd3JNNjZwN1RFVDNodG51bTFFaGNxX0gwUEVCZE5yVDhiQjQydWZaQnV5RTJHUzcyVXJQTUkyZFQzbGZCN0V1SU9Ba29DZ1JtejVHQW9kMHlkMEpyU2dNcEN1MmtZR3dBcUR0Wm12R0ZT?oc=5",
       "publisher": "Chron",
+      "publishedAt": "2026-11-18T08:00:00+00:00",
+      "scopes": [
+        "Texas"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
+      ]
+    },
+    {
+      "id": "4b5fef8ec29d2e4e",
+      "title": "What Texas’ Blue Wave Could Mean for Controversial Mosque Development",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcVZ5OFdXVkJBdnp2UU1SMUxrdHNKZWdPS0oxc0VXTjY4RlhCQkY5anN0YU5fR3ZfdkY1Nm5jTFo2UDlqd3NObDNOY0dxQ1pfTElrZDByakpkWWR6cTJsaEY3S1lZTFVCZ1Z3WlNUMS02ZXdjM21oNmNfb3htWmpTeUJzQUdkZVlVMGNWeDlxMG9OMG1CT3N6Z1U2a21odFdKMzdxSw?oc=5",
+      "publisher": "Newsweek",
       "publishedAt": "2026-11-18T08:00:00+00:00",
       "scopes": [
         "Texas"
@@ -462,20 +504,6 @@
       ]
     },
     {
-      "id": "ccc9e12dd4d30104",
-      "title": "Cissie Graham Lynch Vows to Defend Religious Freedom at Senate Confirmation Hearing",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSGxsUllTSzF0ZWNBZkExLUVJbTRXS1FWZTdjYnNCSHU4cklFUzU0V3p3UHRZT09EbF9mSk1JNGpEYWJCOEluZV9tMi1scGd5anNfMGl3Xy1lZnh1LTM2cTBaV0xxWkxndUViemE5ZFZ4Z0V4ZGZoRGRCWUVQOVhYaENyS25tenIzZHAyZExLSlNERXhPajV2Z1BKQjlNbUtWd2gxR2tMeUlnZw?oc=5",
-      "publisher": "Christianity Daily",
-      "publishedAt": "2026-11-13T15:29:00+00:00",
-      "scopes": [
-        "National"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "national"
-      ]
-    },
-    {
       "id": "85d8738edaeb7347",
       "title": "Texas’ Political Landscape Could See Huge Changes Post ‘Blue Tsunami’",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSjFXRjZ3Ukh5bkktZ1N2UHh2d0M3UDRlR3Z5QzB5Qy1tWjR2WEZGaGo0RjFkdFVGVU5LSk9tdGxzTVh0cF9OZVZMYUtoSWNFMWFMTS1xamZEYlZWRmtFY0FOc3dyV0hWMmJPVUlhLWRxNXBYMkZvbGJXTU9JZW1QM0hZLW1hSTRUTzNGa2Q0eTAyTWJGMWNzaFFkTG5PY282cVkwencxcG5haUdiVkttbDJ2NDFZY2RKRXZQbnNDcWNPTTVQSnZ5ZjM5d2FXVThzSm5UOTRaRFprRVlkNG9z?oc=5",
@@ -494,6 +522,20 @@
       "title": "D.C. Dispatch: What N.J.’s members of Congress did in Washington this week",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUmtjRkhnQzg5ZkZMc0lNSDZxNk1UNXBJNkpEV1NzMTZhUDBOWTdJT3lqb0hucFRUUTd2WUxEX3V3UzNzcGUxRHE2QWh6YnFDekJvRVd5VGpER2VGNEhkaklBTXRhSkxlZGM1dFFmNmswOWxOeUc5bW90MkozSlY4M005Wll4M0NvXzhOdDRieDU3Q0RIang3dEE0Q2w5R3dham5qeW5NTjQ0TTR4TlBaUw?oc=5",
       "publisher": "New Jersey Globe",
+      "publishedAt": "2026-11-13T08:00:00+00:00",
+      "scopes": [
+        "National"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "national"
+      ]
+    },
+    {
+      "id": "ccc9e12dd4d30104",
+      "title": "Cissie Graham Lynch Vows to Defend Religious Freedom at Senate Confirmation Hearing",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSGxsUllTSzF0ZWNBZkExLUVJbTRXS1FWZTdjYnNCSHU4cklFUzU0V3p3UHRZT09EbF9mSk1JNGpEYWJCOEluZV9tMi1scGd5anNfMGl3Xy1lZnh1LTM2cTBaV0xxWkxndUViemE5ZFZ4Z0V4ZGZoRGRCWUVQOVhYaENyS25tenIzZHAyZExLSlNERXhPajV2Z1BKQjlNbUtWd2gxR2tMeUlnZw?oc=5",
+      "publisher": "Christianity Daily",
       "publishedAt": "2026-11-13T08:00:00+00:00",
       "scopes": [
         "National"
@@ -865,8 +907,7 @@
       ],
       "scopeVersion": 1,
       "feedIds": [
-        "national",
-        "texas"
+        "national"
       ]
     }
   ]
