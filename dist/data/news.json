@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-02T13:34:48.808152+00:00",
-  "checkedAt": "2026-12-02T13:34:48.808152+00:00",
+  "updatedAt": "2026-12-02T22:32:43.657322+00:00",
+  "checkedAt": "2026-12-02T22:32:43.657322+00:00",
   "status": "ok",
   "sources": [
     {
@@ -9,10 +9,10 @@
       "label": "Texas religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (Texas OR \"Fifth Circuit\" OR \"5th Circuit\") when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28Texas+OR+%22Fifth+Circuit%22+OR+%225th+Circuit%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-12-02T13:34:48.808152+00:00",
+      "checkedAt": "2026-12-02T22:32:43.657322+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-02T13:34:48.808152+00:00",
-      "count": 40
+      "lastSuccessAt": "2026-12-02T22:32:43.657322+00:00",
+      "count": 41
     },
     {
       "id": "national",
@@ -20,10 +20,10 @@
       "label": "United States religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (\"United States\" OR U.S. OR \"U.S. Supreme Court\" OR Congress OR federal) when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28%22United+States%22+OR+U.S.+OR+%22U.S.+Supreme+Court%22+OR+Congress+OR+federal%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-12-02T13:34:48.808152+00:00",
+      "checkedAt": "2026-12-02T22:32:43.657322+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-02T13:34:48.808152+00:00",
-      "count": 21
+      "lastSuccessAt": "2026-12-02T22:32:43.657322+00:00",
+      "count": 9
     },
     {
       "id": "cns-texas-rss",
@@ -32,9 +32,9 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2026-12-02T13:34:48.808152+00:00",
+      "checkedAt": "2026-12-02T22:32:43.657322+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-02T13:34:48.808152+00:00",
+      "lastSuccessAt": "2026-12-02T22:32:43.657322+00:00",
       "count": 0
     },
     {
@@ -44,13 +44,28 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2026-12-02T13:34:48.808152+00:00",
+      "checkedAt": "2026-12-02T22:32:43.657322+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-02T13:34:48.808152+00:00",
+      "lastSuccessAt": "2026-12-02T22:32:43.657322+00:00",
       "count": 0
     }
   ],
   "items": [
+    {
+      "id": "52f3866116b136b5",
+      "title": "Texas T-Mobile Manager Files Religious Discrimination Charge Over Sunday Work",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNblhxeF9GS0VFNjdFcFRleklwNGtyTVBTQmMwajREdXltMjQtd2x2bkJhUVdlR0R2WjJlcGNuMXdhalNsZWVGZk9jMDRGaFdXZkNrZDgycGtKbklOZHFhN3ZvVVF2eDE3ZUhVNG9ZTHhnb2FveGhVblFLdWhteEZIR2lWVGlsNzhycHJCaGNySGxnVUJjcjltcnY4OGVHNjJrblJzbmFNRHdvcXd1NE5MUmtIRQ?oc=5",
+      "publisher": "Texas Scorecard",
+      "publishedAt": "2026-12-02T22:15:56+00:00",
+      "scopes": [
+        "Texas"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "national",
+        "texas"
+      ]
+    },
     {
       "id": "557284646492cf4f",
       "title": "Fires damage two mosques in Texas, sparking calls for investigation",
@@ -105,7 +120,6 @@
       ],
       "scopeVersion": 1,
       "feedIds": [
-        "national",
         "texas"
       ]
     },
@@ -124,39 +138,11 @@
       ]
     },
     {
-      "id": "9aa068a0d67bbbb0",
-      "title": "“Absolute religious freedom in Tamil Nadu”: Congress MP Karti Chidambaram says traditions followed without hindrance",
-      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOc0NWaHpQdFhYMWZEY1g1S1NzQ1hVTy1fMTVqMGg1bWlNUDlfcUFnUHVNODZNcnlxNE84R1dYSllwdEIwcmN0QzdPNXhuNEhSV3Z0R01mYldhd2gxNDJYenBkVlN6U2w4bm1LaElXUkE5UmFIckRtTFdEV0dWejZQSF9sZGk2YlBwWGJsLVo3NG1hOEFrR1cyOGFpQ0t4SGxKQnRhS2Y4eHJHSFI1amw1elVRZ3hLYnNSaUQ5bEE4Y2JzWkJRdGJRQmtpZ1Z1Z0otMjJWMVNwTGdxQTEwTkFJQjFoVzN1dTRmTVl6aGtzRXNzV25YSG1KU2lDRlplQTA3WTJxZHV0MThELW1jeVlOSVhPOA?oc=5",
-      "publisher": "ANI News",
-      "publishedAt": "2026-11-28T05:38:00+00:00",
-      "scopes": [
-        "National"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "national"
-      ]
-    },
-    {
       "id": "90dbf403243d33c7",
       "title": "Are Texas Republicans Trying to Criminalize Same-Sex Weddings?",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeXVPbFV0YmtxREJHUV9OdWtya3MwZTNOdXU0dEVrWTlkaFh1b0Z6dEx3WEZ5c2I1Y3lmSXVrNWpCQXAyZzMybzNLNFQxcFN3VGduM2JnRUhEdzVPWXYzS0I5TXByVU5pbjVXRkQ0aE5uWUhjd2RET2oySXBQMXpUelFPWWtHVXVCTWU4VmhVVWthYkxaQ1p6VXJqUQ?oc=5",
       "publisher": "Newsweek",
       "publishedAt": "2026-11-26T20:37:00+00:00",
-      "scopes": [
-        "Texas"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "texas"
-      ]
-    },
-    {
-      "id": "dcfe20c2693c3110",
-      "title": "Texas AG-Elect Won’t Defend Ten Commandments School Law",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRlhWdUQ4VVNjM1BoSlFPQk9TMWl1c3FSck5kM1YtU2JXNmtGb2RqU2txSDN1eFNWcUItdlBNRXlLVjNvaU92Q3h2YmxTazBoLVRkRk40ZlNFaC1KX2NNZ3R4T1pXb1Y5UHJfYVpRMFpLT3pnZmlad3Uxb3NmNnVsTQ?oc=5",
-      "publisher": "Law Commentary",
-      "publishedAt": "2026-11-25T12:37:00+00:00",
       "scopes": [
         "Texas"
       ],
@@ -176,7 +162,6 @@
       ],
       "scopeVersion": 1,
       "feedIds": [
-        "national",
         "texas"
       ]
     },
@@ -186,20 +171,6 @@
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ3dQa2J6SUdqUjlXdGdFSlZCaDBUTktIZmNwMFdXY3p1YkFMRENWNVlCeGJYU3hDN3F2dW9CaHhVaGJsUWJZbk10Tzc5MExzQ0dnQTdlRkw4TXJQM0pjQWxPY0pSaFJFekVmWE5kdEZGUGlEX0oxT29DYkZVYUN0ak9GMmgteS13V0swU0x1TW5QYXZrR2JpbzA3c0VZMnRhUXZVb1Zia0s4OHBjX1pR?oc=5",
       "publisher": "The Maine Monitor",
       "publishedAt": "2026-11-24T19:49:39+00:00",
-      "scopes": [
-        "National"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "national"
-      ]
-    },
-    {
-      "id": "c49464a44f572595",
-      "title": "‘Selection Is Based on Merit’: Rijiju Hits Back at Congress MP’s Religious Discrimination Claim Over Siraj",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOT0xjY29sdUZTdlY3NDlHOWM1ZjJ6UV8zeXJZc0RMcnhET3diSHZPWVZGMzFwS3VkMlprd1dFdDByYUw3ZmtkU2liQlhEUktiQW5HYUJMeWZyRnZKelRGTlVJVzBoSzZXN2VrcFNkWkhsQmhtbUVHNkxBNklTYlBWelM2Q0FfdDQxcTZyNWNsWFJvSWRwM2Rqbk5SMS1WMGgxN0ZabUZiazR3VlJxcHVBbnJYZHlfY0pxS1l3emZhTFhrVkxHREo2VmpRTQ?oc=5",
-      "publisher": "The Observer Post",
-      "publishedAt": "2026-11-21T15:06:20+00:00",
       "scopes": [
         "National"
       ],
@@ -220,20 +191,6 @@
       "scopeVersion": 1,
       "feedIds": [
         "texas"
-      ]
-    },
-    {
-      "id": "8c9730a06091f940",
-      "title": "“Because His Name Is Siraj”: Congress MP Alleges Religious Discrimination Over Mohammed Siraj’s Omission From Indian Team",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQaGh4WEY5SzhCY3FpMExQa0FHZzVtMzNxSGpDS28tdHV3V0VsUThSX1hza1hZNzhxa0YySmtxTW1XUnQ0M0pzT3QwYl9KTnc4Tl95ejU3TDdDWGhRYURlOElzYTVfZWMwNHJzSkM3ZnVvVU04Zk5uVDdjTzJMelUtN1lNQUtUb1R6NEFJQnN0aklqc1NTUmwxd1A1QnEtNDNqV09VeXo4QnNHaFVUTVpfalRQaTV5NDRsdHN5T3RqMHlKZWVodXU3VHlzVjh6OUlFODN1NHJ5b3E4Rmk4VExwVkhQRlg0QjhMLW5Ccm13?oc=5",
-      "publisher": "Sportscape Magazine",
-      "publishedAt": "2026-11-20T08:00:00+00:00",
-      "scopes": [
-        "National"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "national"
       ]
     },
     {
@@ -290,20 +247,6 @@
       "scopeVersion": 1,
       "feedIds": [
         "texas"
-      ]
-    },
-    {
-      "id": "5ccd48253d79a643",
-      "title": "Supreme Court to hear religious liberty case over home prayer gathering",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNa0V4Qkc2dGc2cEdMSmVzMGMwRWQ1SmxSTFdPRTk2eF93SVl3d0lXV1c2MWFxQ3dza194MzhLUXVfZGl6b01FZjNXMWUxX1BwaTQwUlJhb2dCSklfQ0NmelhnTExBbmxteVV3RnZKdTdOUmN3ZkdvakZxcmNqZkprbWRPN0Rxd1lsRU9PYTE1VjFBRDNsVXFxZGN5a3NIRGZoM1JITk9YdWV6UUY2R0Y1X2w3SQ?oc=5",
-      "publisher": "The Christian Index",
-      "publishedAt": "2026-11-19T08:00:00+00:00",
-      "scopes": [
-        "National"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "national"
       ]
     },
     {
@@ -391,6 +334,20 @@
       ]
     },
     {
+      "id": "3228635c566028f2",
+      "title": "Hinojosa Wants to Remove CAIR’s Terror Designation—a Wrong Move for Texas",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWndLem5wT3FadGFNQ2pCcExPdWNvS2k4TEcybUR0OEsyMEJncXFYQWRDRHllZWFDX2hleXg3Z2xVNHdIWVVkaFgtSDJDcmxncVoxczBkNTVpamN2RlgwUjhJazdTTEFYdmJpUEQ5cWljQ19iRTZwek95a3htWlBTWEx6eThZUQ?oc=5",
+      "publisher": "The Daily Signal",
+      "publishedAt": "2026-11-18T08:00:00+00:00",
+      "scopes": [
+        "Texas"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
+      ]
+    },
+    {
       "id": "4c6349e2e5f7c313",
       "title": "‘This is not assimilation’: Bo French questions Chhath Puja celebration in Texas",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUUhPbnpCN3p6dEY3SkVtanNkVm1EaTcxdHFmNFZsZlpwT3JVN19MVF85d3JNSm9oZXhSTThkSVRDYUlXR1V2akZjbDRaZl9pQWd2ZExVYVktM1hwRU1VdEJlc04wUFZaRlBSd09vTGgzS2NqS01KNndnUXlRSnllbUU4ZnZiUFdnempUaXRvSkZlbU5xSzdmVF9uWnJwcmg0cWpfUHZnSGRyRWFBYWdFZ2Y4T3ZOZm00RkhMVTl2bnpKUjZqVXNpVw?oc=5",
@@ -415,7 +372,6 @@
       ],
       "scopeVersion": 1,
       "feedIds": [
-        "national",
         "texas"
       ]
     },
@@ -501,7 +457,6 @@
       ],
       "scopeVersion": 1,
       "feedIds": [
-        "national",
         "texas"
       ]
     },
@@ -534,34 +489,6 @@
       ]
     },
     {
-      "id": "8705d2ef3d47441f",
-      "title": "D.C. Dispatch: What N.J.’s members of Congress did in Washington this week",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUmtjRkhnQzg5ZkZMc0lNSDZxNk1UNXBJNkpEV1NzMTZhUDBOWTdJT3lqb0hucFRUUTd2WUxEX3V3UzNzcGUxRHE2QWh6YnFDekJvRVd5VGpER2VGNEhkaklBTXRhSkxlZGM1dFFmNmswOWxOeUc5bW90MkozSlY4M005Wll4M0NvXzhOdDRieDU3Q0RIang3dEE0Q2w5R3dham5qeW5NTjQ0TTR4TlBaUw?oc=5",
-      "publisher": "New Jersey Globe",
-      "publishedAt": "2026-11-13T08:00:00+00:00",
-      "scopes": [
-        "National"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "national"
-      ]
-    },
-    {
-      "id": "ccc9e12dd4d30104",
-      "title": "Cissie Graham Lynch Vows to Defend Religious Freedom at Senate Confirmation Hearing",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSGxsUllTSzF0ZWNBZkExLUVJbTRXS1FWZTdjYnNCSHU4cklFUzU0V3p3UHRZT09EbF9mSk1JNGpEYWJCOEluZV9tMi1scGd5anNfMGl3Xy1lZnh1LTM2cTBaV0xxWkxndUViemE5ZFZ4Z0V4ZGZoRGRCWUVQOVhYaENyS25tenIzZHAyZExLSlNERXhPajV2Z1BKQjlNbUtWd2gxR2tMeUlnZw?oc=5",
-      "publisher": "Christianity Daily",
-      "publishedAt": "2026-11-13T08:00:00+00:00",
-      "scopes": [
-        "National"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "national"
-      ]
-    },
-    {
       "id": "166084e23c5b74ba",
       "title": "Texas Chief Justice-Elect Takes Aim at Christian Judges Over Same-Sex Marriage",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ2dVZ2tUMnd3Q3Q5WUFhM0xveTFySWx3XzQyb1RVR2JpZlkwNGlTVk42ZzJsb2tWZFJVTG95b3ZLLWJwT2FUazhDSnlXUmNlbml6UEhielNMWjMtaVZhTWV3M1BEcERGQTNDeGRWbThCYmxZMGJlRVNad25pbVhpenFxb2huUVY2MVV0ZlQybVZMNkcyeFVtTGtpMU16Zklmb1NrTlZQaFc0czg?oc=5",
@@ -573,20 +500,6 @@
       "scopeVersion": 1,
       "feedIds": [
         "texas"
-      ]
-    },
-    {
-      "id": "84413573ddad7ab3",
-      "title": "Olawepo-Hashim presents religious freedom, security plan to US Congress",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYkM0cEVBQ2xxVXBZWEg4UU51dkNSZ3NiTTRYOEdMUVdJU2twQ3lYVno1MHNSLVFqZ2Z4Slliam9iaUVlSUpVb3BWSFFaSTEtUElUbVdjTkVOS1EzQ2JFSHFlazYyWlE2NEhyRGhNeExXRENXbUFRSW9Jdmp4UzdRN2hSTHhwdXAyVFBzMUtqME1oblBaM3c?oc=5",
-      "publisher": "Punch Newspapers",
-      "publishedAt": "2026-11-12T08:00:00+00:00",
-      "scopes": [
-        "National"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "national"
       ]
     },
     {
@@ -786,38 +699,24 @@
       ]
     },
     {
-      "id": "bf687b06527fc2c1",
-      "title": "Bishops urge religious liberty language in IRS school discrimination rule",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOS3pQVmtnSnpra3J2V3ZlaWZfdUNBa1dsMHBkNkRyMU9DSUdlY041STdpZ0J0NWtBbF9LZ2o0MjlTQ3k0RzJyc3dXdGgzNUtSSEpLNHBueURNQUl1TlZ2bDVTbmVnbjVwbkU2TTBKU250bEM1ZkhZNWRwNHcxR0lvc0prZURhLWhpaXI3U19ENHFNNGlJWl9LYWljcUVIVGZDRDFCWHFINW54YjQ?oc=5",
-      "publisher": "EWTN News",
-      "publishedAt": "2026-11-03T08:00:00+00:00",
-      "scopes": [
-        "National"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "national"
-      ]
-    },
-    {
-      "id": "cab82ba9aff1920b",
-      "title": "US Supreme Court leans toward Catholic preschools' challenge to LGBT protections",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMWNXTWlKX2RidWxwem9kbTNLdFhKTkVDMHNvbU5PNGVrdzJmaC1YSExYYWUwNE9Ib2dyN2VWckg2UDdfNGU0dVpzWEV2d1BQQVJzczZUMm1FbC1hRFphOXJNSHRvT2twRUdMS3VLaEh2ay1Lcl9wYnM1TS1YWlpqSWM5UE9TRTd0SXNrWU9YOUw2T05GYUtVeFhyR056WTdCTm5fMDdoUnEybjNVN2pMaGFXVW55bkFSQnZyRmVJUQ?oc=5",
-      "publisher": "Reuters",
-      "publishedAt": "2026-11-03T08:00:00+00:00",
-      "scopes": [
-        "National"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "national"
-      ]
-    },
-    {
       "id": "77d4106f9563c11f",
       "title": "Supreme Court takes up religious liberty, LGBTQ rights in Catholic preschool case",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT0U0b19ySGk4eUJIbHREaVA1X2paaVc4ZjdFd21sUmhZV09fUVpJZ2hVWE5uX0ItOWRoMHpyTFFWNUdMekVSVEZTcVlmR3U5bjR0T0hJalR6eldTUkh0Vm13N2ZlcVpxVU5PS2FJLUc3WGdjcFhvSGp3WktoY1pOOXI0Q3J5SUNwM2phdkc0TnI0UjR6UVF2ZE1PUi1iZWN2ZFhxRml6NGs?oc=5",
       "publisher": "National Catholic Reporter",
+      "publishedAt": "2026-11-03T08:00:00+00:00",
+      "scopes": [
+        "National"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "national"
+      ]
+    },
+    {
+      "id": "bf687b06527fc2c1",
+      "title": "Bishops urge religious liberty language in IRS school discrimination rule",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOS3pQVmtnSnpra3J2V3ZlaWZfdUNBa1dsMHBkNkRyMU9DSUdlY041STdpZ0J0NWtBbF9LZ2o0MjlTQ3k0RzJyc3dXdGgzNUtSSEpLNHBueURNQUl1TlZ2bDVTbmVnbjVwbkU2TTBKU250bEM1ZkhZNWRwNHcxR0lvc0prZURhLWhpaXI3U19ENHFNNGlJWl9LYWljcUVIVGZDRDFCWHFINW54YjQ?oc=5",
+      "publisher": "EWTN News",
       "publishedAt": "2026-11-03T08:00:00+00:00",
       "scopes": [
         "National"
