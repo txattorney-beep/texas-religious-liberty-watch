@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-02T04:21:32.585898+00:00",
-  "checkedAt": "2026-12-02T04:21:32.585898+00:00",
+  "updatedAt": "2026-12-02T11:03:17.821636+00:00",
+  "checkedAt": "2026-12-02T11:03:17.821636+00:00",
   "status": "ok",
   "sources": [
     {
@@ -9,10 +9,10 @@
       "label": "Texas religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (Texas OR \"Fifth Circuit\" OR \"5th Circuit\") when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28Texas+OR+%22Fifth+Circuit%22+OR+%225th+Circuit%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-12-02T04:21:32.585898+00:00",
+      "checkedAt": "2026-12-02T11:03:17.821636+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-02T04:21:32.585898+00:00",
-      "count": 22
+      "lastSuccessAt": "2026-12-02T11:03:17.821636+00:00",
+      "count": 20
     },
     {
       "id": "national",
@@ -20,10 +20,10 @@
       "label": "United States religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (\"United States\" OR U.S. OR \"U.S. Supreme Court\" OR Congress OR federal) when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28%22United+States%22+OR+U.S.+OR+%22U.S.+Supreme+Court%22+OR+Congress+OR+federal%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-12-02T04:21:32.585898+00:00",
+      "checkedAt": "2026-12-02T11:03:17.821636+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-02T04:21:32.585898+00:00",
-      "count": 25
+      "lastSuccessAt": "2026-12-02T11:03:17.821636+00:00",
+      "count": 21
     },
     {
       "id": "cns-texas-rss",
@@ -32,9 +32,9 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2026-12-02T04:21:32.585898+00:00",
+      "checkedAt": "2026-12-02T11:03:17.821636+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-02T04:21:32.585898+00:00",
+      "lastSuccessAt": "2026-12-02T11:03:17.821636+00:00",
       "count": 0
     },
     {
@@ -44,9 +44,9 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2026-12-02T04:21:32.585898+00:00",
+      "checkedAt": "2026-12-02T11:03:17.821636+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-02T04:21:32.585898+00:00",
+      "lastSuccessAt": "2026-12-02T11:03:17.821636+00:00",
       "count": 0
     }
   ],
@@ -183,6 +183,20 @@
       "title": "Democrats to take control of Texas education board, setting stage for curriculum debates",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPdG5rWmY3S3I3Q2k5R1EwTUUtUXY5WXFqeG5oZEt1UlJ3bnNfelREa2ZmZ1AyZlpvZmc2MGdxaUdtR21aQjdLaWo0em41cDBVOXJORXFDNDV0MGRTWUNpUWZ1b2I3Ukxfd2Y3eXgzOXdiS2IyZmN2X2kwOXJBTGZBTHdybERaUlhFR08tZzliSXpPRWZyWVVkVGVfRzFKeWQ4X0Z6Sm9sTXF1dVhGOEczbzFONTJUVGFGRlR5QndsQnJfZFoxZE1McHVkQVdPemRINGM5UWdIa3dEUFcxeHlvbnctLVNKNmPSAe8BQVVfeXFMUHlUNTBGaEYyUmRESmU3dndDQldLa0lzMGlIX09fNl9iUXdZYmZncThubUZLV0lOTHdGNDdzeEZxeHZXeHJRR3BuVDlZajFMVFdELTlJNGZxVmx4dktfSDhYRm1WaFFMLTRqVW9mcHZYOVJOREQ1UVBqYjFyZDJsbG5wWi1tMlZCdXdHOFpLU2xBR3RaaDl4Z1RQQlBtY3hCeEdBNTRlSzI3ZzRaTXlGXzM2WDJxM0VSbUhpOXlfTnVVUjRxNUVKczNkbDFRNXJKb180X0xrUkZHOFAwQXZSNjJlR3E1X21ZQVZ5ZTZqa28?oc=5",
       "publisher": "NBC 5 Dallas-Fort Worth",
+      "publishedAt": "2026-11-19T08:00:00+00:00",
+      "scopes": [
+        "Texas"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
+      ]
+    },
+    {
+      "id": "bd6f902757bc37e4",
+      "title": "Texas Spent Millions on a Divisive Reading Program. Will It Pay for an Overhaul? – The 74",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbngycUh1ZnRKUjdIT0hpeVZOQWNGX0JrNFMyRDJlYWJRWWJaUFdvMERvT0phcG1tbVVPVmFxeHJrWTFocFNadHI2b0J1cmZZYlpZcHR3dW9FMFd4WnBFYVp4NGNfWEQ3XzhJcnZDMDZVdWJEUjJSRGFOSFFsNzNrREEwMXpSdlBsTnBZLXV3M2pmem9EZXFLSDk0bEJQeVJzR3BDZHVoYm10amNiajFpV2dXbEFzX28?oc=5",
+      "publisher": "The 74 Million",
       "publishedAt": "2026-11-19T08:00:00+00:00",
       "scopes": [
         "Texas"
@@ -418,20 +432,6 @@
       ]
     },
     {
-      "id": "fe2671b5d21a4a6d",
-      "title": "Conservative legal organization challenges Texas chief justice-elect's priorities in upcoming term",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQemdiSVRNZWNqeEVwZTFtNkNxUFRJMUJGR2NjWVZzS0xNdHdMVGhOdDlTX2ZfNHdnRTlmbmtLSDdKd1owVE9sbzJBWldXZ2VRRjVraHRmaE1PZm1fT3F0bzJtcGlyZGJtcEloeVp4YXh3Q3NmR3ladWJJVGVtcmxaX09ubkZyVkEwdVBadUd4VGNZbzA3emVtWHJSdm5tNzVo?oc=5",
-      "publisher": "Texarkana Gazette",
-      "publishedAt": "2026-11-10T08:00:00+00:00",
-      "scopes": [
-        "Texas"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "texas"
-      ]
-    },
-    {
       "id": "ead86e9181085c90",
       "title": "How the Fairview Texas Temple dispute unfolded in North Texas",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPLWFXdVhNanl1bEJjWjdTM0UxU1MydnNHZHpfZ0Y1OUtWYzFSelJ3SmVvZXRpOHdycnJqSzhxTExUbm56SWx2dnF1dnl4Uy1qYzlFc1pvZVhKb2pBOVFhNGZIdThjU3JGYVdwV0dCbV9xcDdmZE95UXJ6YkZDdGltX1pjZDg?oc=5",
@@ -572,20 +572,6 @@
       ]
     },
     {
-      "id": "3a548b7867b3dbc3",
-      "title": "4 church-state issues to watch at the Supreme Court this term",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZGZOR3RSYk1HOG05bXBJckJfQnFvZnFTR2c5VXhYN0VxLUpiOHBWbTdHckVQSHkzbzU4a1FPSDFrQmN1eEdrS1ZBWWtCdklWajFvNVpuN3lkaTBMY1NzWVBIR2piNlc0UzZWY2tUYkxTLUJXd3VIS2xlNGthc3E5Sw?oc=5",
-      "publisher": "Americans United",
-      "publishedAt": "2026-11-03T08:00:00+00:00",
-      "scopes": [
-        "National"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "national"
-      ]
-    },
-    {
       "id": "cab82ba9aff1920b",
       "title": "US Supreme Court leans toward Catholic preschools' challenge to LGBT protections",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMWNXTWlKX2RidWxwem9kbTNLdFhKTkVDMHNvbU5PNGVrdzJmaC1YSExYYWUwNE9Ib2dyN2VWckg2UDdfNGU0dVpzWEV2d1BQQVJzczZUMm1FbC1hRFphOXJNSHRvT2twRUdMS3VLaEh2ay1Lcl9wYnM1TS1YWlpqSWM5UE9TRTd0SXNrWU9YOUw2T05GYUtVeFhyR056WTdCTm5fMDdoUnEybjNVN2pMaGFXVW55bkFSQnZyRmVJUQ?oc=5",
@@ -605,63 +591,6 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT0U0b19ySGk4eUJIbHREaVA1X2paaVc4ZjdFd21sUmhZV09fUVpJZ2hVWE5uX0ItOWRoMHpyTFFWNUdMekVSVEZTcVlmR3U5bjR0T0hJalR6eldTUkh0Vm13N2ZlcVpxVU5PS2FJLUc3WGdjcFhvSGp3WktoY1pOOXI0Q3J5SUNwM2phdkc0TnI0UjR6UVF2ZE1PUi1iZWN2ZFhxRml6NGs?oc=5",
       "publisher": "National Catholic Reporter",
       "publishedAt": "2026-11-03T08:00:00+00:00",
-      "scopes": [
-        "National"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "national"
-      ]
-    },
-    {
-      "id": "64347c6589ae9f1e",
-      "title": "UPDATE: Supreme Court to hear case on religious freedom and Colorado’s universal preschool program",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTEhybS1LY3JCS1BoZ2dVZWYzdWxlN2NST3ZJMVNTTzFPREJjR1NRUlJKUkx0Y2FibXhGR0N5eGZCMjBmcnBKemtMQktGd0ZSMFRoWS1jNEd1dmpfTE5RSTdRamlMVlFPamRPQjR0dVZYVFJneGY5cjBBNXVua2xJLUdQRTQ5Sy1KUHNzNjM1emNjWFZUVHU3bzd1blZKSEZpM0ZoWlVIRFlYVzI3b3pQSUNwcklPRkp4X2c?oc=5",
-      "publisher": "EdSource",
-      "publishedAt": "2026-11-02T08:00:00+00:00",
-      "scopes": [
-        "National"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "national",
-        "texas"
-      ]
-    },
-    {
-      "id": "c412f1c24cbb8747",
-      "title": "Christian nationalism and Israel weigh on Texas Jewish vote",
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOWnluQzZEVFRMMnNXVDBYdmFRLVRiY25JdlZpNTdLSmRFMENuakdJWFdCeTE2VHBTTks0d1VyMk9RY0N3RXY0eFhINTRQUF84NmlCVjVieEtKWnYxU2ppM0c3dzdxZEQ1WTA4UC1ZTnI1bDdkajc3MXZyQ3JlWTVWYkl6bnN6aWZMTjVtcmM5Tmk0TGFRRkpzTjAxTGhESHd3QjRaUU8yYW9jOGJkdXYwRE5GWGRVQlk4VVpPVDRNQnNpUzlaVklRU2dXcEQycG9fNkJIYkg3Q3laTjRELU9FaG5VR19QbHZTU0poYnB2MXpxTGNrUENCUU1mX3lUNVhYZ3BFczBvcWVIaC1BbGhpWEVB?oc=5",
-      "publisher": "Haaretz",
-      "publishedAt": "2026-11-02T08:00:00+00:00",
-      "scopes": [
-        "Texas"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "texas"
-      ]
-    },
-    {
-      "id": "ce7fa058f5ee922d",
-      "title": "Supreme Court to hear religious liberty fight over Colorado's universal preschool program",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQd2VkVmZ6VDNPRkg3WjJRbVlxeGZfeGdiQjREc0tNVHoza0ExdWI5QUw0a2V1Z25uc3pxUHNLWFpjRzdoUkRlZktudHIxOWJ0c3pVRFF4QWpSOE5zWHB0U3VXZ0hOcU5MV0dvQjBwc3hYQmRHVTk0OHZzcGswdGY0MVlNZmI1czlINlFzS1dFbkZnSnFtbzRwRWlOWTZaVEVsOVFxUVNqMUlGck43aUI1MA?oc=5",
-      "publisher": "CBS News",
-      "publishedAt": "2026-11-02T08:00:00+00:00",
-      "scopes": [
-        "National"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "national"
-      ]
-    },
-    {
-      "id": "ba12caccac67d3c7",
-      "title": "Colorado’s War on Religious Liberty Heads Back to the Supreme Court",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbmpOd3RaalFpZkNTck4xY3UxY0lKcGdiNjFRUGp0UjF3RThoQjl3d3ZTWUdUeEJKQzFxRzZZY1RCVDhTZUFxZnF6bXpPRDNtYkVoQ1NsN1Jva2JmdDYzeGpBdEFuY2JPTllYN1M2MXIteFNSc3ZhQzBNVldHdjNlakctUmpuaDBhRHNNS08wcEF2VTBYZVJ1allULXZYOFp0dVhCXzBpS0E0ZEptMlE?oc=5",
-      "publisher": "Focus on the Family",
-      "publishedAt": "2026-11-02T08:00:00+00:00",
       "scopes": [
         "National"
       ],
