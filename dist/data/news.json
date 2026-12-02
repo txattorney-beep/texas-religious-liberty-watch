@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-02T11:03:17.821636+00:00",
-  "checkedAt": "2026-12-02T11:03:17.821636+00:00",
+  "updatedAt": "2026-12-02T11:30:07.605862+00:00",
+  "checkedAt": "2026-12-02T11:30:07.605862+00:00",
   "status": "ok",
   "sources": [
     {
@@ -9,10 +9,10 @@
       "label": "Texas religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (Texas OR \"Fifth Circuit\" OR \"5th Circuit\") when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28Texas+OR+%22Fifth+Circuit%22+OR+%225th+Circuit%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-12-02T11:03:17.821636+00:00",
+      "checkedAt": "2026-12-02T11:30:07.605862+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-02T11:03:17.821636+00:00",
-      "count": 20
+      "lastSuccessAt": "2026-12-02T11:30:07.605862+00:00",
+      "count": 39
     },
     {
       "id": "national",
@@ -20,9 +20,9 @@
       "label": "United States religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (\"United States\" OR U.S. OR \"U.S. Supreme Court\" OR Congress OR federal) when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28%22United+States%22+OR+U.S.+OR+%22U.S.+Supreme+Court%22+OR+Congress+OR+federal%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-12-02T11:03:17.821636+00:00",
+      "checkedAt": "2026-12-02T11:30:07.605862+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-02T11:03:17.821636+00:00",
+      "lastSuccessAt": "2026-12-02T11:30:07.605862+00:00",
       "count": 21
     },
     {
@@ -32,9 +32,9 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2026-12-02T11:03:17.821636+00:00",
+      "checkedAt": "2026-12-02T11:30:07.605862+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-02T11:03:17.821636+00:00",
+      "lastSuccessAt": "2026-12-02T11:30:07.605862+00:00",
       "count": 0
     },
     {
@@ -44,13 +44,27 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2026-12-02T11:03:17.821636+00:00",
+      "checkedAt": "2026-12-02T11:30:07.605862+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-02T11:03:17.821636+00:00",
+      "lastSuccessAt": "2026-12-02T11:30:07.605862+00:00",
       "count": 0
     }
   ],
   "items": [
+    {
+      "id": "557284646492cf4f",
+      "title": "Fires damage two mosques in Texas, sparking calls for investigation",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9nM0QtdEw0X0o0RW1QRm1Od18zWmNjQWxmQWl3YW5VZEp6OHhfWDc3UEN0RVdVQUNYRUFsaDRueGVnYkJ1cndITHZOUVZ3MXRfVzJZ0gFTQVVfeXFMT2czRC10TDRfSjRFbVBGbU53XzNaY2NBbGZBaXdhblVkSno4eF9YNzdQQ3RFV1VBQ1hFQWxoNG54ZWdiQnVyd0hMdk5RVncxdF9XMlk?oc=5",
+      "publisher": "Aaj English TV",
+      "publishedAt": "2026-12-02T05:24:38+00:00",
+      "scopes": [
+        "Texas"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
+      ]
+    },
     {
       "id": "887b16ed07a703b3",
       "title": "Democrat Texas AG-elect won't defend Ten Commandments law at Supreme Court: 'Law is unconstitutional'",
@@ -91,7 +105,22 @@
       ],
       "scopeVersion": 1,
       "feedIds": [
-        "national"
+        "national",
+        "texas"
+      ]
+    },
+    {
+      "id": "9c5b763fb684d17e",
+      "title": "Texas attorney general-elect refuses to defend Ten Commandments classroom law",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYU5Dbk5RaC1sY2d5UktveE0tcmlmQUI2LTF6bi1JTW1ONXg1ZGg2WlNBN0dld2F0ejdoMFkzdC15WTRLS1J5T0xLcW42dnBvLU84SXFBeXU2M3VVNmxta1E1QkNwQVhrclNnVFV6bmFkVGFPTlFnUjZ6V1NNOFdDd2pEVllrRS1SVWFOVUdHRk9MWDBmMG1aS1pFNEJzWUZxZng2cS1LMHJKQ2vSAbABQVVfeXFMTlpjMHJsUDFMTE1tSHlyaUNIc1kzeXRGQ2t5VEROVUxEQzA4UlVXWHJuNDdseE5COXJ4b29Yc0RNZFVLeWJNVjB4WThlUllvMGFBTHZSTTdmNHdQWUJYS2RZNzdtdW5KakM3NGMyTFYwcUtlVzBvZ2RnS3RmT2hMdWpCa1FZUmhsMkVrOWFCSWhVRFFZVDk4ejBOWndpNVp2al9CZU1ubGNmbFlmSkt2OGM?oc=5",
+      "publisher": "Fox News",
+      "publishedAt": "2026-11-28T10:32:06+00:00",
+      "scopes": [
+        "Texas"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
       ]
     },
     {
@@ -109,6 +138,34 @@
       ]
     },
     {
+      "id": "90dbf403243d33c7",
+      "title": "Are Texas Republicans Trying to Criminalize Same-Sex Weddings?",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeXVPbFV0YmtxREJHUV9OdWtya3MwZTNOdXU0dEVrWTlkaFh1b0Z6dEx3WEZ5c2I1Y3lmSXVrNWpCQXAyZzMybzNLNFQxcFN3VGduM2JnRUhEdzVPWXYzS0I5TXByVU5pbjVXRkQ0aE5uWUhjd2RET2oySXBQMXpUelFPWWtHVXVCTWU4VmhVVWthYkxaQ1p6VXJqUQ?oc=5",
+      "publisher": "Newsweek",
+      "publishedAt": "2026-11-26T20:37:00+00:00",
+      "scopes": [
+        "Texas"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
+      ]
+    },
+    {
+      "id": "dcfe20c2693c3110",
+      "title": "Texas AG-Elect Won’t Defend Ten Commandments School Law",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRlhWdUQ4VVNjM1BoSlFPQk9TMWl1c3FSck5kM1YtU2JXNmtGb2RqU2txSDN1eFNWcUItdlBNRXlLVjNvaU92Q3h2YmxTazBoLVRkRk40ZlNFaC1KX2NNZ3R4T1pXb1Y5UHJfYVpRMFpLT3pnZmlad3Uxb3NmNnVsTQ?oc=5",
+      "publisher": "Law Commentary",
+      "publishedAt": "2026-11-25T12:37:00+00:00",
+      "scopes": [
+        "Texas"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
+      ]
+    },
+    {
       "id": "6c75aec1edea0ac8",
       "title": "The Supreme Court’s Next Big Battles: Executive Power, Gun Rights & Religious Freedom",
       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNU25vYkxiLUpDelVORUZGVWs3LUdlcTlrQjByb1N4NWNUM0Ryc0FQM0dtZm4xVWRQSndYU0FjU1NpcWhkOUUwdTJhZVFZcmdSeFNMS3RqdGhvMmZINGJ4a3UtOE9La0VmWV9lOTdzVHdLVVJLb3JsRWl6REN2X2FMeFF6N0l0T2NwWjRkWkE2OHJqY0VsU0JCdjlhNVJfMFFJcTA3cDdCcUFNREhOVVJjZ0lNZy1tM0VCb3JQMklpa3JVdlhscHNIM3h2X3UtV1lLVTBna0hEX1VTbldxb043NFdoR2p2aWV5ejBFSjQ0ODFGYlhfd3Bj0gH_AUFVX3lxTE1GekxER01TSHBLMVlwT29Zbl9PMEc2cFJZd1lnWk51UUZSMFZzeWk0c3RZTTB6NzNHaTRqaUVLanI3SFBXLTNvX1RUeW1mYWc4X2xkUkRqaGhrN0d0dVpvTkNnUk44OF84ejdZWGdlRnU0OVk3QXpGMmNMazJ4bUxubndoRXVkRm5NN0hOR1JrT3NOdFo5M29kdlVmMjJiakZnb0ZSRURHdWE5V1N6R19TeFRYaXJ4MmtQUnZ3c0RGZ1EzMFkzZ1FEc0Q5dlhxMFkxVzVsaUx3d0pQblhMdC1IZm45d0hyVUgzLVEyX205NTlnSE5aNG1oYkhtQXRSYw?oc=5",
@@ -119,7 +176,8 @@
       ],
       "scopeVersion": 1,
       "feedIds": [
-        "national"
+        "national",
+        "texas"
       ]
     },
     {
@@ -137,20 +195,6 @@
       ]
     },
     {
-      "id": "6a357cb6df284345",
-      "title": "After blue wave, Texas Democrats plan to ‘keep the church’ out of the classroom",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVm8tbWE0Z0Y1aldsM0pFUVVXZndSbS1taDhjcVNVU3RVT1ZnYnZHN1NfQldaZHIwSjNaRFhDb3Y0c1hPTFR1dEhqUVNVblVfTG5iSHp5RGRBZHc5RUFUTXFfZUVWaVBxMUYwSzhKVDZDZG43R1hqMUl6ek84R3BxdHVLbWpqZw?oc=5",
-      "publisher": "The Forward",
-      "publishedAt": "2026-11-23T21:46:37+00:00",
-      "scopes": [
-        "Texas"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "texas"
-      ]
-    },
-    {
       "id": "c49464a44f572595",
       "title": "‘Selection Is Based on Merit’: Rijiju Hits Back at Congress MP’s Religious Discrimination Claim Over Siraj",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOT0xjY29sdUZTdlY3NDlHOWM1ZjJ6UV8zeXJZc0RMcnhET3diSHZPWVZGMzFwS3VkMlprd1dFdDByYUw3ZmtkU2liQlhEUktiQW5HYUJMeWZyRnZKelRGTlVJVzBoSzZXN2VrcFNkWkhsQmhtbUVHNkxBNklTYlBWelM2Q0FfdDQxcTZyNWNsWFJvSWRwM2Rqbk5SMS1WMGgxN0ZabUZiazR3VlJxcHVBbnJYZHlfY0pxS1l3emZhTFhrVkxHREo2VmpRTQ?oc=5",
@@ -162,6 +206,20 @@
       "scopeVersion": 1,
       "feedIds": [
         "national"
+      ]
+    },
+    {
+      "id": "7da43619da2f9331",
+      "title": "Commentary: Why the Texas Baptists’ resolutions matter for Christians in the Middle East",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUUhJejh3UVIwREROM0VzM2xsZzFhMFlRa3lwWEJDN3NvN1VaM19aNFFvcVdiVTZZYTZzaFFRR0xyc0VnTmVnS0VSUDJMZ0NLV0VwaENsRklRUl9EbnZHQVFJYXNxVUU1SUNtSklQS09PdTNIMlFoT2Q4VUhaLURRd1ZlX3Zmc2tIZDR2X1J4YmJtdFdkd3EyRFBDT3BsZXFSZ1BPZnhFbzh1SUd0bXNLV2syWERTWGJBX25US0lJbGw?oc=5",
+      "publisher": "Baptist Standard",
+      "publishedAt": "2026-11-20T08:00:00+00:00",
+      "scopes": [
+        "Texas"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
       ]
     },
     {
@@ -179,11 +237,11 @@
       ]
     },
     {
-      "id": "3589535b74aedbdd",
-      "title": "Democrats to take control of Texas education board, setting stage for curriculum debates",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPdG5rWmY3S3I3Q2k5R1EwTUUtUXY5WXFqeG5oZEt1UlJ3bnNfelREa2ZmZ1AyZlpvZmc2MGdxaUdtR21aQjdLaWo0em41cDBVOXJORXFDNDV0MGRTWUNpUWZ1b2I3Ukxfd2Y3eXgzOXdiS2IyZmN2X2kwOXJBTGZBTHdybERaUlhFR08tZzliSXpPRWZyWVVkVGVfRzFKeWQ4X0Z6Sm9sTXF1dVhGOEczbzFONTJUVGFGRlR5QndsQnJfZFoxZE1McHVkQVdPemRINGM5UWdIa3dEUFcxeHlvbnctLVNKNmPSAe8BQVVfeXFMUHlUNTBGaEYyUmRESmU3dndDQldLa0lzMGlIX09fNl9iUXdZYmZncThubUZLV0lOTHdGNDdzeEZxeHZXeHJRR3BuVDlZajFMVFdELTlJNGZxVmx4dktfSDhYRm1WaFFMLTRqVW9mcHZYOVJOREQ1UVBqYjFyZDJsbG5wWi1tMlZCdXdHOFpLU2xBR3RaaDl4Z1RQQlBtY3hCeEdBNTRlSzI3ZzRaTXlGXzM2WDJxM0VSbUhpOXlfTnVVUjRxNUVKczNkbDFRNXJKb180X0xrUkZHOFAwQXZSNjJlR3E1X21ZQVZ5ZTZqa28?oc=5",
-      "publisher": "NBC 5 Dallas-Fort Worth",
-      "publishedAt": "2026-11-19T08:00:00+00:00",
+      "id": "27f20ad62dcbfa44",
+      "title": "Texas Ten Commandments Law Faces Repeal Effort Following Democratic Election Gains",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbnlMc0h1cXhMT0xaakNKWHJSN3ZQeXE1MEpNcS1COUFTMnhMSVV1eE1WMG1lcDFsMllTUTRIWFNUYXVNd3daaWVIZWtZWVlMR0ROVUNST2pKSDVhZWR5ckp3Zzdfdm1vcF9qUlZIRXVTbmx3LXJZcmVsTjc5QWlaMGRaLXFvbUd5MWE1bEVkYlQzMlFJ?oc=5",
+      "publisher": "Christianity Daily",
+      "publishedAt": "2026-11-19T14:43:00+00:00",
       "scopes": [
         "Texas"
       ],
@@ -193,10 +251,24 @@
       ]
     },
     {
-      "id": "bd6f902757bc37e4",
-      "title": "Texas Spent Millions on a Divisive Reading Program. Will It Pay for an Overhaul? – The 74",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbngycUh1ZnRKUjdIT0hpeVZOQWNGX0JrNFMyRDJlYWJRWWJaUFdvMERvT0phcG1tbVVPVmFxeHJrWTFocFNadHI2b0J1cmZZYlpZcHR3dW9FMFd4WnBFYVp4NGNfWEQ3XzhJcnZDMDZVdWJEUjJSRGFOSFFsNzNrREEwMXpSdlBsTnBZLXV3M2pmem9EZXFLSDk0bEJQeVJzR3BDZHVoYm10amNiajFpV2dXbEFzX28?oc=5",
-      "publisher": "The 74 Million",
+      "id": "9d95df7e4d6a5147",
+      "title": "Texas Muslims welcome pledge to reverse CAIR terror label",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNN2Z6NEFxcFhXeUNoSHJWSlJ6T0szUGMtQVhNNE5KYVBxQ29NRVFybzZoQ3AxbEpyMnBpdnd3LUF2ZHBLdlJSMmwtei1oN0ZaX2F2aGgyeXpHUDBTZ3NvWHBLcGlzYnNIWUQtNUJFV25rRkt1UnFpZlI3QTRpMUFPaUVvLW8tRjFoU3RKSlIwZ1M?oc=5",
+      "publisher": "Muslim Network TV",
+      "publishedAt": "2026-11-19T14:36:13+00:00",
+      "scopes": [
+        "Texas"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
+      ]
+    },
+    {
+      "id": "3589535b74aedbdd",
+      "title": "Democrats to take control of Texas education board, setting stage for curriculum debates",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPdG5rWmY3S3I3Q2k5R1EwTUUtUXY5WXFqeG5oZEt1UlJ3bnNfelREa2ZmZ1AyZlpvZmc2MGdxaUdtR21aQjdLaWo0em41cDBVOXJORXFDNDV0MGRTWUNpUWZ1b2I3Ukxfd2Y3eXgzOXdiS2IyZmN2X2kwOXJBTGZBTHdybERaUlhFR08tZzliSXpPRWZyWVVkVGVfRzFKeWQ4X0Z6Sm9sTXF1dVhGOEczbzFONTJUVGFGRlR5QndsQnJfZFoxZE1McHVkQVdPemRINGM5UWdIa3dEUFcxeHlvbnctLVNKNmPSAe8BQVVfeXFMUHlUNTBGaEYyUmRESmU3dndDQldLa0lzMGlIX09fNl9iUXdZYmZncThubUZLV0lOTHdGNDdzeEZxeHZXeHJRR3BuVDlZajFMVFdELTlJNGZxVmx4dktfSDhYRm1WaFFMLTRqVW9mcHZYOVJOREQ1UVBqYjFyZDJsbG5wWi1tMlZCdXdHOFpLU2xBR3RaaDl4Z1RQQlBtY3hCeEdBNTRlSzI3ZzRaTXlGXzM2WDJxM0VSbUhpOXlfTnVVUjRxNUVKczNkbDFRNXJKb180X0xrUkZHOFAwQXZSNjJlR3E1X21ZQVZ5ZTZqa28?oc=5",
+      "publisher": "NBC 5 Dallas-Fort Worth",
       "publishedAt": "2026-11-19T08:00:00+00:00",
       "scopes": [
         "Texas"
@@ -263,11 +335,67 @@
       ]
     },
     {
+      "id": "49d55f23f1cdf990",
+      "title": "Texas Muslim group sues Abbott over 'unconstitutional' water park shutdown",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd0NlRGtDM1F6VXJoUktER3g0YXpVXzFOd3JNNjZwN1RFVDNodG51bTFFaGNxX0gwUEVCZE5yVDhiQjQydWZaQnV5RTJHUzcyVXJQTUkyZFQzbGZCN0V1SU9Ba29DZ1JtejVHQW9kMHlkMEpyU2dNcEN1MmtZR3dBcUR0Wm12R0ZT?oc=5",
+      "publisher": "Chron",
+      "publishedAt": "2026-11-18T08:00:00+00:00",
+      "scopes": [
+        "Texas"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
+      ]
+    },
+    {
+      "id": "4b5fef8ec29d2e4e",
+      "title": "What Texas’ Blue Wave Could Mean for Controversial Mosque Development",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcVZ5OFdXVkJBdnp2UU1SMUxrdHNKZWdPS0oxc0VXTjY4RlhCQkY5anN0YU5fR3ZfdkY1Nm5jTFo2UDlqd3NObDNOY0dxQ1pfTElrZDByakpkWWR6cTJsaEY3S1lZTFVCZ1Z3WlNUMS02ZXdjM21oNmNfb3htWmpTeUJzQUdkZVlVMGNWeDlxMG9OMG1CT3N6Z1U2a21odFdKMzdxSw?oc=5",
+      "publisher": "Newsweek",
+      "publishedAt": "2026-11-18T08:00:00+00:00",
+      "scopes": [
+        "Texas"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
+      ]
+    },
+    {
+      "id": "02933235c2ea18e9",
+      "title": "Texas Muslim group sues Republican Governor Abbott over cancelled Eid event",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYmd0dU55Sm05VUVGcUlLMnZXeFpVRm5RalZhVWlnWEpVMV9WZVpPcmdRNFk3VkpsN2pOT1czUmxydWNzOHpYY3JIRFdLTzFMbXFRRzNwQVJNMnlaMUlMSjc2Nk1vVk45QTFENmZjajBqQ05RMnRoN09PRWpTdTYxNkpoOHBmdnNCZDJRMGlKcF82QTNsT3RYUEU4dmgwOUtFRnRIVnBwQVV1Qm9S?oc=5",
+      "publisher": "Geo News",
+      "publishedAt": "2026-11-18T08:00:00+00:00",
+      "scopes": [
+        "Texas"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
+      ]
+    },
+    {
       "id": "61fc4cd33b8adcad",
       "title": "Texas woman who organized Muslim-only event at taxpayer-funded waterpark sues Governor Greg Abbott for canceling event featuring modest swimwear and Halal meat",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZ0xpWUd3NFYzOXBNMlBNTkpHX1p5MkxKZ2trQm9TNGJlV25zb2F1SnpsMVpRdkY2MUw5N0c4YVBxMWZIWTQ0b1NTZXRFVHZjVm9UVC1LaS1FclFZTnAyckxicURLa08tTGZtSlU5LXh3R0Y3VG8zOEVvYVR2dXFFMExzSzJmSEoyN2tURmJ3aU5FTnlPaVhXTGVmNm56LVZhUjA0bVNHMWhXbzRUNFFrNlM5RDdLa05lMVZ6b2xXM2ExVHNhZFBaajk4cWVOcVoyMmdqbW5lTEXSAd4BQVVfeXFMTWlRWFVIUk1BclJmSjk5SnhQQkZ0UGZNaEk1WE5WX3o2X1kwb0JmMXo2dHFzNURvdXA2UVRUWUlpay1DQnVQV1pRT2c5cVMtNm84UGNZdHUySDltb3J1aEtod29MdEg1THJ4ZFJJUGpiOVByZURZejJ5WjhLWVdqSUZFSVlCeHp1elBYUGdOWnNHUUF0OVQyWW1qM2Z3M3Q3QTVGWjhKZklOQVBURWYyMW81OU5TMjhfN3VKalNDWnRPckNNbmdCa2hpSXZFdnBfVFRDYWhvZVRiYTlra3BB?oc=5",
       "publisher": "Daily Mail",
       "publishedAt": "2026-11-18T08:00:00+00:00",
+      "scopes": [
+        "Texas"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
+      ]
+    },
+    {
+      "id": "4c6349e2e5f7c313",
+      "title": "‘This is not assimilation’: Bo French questions Chhath Puja celebration in Texas",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUUhPbnpCN3p6dEY3SkVtanNkVm1EaTcxdHFmNFZsZlpwT3JVN19MVF85d3JNSm9oZXhSTThkSVRDYUlXR1V2akZjbDRaZl9pQWd2ZExVYVktM1hwRU1VdEJlc04wUFZaRlBSd09vTGgzS2NqS01KNndnUXlRSnllbUU4ZnZiUFdnempUaXRvSkZlbU5xSzdmVF9uWnJwcmg0cWpfUHZnSGRyRWFBYWdFZ2Y4T3ZOZm00RkhMVTl2bnpKUjZqVXNpVw?oc=5",
+      "publisher": "The American Bazaar",
+      "publishedAt": "2026-11-17T08:00:00+00:00",
       "scopes": [
         "Texas"
       ],
@@ -302,6 +430,20 @@
       "scopeVersion": 1,
       "feedIds": [
         "national"
+      ]
+    },
+    {
+      "id": "7cbbffef88eec76e",
+      "title": "'Tax these losers': Texas Evangelical Leaders Spark Outrage for Calling Nation 'Sick' After Midterm Losses",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWHdFdmtHclVBU3ZZWTFpak9xbTV3U3lJN2UxR3RlclVSVWFQckdRYm1TWnNCeVR0T3MyVkxtUGlSTDRiZHJUMENFMER3Tko0NHJlQWxFVWJaVWVyQTZKdi1neWw1WmNScmd2VzJQTTBVeWp0YWxGMzVCbDdJODRIUVlOSG9oNmc5UTM3VHlocDU3VUlmbU01eXJ0NUpsRkpvdXBqTTdIRllHU05pb3ZuVnFkWEp6THJpczVlbEd6UFVYVGlmaWc?oc=5",
+      "publisher": "The Nerd Stash",
+      "publishedAt": "2026-11-16T22:00:00+00:00",
+      "scopes": [
+        "Texas"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
       ]
     },
     {
@@ -350,15 +492,16 @@
     {
       "id": "38c22bac1e1d58fb",
       "title": "New Religious Freedom Rankings Reveal Surprising Divide Between States Across America",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOGtkR3Z3TDY5c3dlNXhpbW9WUmQzTG9fWVF1cG9XeFRGX1BpYnBIMFdqMy1TblhvLVRxUWJDUjhwWXU5V3V1X3dJclpndGN4MUdla1pqaXdMQUdJQkUwaGVNLXJlSGZ4R2l4Q0ZndVl6dWQ2Nko1SjVxZ1RUcWEyZGRrSk1RNmNpbkFfT3NIZHkwWGFacmJsbVpNMVZpYzg?oc=5",
-      "publisher": "Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLS04RmM3bGY5N3Ztc1FtWEdNRlVGeG5CMDJKc2JEOUtJcWRqZjZ1blJXVU5abUpFOVNINW5HcWVoZHdTU2JuZjZpZHM0NVE4bjBzU25LMXRSX0FIQkxJV2VyemhCRk95OU5IRERjcmhiTlVNVVV0eTRDdWY1ajBTbWJ1ay1pNE92Zk8ydW1tbXBZdEdQN3gyX013UU5PSXp1MC1vSnE2VndGQjBJWXJTbTZRNDBOdw?oc=5",
+      "publisher": "nationalenquirer.com",
       "publishedAt": "2026-11-16T08:00:00+00:00",
       "scopes": [
         "National"
       ],
       "scopeVersion": 1,
       "feedIds": [
-        "national"
+        "national",
+        "texas"
       ]
     },
     {
@@ -418,6 +561,20 @@
       ]
     },
     {
+      "id": "166084e23c5b74ba",
+      "title": "Texas Chief Justice-Elect Takes Aim at Christian Judges Over Same-Sex Marriage",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ2dVZ2tUMnd3Q3Q5WUFhM0xveTFySWx3XzQyb1RVR2JpZlkwNGlTVk42ZzJsb2tWZFJVTG95b3ZLLWJwT2FUazhDSnlXUmNlbml6UEhielNMWjMtaVZhTWV3M1BEcERGQTNDeGRWbThCYmxZMGJlRVNad25pbVhpenFxb2huUVY2MVV0ZlQybVZMNkcyeFVtTGtpMU16Zklmb1NrTlZQaFc0czg?oc=5",
+      "publisher": "Charisma Magazine Online",
+      "publishedAt": "2026-11-12T08:00:00+00:00",
+      "scopes": [
+        "Texas"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
+      ]
+    },
+    {
       "id": "84413573ddad7ab3",
       "title": "Olawepo-Hashim presents religious freedom, security plan to US Congress",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYkM0cEVBQ2xxVXBZWEg4UU51dkNSZ3NiTTRYOEdMUVdJU2twQ3lYVno1MHNSLVFqZ2Z4Slliam9iaUVlSUpVb3BWSFFaSTEtUElUbVdjTkVOS1EzQ2JFSHFlazYyWlE2NEhyRGhNeExXRENXbUFRSW9Jdmp4UzdRN2hSTHhwdXAyVFBzMUtqME1oblBaM3c?oc=5",
@@ -429,6 +586,34 @@
       "scopeVersion": 1,
       "feedIds": [
         "national"
+      ]
+    },
+    {
+      "id": "7cb3c4af614ed8ca",
+      "title": "Texas’s ‘LGBTQ+’ Chief Justice-Elect Vows to End Religious Accommodation for Judges Refusing Same-Sex Weddings",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZ3YxcFVnS3dnd09wRlZueUROMnZSQlR3NHA2NTkwN2lVVkdxcTRMNWVjbnEza2dkenJNX2lvc2tTcDdJa3E1OU16ZmJ0bVBXdTh4MWxDeHotSXRFcXV3Z1VfSXZkQnNkZWZRY3lTRTZtVlpMdHl0RFN3ZDNCREE2MmNYOTNrYjRQbFlCNjBYOWppZC0ta2RTYU5FeWhjajVFZXE3cGhiTzNhVDM1YXZBOUxPQ09SaDdkZTBUaWd1Skx5UkNyVHdMc1ctREFtYTFxX1gzdmpJYw?oc=5",
+      "publisher": "The Washington Stand",
+      "publishedAt": "2026-11-11T16:53:06+00:00",
+      "scopes": [
+        "Texas"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
+      ]
+    },
+    {
+      "id": "fe2671b5d21a4a6d",
+      "title": "Conservative legal organization challenges Texas Chief Justice-elect’s priorities in upcoming term",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRnhVWnF6V1hQaHlaWmd1TTdJbnZxV084bEZLcWFBUTkxbGRidXhVUU9ZSGxGaU1vcTBSTUluRFpMUnVDZlNIbWtfZ1VlTnd2LVQyWmRlbkxZNFZERnBHb3gwZW9DZF8taUkzTlp1TEx1RFh5X3J2UFppYlpZT01UbHh2RlVfQ3BMSzgtZDM0UkZBc3NVOXI1d0ZsalZvSmZTX21xbFpuNA?oc=5",
+      "publisher": "Dallas News",
+      "publishedAt": "2026-11-10T08:00:00+00:00",
+      "scopes": [
+        "Texas"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
       ]
     },
     {
@@ -488,6 +673,20 @@
       ]
     },
     {
+      "id": "d5999a3edb562762",
+      "title": "Democratic candidates with a Christian message help flip Congress",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5MQVJ1a1M0OFdqSHFhN3otM3NrN2lxWllyOFZVT01Nb0lvT2dfQVNQZlA4aXhucXp0aHJ3YjBTZ1BSSFFoeEJ4LW1NcXZabF9Kd0p1eG1xemdZSTYzRndHdmVoQ3FYbkliRjVOUXJ3?oc=5",
+      "publisher": "JC Post",
+      "publishedAt": "2026-11-08T08:00:00+00:00",
+      "scopes": [
+        "National"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
+      ]
+    },
+    {
       "id": "ad1280a8f36d2af4",
       "title": "Texas’ Incoming Chief Justice Hopes to Remove Religious Freedom Protections for Judges",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcDBmWm9ZeFhwaGpUckZqMmRZNk43SjRHdEVlN3JXd1kyR1JncDBfbE1SWC1KeWgxMzhsTk9DWTd4bkdZTnpOM2xhWHpRR1RKc0tEMUJyMERrMnZKOHhFZTBMWkx1OHZfUjBtd09pdkpfeDhVRUJfNFdVTlZmMVFsUjdiZTZTQ0Q4QmZKUmFLWEZhc1RGRHlfVGstaGVJXzNMdUJVdm5LQ0NxaFdFSnNWLW9ISHFxQk1fWjNR?oc=5",
@@ -502,10 +701,24 @@
       ]
     },
     {
-      "id": "befe55f1d949ab18",
-      "title": "Texas chief justice-elect seeks to end religious exemptions for judges officiating weddings",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZnJxQzFtSzdrNGtOMldmZThsMXZxRV95U0ZzM0VJTTVSUFE4ZG1YQ2EzQS1IQU1kM2g4R2lGQ25sNFBIelZ6QW1Ud1F3T3B4b1RPeFZ5UEl6X1ZlWEJMS0NlTjhYZ05Sa3MtQkNWLWR3a3A5WG05U3p2SEYzeVV1RTBfV3EzVno4YTA5UEFiRnBMTWFOX0RFUXIyX3U5aC1UeE91M0xKcFZfRzQ1ZlF2QlR0bmdYRGpaenkySUxacGRxT2pvb2RZT3ZLTGdVMWZFM3lWUm82Y3ZUa0Ex?oc=5",
-      "publisher": "Click2Houston",
+      "id": "33f25c8d94f5cc8d",
+      "title": "VIDEO: Texas Rep. Salman Bhojani on Election Night, Democratic Majority, AI and Data Centers",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNV291UThBYWNadEN0ZzJYZGlUR2ZwNWZ4aXVIdktEU2RnbHdrWWhWMUhydHRBRExxTXN4RFpKRnpubUh0NWdMTzRfQWpWWjNGYmsxZFRPQ1NXZ3pocld3Rlg4Q09GNThxODlvNV9aYmJIS21iaUhIRnZzUXVud2NUNFduc0Y1elBmY3d4NlQzeFdIT1VoWnZmVkpIUnBiRnpFUUxTMDlZWUVySVo4NUZCSklsS3R1VjFSUzlwSmVqUHc4X1dWc1BlanRmdUtIUnphcUVzVmhCZFlQQXBlZ2hoZ0kxY1NDd3FoOHk3U24wVGUxVlEyNllkN3I4RmRtR1RQV2JmMw?oc=5",
+      "publisher": "The Texan",
+      "publishedAt": "2026-11-06T08:00:00+00:00",
+      "scopes": [
+        "Texas"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
+      ]
+    },
+    {
+      "id": "62ff36a95418e6c1",
+      "title": "Newly elected Texas Supreme Court Chief Justice plans to test religious exception order won in court victory by McLennan County judge",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNdGlyUDQyUXY3T092cHp3UGhZTDVGM2tFMzVmNEJxZVFhWERSQUEzVW5UeFNpVVN6ZS1wS2dNcmNSOWYwY0VmR0t0eWMxcWg5MWxBTmNjSWhvRmM4VFp3R3BqeDU1YVRNZjZncEFTNHNubmg2YTVhTzRLdVJGSVgtZ0s0cGJ5NFctMXR4cm11akpMNThPZnRnMy1Nc1VGcDBoQi1MbjFWZ28zTDYwbWNIZXdaSHpnS2lTQWZ0aVl5SXFLR0hmM1NzeEZ6T3FsMF8yYkNENVlzMGx3bmxiNXBhaWhDeENaVG93ZTktWVdxMG12d9IBhgJBVV95cUxOdzJGZ0NjZkw0dWN4M3A3TGVkbUlRaXE4Mmlta1NfSVRpUzg0Ty1aVU5FQnRxMjVSSFMtRzlBcFBXbThyMTk2NUJsTWZsNGs1S1pvN0JrU2ptSTN1NDdsdEI2SVhORnhFZ1l3cllmU25HQmFtU1B2RVhwSGEtYnZnS2xMWXY4UlhwY25MSkwtY21zdFpLVm9QVUlQN1l3NWxaRWIyUzVZaDc0S1RneV9KZ0lYMk1xYnVXX3pGQ0dMaFhNcW5hSFUwdjZjaUtMUnZvVjJ0UmdHS3h2RmZiY1NDa0VOTkVySUZ0RXlsU3NDNEVPVDJ5eTlkRkxSYk1hRkplb2oxNXhB?oc=5",
+      "publisher": "KWTX",
       "publishedAt": "2026-11-06T08:00:00+00:00",
       "scopes": [
         "Texas"
@@ -520,6 +733,20 @@
       "title": "Statement Regarding Texas Supreme Court Justice-Elect’s Comments About Marriage Officiants",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOS2tyYkNOLUlzVExHZmR6czRSUUFNVjNtYktqckMwQy10alNia01KX3JZZnZzNERFZURKcUc1R3BTWUVaOWNaQVhnbDhpSVBLUzdlNGluQi1SMW9XTTBxT1FpOUc4cTRGZWxZUUF5Q2pDdjlJU05ndllBQlFXNnptcWJLMmRGR1d3dzZrcWNHUEJ2ZDlxbGNSbzNLR0thYmcxcTRWUjJWSGNmc0RxMEpPblNPR3RRSDUxRXAtQzRR?oc=5",
       "publisher": "First Liberty Institute",
+      "publishedAt": "2026-11-06T08:00:00+00:00",
+      "scopes": [
+        "Texas"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
+      ]
+    },
+    {
+      "id": "befe55f1d949ab18",
+      "title": "Texas chief justice-elect seeks to end religious exemptions for judges officiating weddings",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZnJxQzFtSzdrNGtOMldmZThsMXZxRV95U0ZzM0VJTTVSUFE4ZG1YQ2EzQS1IQU1kM2g4R2lGQ25sNFBIelZ6QW1Ud1F3T3B4b1RPeFZ5UEl6X1ZlWEJMS0NlTjhYZ05Sa3MtQkNWLWR3a3A5WG05U3p2SEYzeVV1RTBfV3EzVno4YTA5UEFiRnBMTWFOX0RFUXIyX3U5aC1UeE91M0xKcFZfRzQ1ZlF2QlR0bmdYRGpaenkySUxacGRxT2pvb2RZT3ZLTGdVMWZFM3lWUm82Y3ZUa0Ex?oc=5",
+      "publisher": "Click2Houston",
       "publishedAt": "2026-11-06T08:00:00+00:00",
       "scopes": [
         "Texas"
