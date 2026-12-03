@@ -1,9 +1,9 @@
 {
   "session": "90R",
-  "updatedAt": "2026-12-02T13:34:49.523217+00:00",
-  "checkedAt": "2026-12-02T22:32:45.178514+00:00",
-  "status": "stale",
-  "trackedBillCount": 43,
+  "updatedAt": "2026-12-03T13:31:33.573822+00:00",
+  "checkedAt": "2026-12-03T13:31:33.573822+00:00",
+  "status": "ok",
+  "trackedBillCount": 44,
   "discoveredNoticeCount": 0,
   "sources": [
     {
@@ -11,45 +11,45 @@
       "label": "House upcoming meeting feed",
       "kind": "rss",
       "url": "https://capitol.texas.gov/MyTLO/RSS/RSS.aspx?Type=upcomingmeetingshouse",
-      "checkedAt": "2026-12-02T22:32:45.178514+00:00",
-      "status": "error",
-      "error": "Command '['curl', '--fail', '--silent', '--show-error', '--location', '--max-time', '25', '--retry', '1', 'https://capitol.texas.gov/MyTLO/RSS/RSS.aspx?Type=upcomingmeetingshouse']' returned non-zero "
+      "checkedAt": "2026-12-03T13:31:33.573822+00:00",
+      "status": "ok",
+      "noticeCount": 0
     },
     {
       "id": "senate-rss",
       "label": "Senate upcoming meeting feed",
       "kind": "rss",
       "url": "https://capitol.texas.gov/MyTLO/RSS/RSS.aspx?Type=upcomingmeetingssenate",
-      "checkedAt": "2026-12-02T22:32:45.178514+00:00",
-      "status": "error",
-      "error": "Command '['curl', '--fail', '--silent', '--show-error', '--location', '--max-time', '25', '--retry', '1', 'https://capitol.texas.gov/MyTLO/RSS/RSS.aspx?Type=upcomingmeetingssenate']' returned non-zero"
+      "checkedAt": "2026-12-03T13:31:33.573822+00:00",
+      "status": "ok",
+      "noticeCount": 0
     },
     {
       "id": "house-list",
       "label": "House upcoming meeting notices",
       "kind": "html",
       "url": "https://capitol.texas.gov/Committees/MeetingsUpcoming.aspx?Chamber=H",
-      "checkedAt": "2026-12-02T22:32:45.178514+00:00",
-      "status": "error",
-      "error": "Command '['curl', '--fail', '--silent', '--show-error', '--location', '--max-time', '25', '--retry', '1', 'https://capitol.texas.gov/Committees/MeetingsUpcoming.aspx?Chamber=H']' returned non-zero exi"
+      "checkedAt": "2026-12-03T13:31:33.573822+00:00",
+      "status": "ok",
+      "noticeCount": 0
     },
     {
       "id": "senate-list",
       "label": "Senate upcoming meeting notices",
       "kind": "html",
       "url": "https://capitol.texas.gov/Committees/MeetingsUpcoming.aspx?Chamber=S",
-      "checkedAt": "2026-12-02T22:32:45.178514+00:00",
-      "status": "error",
-      "error": "Command '['curl', '--fail', '--silent', '--show-error', '--location', '--max-time', '25', '--retry', '1', 'https://capitol.texas.gov/Committees/MeetingsUpcoming.aspx?Chamber=S']' returned non-zero exi"
+      "checkedAt": "2026-12-03T13:31:33.573822+00:00",
+      "status": "ok",
+      "noticeCount": 0
     },
     {
       "id": "joint-list",
       "label": "Joint upcoming meeting notices",
       "kind": "html",
       "url": "https://capitol.texas.gov/Committees/MeetingsUpcoming.aspx?Chamber=J",
-      "checkedAt": "2026-12-02T22:32:45.178514+00:00",
-      "status": "error",
-      "error": "Command '['curl', '--fail', '--silent', '--show-error', '--location', '--max-time', '25', '--retry', '1', 'https://capitol.texas.gov/Committees/MeetingsUpcoming.aspx?Chamber=J']' returned non-zero exi"
+      "checkedAt": "2026-12-03T13:31:33.573822+00:00",
+      "status": "ok",
+      "noticeCount": 0
     }
   ],
   "noticeErrors": [],
