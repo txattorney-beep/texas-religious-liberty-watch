@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-05T03:38:10.665827+00:00",
-  "checkedAt": "2026-12-05T03:38:10.665827+00:00",
+  "updatedAt": "2026-12-05T20:46:29.893697+00:00",
+  "checkedAt": "2026-12-05T20:46:29.893697+00:00",
   "status": "ok",
   "sources": [
     {
@@ -9,10 +9,10 @@
       "label": "Texas religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (Texas OR \"Fifth Circuit\" OR \"5th Circuit\") when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28Texas+OR+%22Fifth+Circuit%22+OR+%225th+Circuit%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-12-05T03:38:10.665827+00:00",
+      "checkedAt": "2026-12-05T20:46:29.893697+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-05T03:38:10.665827+00:00",
-      "count": 42
+      "lastSuccessAt": "2026-12-05T20:46:29.893697+00:00",
+      "count": 40
     },
     {
       "id": "national",
@@ -20,10 +20,10 @@
       "label": "United States religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (\"United States\" OR U.S. OR \"U.S. Supreme Court\" OR Congress OR federal) when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28%22United+States%22+OR+U.S.+OR+%22U.S.+Supreme+Court%22+OR+Congress+OR+federal%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-12-05T03:38:10.665827+00:00",
+      "checkedAt": "2026-12-05T20:46:29.893697+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-05T03:38:10.665827+00:00",
-      "count": 18
+      "lastSuccessAt": "2026-12-05T20:46:29.893697+00:00",
+      "count": 17
     },
     {
       "id": "cns-texas-rss",
@@ -32,9 +32,9 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2026-12-05T03:38:10.665827+00:00",
+      "checkedAt": "2026-12-05T20:46:29.893697+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-05T03:38:10.665827+00:00",
+      "lastSuccessAt": "2026-12-05T20:46:29.893697+00:00",
       "count": 0
     },
     {
@@ -44,9 +44,9 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2026-12-05T03:38:10.665827+00:00",
+      "checkedAt": "2026-12-05T20:46:29.893697+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-05T03:38:10.665827+00:00",
+      "lastSuccessAt": "2026-12-05T20:46:29.893697+00:00",
       "count": 0
     }
   ],
@@ -109,35 +109,6 @@
       ]
     },
     {
-      "id": "6cd0e7bd9738a67f",
-      "title": "Religious freedom challenge to school vaccination mandate emerges on Supreme Court’s shadow docket",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZnl3eGgzeEY2TkFKRXJ2YVFORVRfUUJ4aTIzbFpjdzVYS25FSDNxbWRzTTBMR1VrRk5kSy1zek90dUFEZl91UzZKb0ZwaGNneEdxVnA2SlIydHZaNERSdE5pV3N4TVdmcXQtc2s4Y3Nsc0lsd1NLVUEtOTlPaTNXdjlKc3BHN2p3VFU2T1NjOS0zY1pMWHN5R2tzckFyYS1O?oc=5",
-      "publisher": "Christian Post",
-      "publishedAt": "2026-12-02T18:34:00+00:00",
-      "scopes": [
-        "National"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "national"
-      ]
-    },
-    {
-      "id": "887b16ed07a703b3",
-      "title": "Democrat Texas AG-elect won't defend Ten Commandments law at Supreme Court: 'Law is unconstitutional'",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTTBmTFlTU1RqaHVsTUpEYnBvWDUxakNRQkdlRkI4ZjRuenhrUWVpNE5tMkVFVzNSR0hIWDFlUjNWYVh3d3JhdGtXZVJ0UHAzRVBrcTFIUWE5MTJMZ0hnalFHbVItQ3VLeDFjcHI3dE9DbmVkaC1ieTBoS1FZS2xTNGtkMWxxQWRiSU9jdzJxTzRlbHpMRnJhOE91dUk?oc=5",
-      "publisher": "Christian Post",
-      "publishedAt": "2026-12-01T17:45:15+00:00",
-      "scopes": [
-        "National",
-        "Texas"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "texas"
-      ]
-    },
-    {
       "id": "57e9557df0a9f955",
       "title": "Texas’ new attorney general won’t defend the Ten Commandments-in-Classrooms law",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1pOERKODFLQjdTdTJDamEtR3ZTaUtObGROS1N5LTg1MlN6RFZSOWthYi1BVWZDdEdyRGh6enVGajNReTRXQXk2V245Yzd1T19LQ2RPTEh4c0otVU85RllGTmdkaGpIV0txZE9XWFlDRDZ0SThOdTRnTXM3eGU?oc=5",
@@ -145,20 +116,6 @@
       "publishedAt": "2026-11-30T14:04:06+00:00",
       "scopes": [
         "Texas"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "texas"
-      ]
-    },
-    {
-      "id": "e2eefdeda2f19181",
-      "title": "Kentucky Attorney General Leads 18-State Coalition in U.S. Supreme Court Religious Liberty Case",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeTYyd0g5M1pkS1F1R3NPTjN4ZnJ5eHBiOU9ZNExTZER3alVqRWdwdE5KSHBlUExyS1psTnNPWkJwS1hwRl9aeGJuZ3VIbU1rWnhPQUJ6YmNIbTBkdlNFWHg2N1lhZGtLeVdDbVM3blBnRHZDalIyQnFSeTJCcFRvZWVHb19TaURYWkxNTk55TDROeENVd1E2OXlTVkk0UncyZlVCQ1NFQzJNZkJOLUdJT0JBNEQwSWV5MEUwTmZOUk9BY1Rq?oc=5",
-      "publisher": "ClayCoNews",
-      "publishedAt": "2026-11-29T06:02:07+00:00",
-      "scopes": [
-        "National"
       ],
       "scopeVersion": 1,
       "feedIds": [
@@ -391,6 +348,20 @@
       ]
     },
     {
+      "id": "4b5fef8ec29d2e4e",
+      "title": "What Texas’ Blue Wave Could Mean for Controversial Mosque Development",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcVZ5OFdXVkJBdnp2UU1SMUxrdHNKZWdPS0oxc0VXTjY4RlhCQkY5anN0YU5fR3ZfdkY1Nm5jTFo2UDlqd3NObDNOY0dxQ1pfTElrZDByakpkWWR6cTJsaEY3S1lZTFVCZ1Z3WlNUMS02ZXdjM21oNmNfb3htWmpTeUJzQUdkZVlVMGNWeDlxMG9OMG1CT3N6Z1U2a21odFdKMzdxSw?oc=5",
+      "publisher": "Newsweek",
+      "publishedAt": "2026-11-18T08:00:00+00:00",
+      "scopes": [
+        "Texas"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
+      ]
+    },
+    {
       "id": "49d55f23f1cdf990",
       "title": "Texas Muslim group sues Abbott over 'unconstitutional' water park shutdown",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd0NlRGtDM1F6VXJoUktER3g0YXpVXzFOd3JNNjZwN1RFVDNodG51bTFFaGNxX0gwUEVCZE5yVDhiQjQydWZaQnV5RTJHUzcyVXJQTUkyZFQzbGZCN0V1SU9Ba29DZ1JtejVHQW9kMHlkMEpyU2dNcEN1MmtZR3dBcUR0Wm12R0ZT?oc=5",
@@ -405,10 +376,10 @@
       ]
     },
     {
-      "id": "4b5fef8ec29d2e4e",
-      "title": "What Texas’ Blue Wave Could Mean for Controversial Mosque Development",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcVZ5OFdXVkJBdnp2UU1SMUxrdHNKZWdPS0oxc0VXTjY4RlhCQkY5anN0YU5fR3ZfdkY1Nm5jTFo2UDlqd3NObDNOY0dxQ1pfTElrZDByakpkWWR6cTJsaEY3S1lZTFVCZ1Z3WlNUMS02ZXdjM21oNmNfb3htWmpTeUJzQUdkZVlVMGNWeDlxMG9OMG1CT3N6Z1U2a21odFdKMzdxSw?oc=5",
-      "publisher": "Newsweek",
+      "id": "3228635c566028f2",
+      "title": "Hinojosa Wants to Remove CAIR’s Terror Designation—a Wrong Move for Texas",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWndLem5wT3FadGFNQ2pCcExPdWNvS2k4TEcybUR0OEsyMEJncXFYQWRDRHllZWFDX2hleXg3Z2xVNHdIWVVkaFgtSDJDcmxncVoxczBkNTVpamN2RlgwUjhJazdTTEFYdmJpUEQ5cWljQ19iRTZwek95a3htWlBTWEx6eThZUQ?oc=5",
+      "publisher": "The Daily Signal",
       "publishedAt": "2026-11-18T08:00:00+00:00",
       "scopes": [
         "Texas"
@@ -437,20 +408,6 @@
       "title": "Texas woman who organized Muslim-only event at taxpayer-funded waterpark sues Governor Greg Abbott for canceling event featuring modest swimwear and Halal meat",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZ0xpWUd3NFYzOXBNMlBNTkpHX1p5MkxKZ2trQm9TNGJlV25zb2F1SnpsMVpRdkY2MUw5N0c4YVBxMWZIWTQ0b1NTZXRFVHZjVm9UVC1LaS1FclFZTnAyckxicURLa08tTGZtSlU5LXh3R0Y3VG8zOEVvYVR2dXFFMExzSzJmSEoyN2tURmJ3aU5FTnlPaVhXTGVmNm56LVZhUjA0bVNHMWhXbzRUNFFrNlM5RDdLa05lMVZ6b2xXM2ExVHNhZFBaajk4cWVOcVoyMmdqbW5lTEXSAd4BQVVfeXFMTWlRWFVIUk1BclJmSjk5SnhQQkZ0UGZNaEk1WE5WX3o2X1kwb0JmMXo2dHFzNURvdXA2UVRUWUlpay1DQnVQV1pRT2c5cVMtNm84UGNZdHUySDltb3J1aEtod29MdEg1THJ4ZFJJUGpiOVByZURZejJ5WjhLWVdqSUZFSVlCeHp1elBYUGdOWnNHUUF0OVQyWW1qM2Z3M3Q3QTVGWjhKZklOQVBURWYyMW81OU5TMjhfN3VKalNDWnRPckNNbmdCa2hpSXZFdnBfVFRDYWhvZVRiYTlra3BB?oc=5",
       "publisher": "Daily Mail",
-      "publishedAt": "2026-11-18T08:00:00+00:00",
-      "scopes": [
-        "Texas"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "texas"
-      ]
-    },
-    {
-      "id": "3228635c566028f2",
-      "title": "Hinojosa Wants to Remove CAIR’s Terror Designation—a Wrong Move for Texas",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWndLem5wT3FadGFNQ2pCcExPdWNvS2k4TEcybUR0OEsyMEJncXFYQWRDRHllZWFDX2hleXg3Z2xVNHdIWVVkaFgtSDJDcmxncVoxczBkNTVpamN2RlgwUjhJazdTTEFYdmJpUEQ5cWljQ19iRTZwek95a3htWlBTWEx6eThZUQ?oc=5",
-      "publisher": "The Daily Signal",
       "publishedAt": "2026-11-18T08:00:00+00:00",
       "scopes": [
         "Texas"
@@ -546,20 +503,6 @@
       ]
     },
     {
-      "id": "c3a573ba00c4923e",
-      "title": "Change Is Likely Coming to Texas Public School Curriculum",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVlRkWlROTVJtUXhHUnY0anBkREs1dGVfZjcyNnRDSDdCeVUyNEh0eUxLdEhla2VJektZcVRCbWhGbFRJR2JGYW1TRjlkZjFDc182R0dWaUVpLWwzNmhoQ3lqQkFkYVNucEJXSnJzSkZCNDI4MnlEUU5wN0N3a0hoLXR1WEdTcm1XcmFrR3Q2RTBfME9YTmo4?oc=5",
-      "publisher": "Houston Press",
-      "publishedAt": "2026-11-16T08:00:00+00:00",
-      "scopes": [
-        "Texas"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "texas"
-      ]
-    },
-    {
       "id": "38c22bac1e1d58fb",
       "title": "New Religious Freedom Rankings Reveal Surprising Divide Between States Across America",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLS04RmM3bGY5N3Ztc1FtWEdNRlVGeG5CMDJKc2JEOUtJcWRqZjZ1blJXVU5abUpFOVNINW5HcWVoZHdTU2JuZjZpZHM0NVE4bjBzU25LMXRSX0FIQkxJV2VyemhCRk95OU5IRERjcmhiTlVNVVV0eTRDdWY1ajBTbWJ1ay1pNE92Zk8ydW1tbXBZdEdQN3gyX013UU5PSXp1MC1vSnE2VndGQjBJWXJTbTZRNDBOdw?oc=5",
@@ -579,7 +522,7 @@
       "title": "In Texas, Opponents Are Wasting No Time in Attacking Religious Freedom",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPendQMHlIQmhzVmQxMERCT1BHSU9yYjFJaTdIZ2Z0QTRNdlp0ZjJiRVNVVUU0djBSb3hmSmp4czIyMDc4cnQ0Wm1NOUFXRlcyR2FwcUJCYzJFWEN2RlhhLTA4OXMtV0lBWXZNVVNLaDgtZEtvRV8xTzJydjlxOXNqdkJkQW9UZ0VZSE9Gbkh2bGFSN1h4dE5Sa1VmMk9XejFOa1E?oc=5",
       "publisher": "First Liberty Institute",
-      "publishedAt": "2026-11-14T13:33:39+00:00",
+      "publishedAt": "2026-11-14T08:00:00+00:00",
       "scopes": [
         "Texas"
       ],
