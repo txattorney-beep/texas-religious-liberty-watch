@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-06T02:36:46.375537+00:00",
-  "checkedAt": "2026-12-06T02:36:46.375537+00:00",
+  "updatedAt": "2026-12-06T02:53:01.161666+00:00",
+  "checkedAt": "2026-12-06T02:53:01.161666+00:00",
   "status": "ok",
   "sources": [
     {
@@ -9,9 +9,9 @@
       "label": "Texas religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (Texas OR \"Fifth Circuit\" OR \"5th Circuit\") when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28Texas+OR+%22Fifth+Circuit%22+OR+%225th+Circuit%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-12-06T02:36:46.375537+00:00",
+      "checkedAt": "2026-12-06T02:53:01.161666+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-06T02:36:46.375537+00:00",
+      "lastSuccessAt": "2026-12-06T02:53:01.161666+00:00",
       "count": 41
     },
     {
@@ -20,9 +20,9 @@
       "label": "United States religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (\"United States\" OR U.S. OR \"U.S. Supreme Court\" OR Congress OR federal) when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28%22United+States%22+OR+U.S.+OR+%22U.S.+Supreme+Court%22+OR+Congress+OR+federal%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-12-06T02:36:46.375537+00:00",
+      "checkedAt": "2026-12-06T02:53:01.161666+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-06T02:36:46.375537+00:00",
+      "lastSuccessAt": "2026-12-06T02:53:01.161666+00:00",
       "count": 17
     },
     {
@@ -32,9 +32,9 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2026-12-06T02:36:46.375537+00:00",
+      "checkedAt": "2026-12-06T02:53:01.161666+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-06T02:36:46.375537+00:00",
+      "lastSuccessAt": "2026-12-06T02:53:01.161666+00:00",
       "count": 0
     },
     {
@@ -44,9 +44,9 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2026-12-06T02:36:46.375537+00:00",
+      "checkedAt": "2026-12-06T02:53:01.161666+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-06T02:36:46.375537+00:00",
+      "lastSuccessAt": "2026-12-06T02:53:01.161666+00:00",
       "count": 0
     }
   ],
@@ -376,10 +376,10 @@
       ]
     },
     {
-      "id": "3228635c566028f2",
-      "title": "Hinojosa Wants to Remove CAIR’s Terror Designation—a Wrong Move for Texas",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWndLem5wT3FadGFNQ2pCcExPdWNvS2k4TEcybUR0OEsyMEJncXFYQWRDRHllZWFDX2hleXg3Z2xVNHdIWVVkaFgtSDJDcmxncVoxczBkNTVpamN2RlgwUjhJazdTTEFYdmJpUEQ5cWljQ19iRTZwek95a3htWlBTWEx6eThZUQ?oc=5",
-      "publisher": "The Daily Signal",
+      "id": "02933235c2ea18e9",
+      "title": "Texas Muslim group sues Republican Governor Abbott over cancelled Eid event",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYmd0dU55Sm05VUVGcUlLMnZXeFpVRm5RalZhVWlnWEpVMV9WZVpPcmdRNFk3VkpsN2pOT1czUmxydWNzOHpYY3JIRFdLTzFMbXFRRzNwQVJNMnlaMUlMSjc2Nk1vVk45QTFENmZjajBqQ05RMnRoN09PRWpTdTYxNkpoOHBmdnNCZDJRMGlKcF82QTNsT3RYUEU4dmgwOUtFRnRIVnBwQVV1Qm9S?oc=5",
+      "publisher": "Geo News",
       "publishedAt": "2026-11-18T08:00:00+00:00",
       "scopes": [
         "Texas"
@@ -390,10 +390,10 @@
       ]
     },
     {
-      "id": "02933235c2ea18e9",
-      "title": "Texas Muslim group sues Republican Governor Abbott over cancelled Eid event",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYmd0dU55Sm05VUVGcUlLMnZXeFpVRm5RalZhVWlnWEpVMV9WZVpPcmdRNFk3VkpsN2pOT1czUmxydWNzOHpYY3JIRFdLTzFMbXFRRzNwQVJNMnlaMUlMSjc2Nk1vVk45QTFENmZjajBqQ05RMnRoN09PRWpTdTYxNkpoOHBmdnNCZDJRMGlKcF82QTNsT3RYUEU4dmgwOUtFRnRIVnBwQVV1Qm9S?oc=5",
-      "publisher": "Geo News",
+      "id": "3228635c566028f2",
+      "title": "Hinojosa Wants to Remove CAIR’s Terror Designation—a Wrong Move for Texas",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWndLem5wT3FadGFNQ2pCcExPdWNvS2k4TEcybUR0OEsyMEJncXFYQWRDRHllZWFDX2hleXg3Z2xVNHdIWVVkaFgtSDJDcmxncVoxczBkNTVpamN2RlgwUjhJazdTTEFYdmJpUEQ5cWljQ19iRTZwek95a3htWlBTWEx6eThZUQ?oc=5",
+      "publisher": "The Daily Signal",
       "publishedAt": "2026-11-18T08:00:00+00:00",
       "scopes": [
         "Texas"
@@ -714,20 +714,6 @@
       ]
     },
     {
-      "id": "ad1280a8f36d2af4",
-      "title": "Texas’ Incoming Chief Justice Hopes to Remove Religious Freedom Protections for Judges",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcDBmWm9ZeFhwaGpUckZqMmRZNk43SjRHdEVlN3JXd1kyR1JncDBfbE1SWC1KeWgxMzhsTk9DWTd4bkdZTnpOM2xhWHpRR1RKc0tEMUJyMERrMnZKOHhFZTBMWkx1OHZfUjBtd09pdkpfeDhVRUJfNFdVTlZmMVFsUjdiZTZTQ0Q4QmZKUmFLWEZhc1RGRHlfVGstaGVJXzNMdUJVdm5LQ0NxaFdFSnNWLW9ISHFxQk1fWjNR?oc=5",
-      "publisher": "Texas Scorecard",
-      "publishedAt": "2026-11-06T08:00:00+00:00",
-      "scopes": [
-        "Texas"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "texas"
-      ]
-    },
-    {
       "id": "33f25c8d94f5cc8d",
       "title": "VIDEO: Texas Rep. Salman Bhojani on Election Night, Democratic Majority, AI and Data Centers",
       "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNV291UThBYWNadEN0ZzJYZGlUR2ZwNWZ4aXVIdktEU2RnbHdrWWhWMUhydHRBRExxTXN4RFpKRnpubUh0NWdMTzRfQWpWWjNGYmsxZFRPQ1NXZ3pocld3Rlg4Q09GNThxODlvNV9aYmJIS21iaUhIRnZzUXVud2NUNFduc0Y1elBmY3d4NlQzeFdIT1VoWnZmVkpIUnBiRnpFUUxTMDlZWUVySVo4NUZCSklsS3R1VjFSUzlwSmVqUHc4X1dWc1BlanRmdUtIUnphcUVzVmhCZFlQQXBlZ2hoZ0kxY1NDd3FoOHk3U24wVGUxVlEyNllkN3I4RmRtR1RQV2JmMw?oc=5",
@@ -746,6 +732,20 @@
       "title": "Newly elected Texas Supreme Court Chief Justice plans to test religious exception order won in court victory by McLennan County judge",
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNdGlyUDQyUXY3T092cHp3UGhZTDVGM2tFMzVmNEJxZVFhWERSQUEzVW5UeFNpVVN6ZS1wS2dNcmNSOWYwY0VmR0t0eWMxcWg5MWxBTmNjSWhvRmM4VFp3R3BqeDU1YVRNZjZncEFTNHNubmg2YTVhTzRLdVJGSVgtZ0s0cGJ5NFctMXR4cm11akpMNThPZnRnMy1Nc1VGcDBoQi1MbjFWZ28zTDYwbWNIZXdaSHpnS2lTQWZ0aVl5SXFLR0hmM1NzeEZ6T3FsMF8yYkNENVlzMGx3bmxiNXBhaWhDeENaVG93ZTktWVdxMG12d9IBhgJBVV95cUxOdzJGZ0NjZkw0dWN4M3A3TGVkbUlRaXE4Mmlta1NfSVRpUzg0Ty1aVU5FQnRxMjVSSFMtRzlBcFBXbThyMTk2NUJsTWZsNGs1S1pvN0JrU2ptSTN1NDdsdEI2SVhORnhFZ1l3cllmU25HQmFtU1B2RVhwSGEtYnZnS2xMWXY4UlhwY25MSkwtY21zdFpLVm9QVUlQN1l3NWxaRWIyUzVZaDc0S1RneV9KZ0lYMk1xYnVXX3pGQ0dMaFhNcW5hSFUwdjZjaUtMUnZvVjJ0UmdHS3h2RmZiY1NDa0VOTkVySUZ0RXlsU3NDNEVPVDJ5eTlkRkxSYk1hRkplb2oxNXhB?oc=5",
       "publisher": "KWTX",
+      "publishedAt": "2026-11-06T08:00:00+00:00",
+      "scopes": [
+        "Texas"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
+      ]
+    },
+    {
+      "id": "ad1280a8f36d2af4",
+      "title": "Texas’ Incoming Chief Justice Hopes to Remove Religious Freedom Protections for Judges",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcDBmWm9ZeFhwaGpUckZqMmRZNk43SjRHdEVlN3JXd1kyR1JncDBfbE1SWC1KeWgxMzhsTk9DWTd4bkdZTnpOM2xhWHpRR1RKc0tEMUJyMERrMnZKOHhFZTBMWkx1OHZfUjBtd09pdkpfeDhVRUJfNFdVTlZmMVFsUjdiZTZTQ0Q4QmZKUmFLWEZhc1RGRHlfVGstaGVJXzNMdUJVdm5LQ0NxaFdFSnNWLW9ISHFxQk1fWjNR?oc=5",
+      "publisher": "Texas Scorecard",
       "publishedAt": "2026-11-06T08:00:00+00:00",
       "scopes": [
         "Texas"
