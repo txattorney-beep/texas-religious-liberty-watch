@@ -1,31 +1,31 @@
 {
-  "checkedAt": "2026-12-06T02:49:42.318861+00:00",
+  "checkedAt": "2026-12-06T20:45:47.935336+00:00",
   "feeds": {
     "bills": {
-      "status": "ok",
-      "checkedAt": "2026-12-06T02:53:01.114321+00:00",
+      "status": "stale",
+      "checkedAt": "2026-12-06T20:53:47.940108+00:00",
       "snapshotAt": "2026-12-06T02:49:42+00:00",
       "lastSuccessAt": "2026-12-06T02:49:42+00:00",
-      "error": null
+      "error": "Collector timed out"
     },
     "news": {
       "status": "ok",
-      "checkedAt": "2026-12-06T02:53:01.930629+00:00",
-      "snapshotAt": "2026-12-06T02:53:01.161666+00:00",
-      "lastSuccessAt": "2026-12-06T02:53:01.161666+00:00",
+      "checkedAt": "2026-12-06T20:53:48.505574+00:00",
+      "snapshotAt": "2026-12-06T20:53:47.982087+00:00",
+      "lastSuccessAt": "2026-12-06T20:53:47.982087+00:00",
       "error": null
     },
     "hearings": {
-      "status": "ok",
-      "checkedAt": "2026-12-06T02:53:02.345761+00:00",
-      "snapshotAt": "2026-12-06T02:53:01.975636+00:00",
+      "status": "partial",
+      "checkedAt": "2026-12-06T20:54:40.050485+00:00",
+      "snapshotAt": "2026-12-06T20:53:48.546954+00:00",
       "lastSuccessAt": "2026-12-06T02:53:01.975636+00:00",
       "error": null
     },
     "rulings": {
-      "status": "ok",
-      "checkedAt": "2026-12-06T02:53:10.680399+00:00",
-      "snapshotAt": "2026-12-06T02:53:02.388228+00:00",
+      "status": "partial",
+      "checkedAt": "2026-12-06T20:57:11.783033+00:00",
+      "snapshotAt": "2026-12-06T20:54:40.088228+00:00",
       "lastSuccessAt": "2026-12-06T02:53:02.388228+00:00",
       "error": null
     }
