@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-06T21:05:52.377914+00:00",
-  "checkedAt": "2026-12-06T21:05:52.377914+00:00",
+  "updatedAt": "2026-12-07T02:43:08.142121+00:00",
+  "checkedAt": "2026-12-07T02:43:08.142121+00:00",
   "status": "ok",
   "sources": [
     {
@@ -9,10 +9,10 @@
       "label": "Texas religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (Texas OR \"Fifth Circuit\" OR \"5th Circuit\") when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28Texas+OR+%22Fifth+Circuit%22+OR+%225th+Circuit%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-12-06T21:05:52.377914+00:00",
+      "checkedAt": "2026-12-07T02:43:08.142121+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-06T21:05:52.377914+00:00",
-      "count": 40
+      "lastSuccessAt": "2026-12-07T02:43:08.142121+00:00",
+      "count": 42
     },
     {
       "id": "national",
@@ -20,9 +20,9 @@
       "label": "United States religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (\"United States\" OR U.S. OR \"U.S. Supreme Court\" OR Congress OR federal) when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28%22United+States%22+OR+U.S.+OR+%22U.S.+Supreme+Court%22+OR+Congress+OR+federal%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-12-06T21:05:52.377914+00:00",
+      "checkedAt": "2026-12-07T02:43:08.142121+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-06T21:05:52.377914+00:00",
+      "lastSuccessAt": "2026-12-07T02:43:08.142121+00:00",
       "count": 16
     },
     {
@@ -32,9 +32,9 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2026-12-06T21:05:52.377914+00:00",
+      "checkedAt": "2026-12-07T02:43:08.142121+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-06T21:05:52.377914+00:00",
+      "lastSuccessAt": "2026-12-07T02:43:08.142121+00:00",
       "count": 0
     },
     {
@@ -44,9 +44,9 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2026-12-06T21:05:52.377914+00:00",
+      "checkedAt": "2026-12-07T02:43:08.142121+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-06T21:05:52.377914+00:00",
+      "lastSuccessAt": "2026-12-07T02:43:08.142121+00:00",
       "count": 0
     }
   ],
@@ -108,6 +108,20 @@
       ]
     },
     {
+      "id": "4418fb72c09cc469",
+      "title": "US Senate Judiciary Committee advances bipartisan Right to Worship Act protecting houses of worship",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zRUZzbGFiVThBOGpQeFNwS0RUMklaemNoNk94VW1uOWlvUVBGT2M0aXoxOXJrMUp1RTdqUVVLREh2dVlXRmdqMWJtWUExSXJhV2dneFE2SDJvRmlDZWpMLURjTFo?oc=5",
+      "publisher": "The Jerusalem Post",
+      "publishedAt": "2026-12-02T17:57:52+00:00",
+      "scopes": [
+        "National"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
+      ]
+    },
+    {
       "id": "57e9557df0a9f955",
       "title": "Texas’ new attorney general won’t defend the Ten Commandments-in-Classrooms law",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1pOERKODFLQjdTdTJDamEtR3ZTaUtObGROS1N5LTg1MlN6RFZSOWthYi1BVWZDdEdyRGh6enVGajNReTRXQXk2V245Yzd1T19LQ2RPTEh4c0otVU85RllGTmdkaGpIV0txZE9XWFlDRDZ0SThOdTRnTXM3eGU?oc=5",
@@ -126,7 +140,7 @@
       "title": "Texas attorney general-elect refuses to defend Ten Commandments classroom law",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYU5Dbk5RaC1sY2d5UktveE0tcmlmQUI2LTF6bi1JTW1ONXg1ZGg2WlNBN0dld2F0ejdoMFkzdC15WTRLS1J5T0xLcW42dnBvLU84SXFBeXU2M3VVNmxta1E1QkNwQVhrclNnVFV6bmFkVGFPTlFnUjZ6V1NNOFdDd2pEVllrRS1SVWFOVUdHRk9MWDBmMG1aS1pFNEJzWUZxZng2cS1LMHJKQ2vSAbABQVVfeXFMTlpjMHJsUDFMTE1tSHlyaUNIc1kzeXRGQ2t5VEROVUxEQzA4UlVXWHJuNDdseE5COXJ4b29Yc0RNZFVLeWJNVjB4WThlUllvMGFBTHZSTTdmNHdQWUJYS2RZNzdtdW5KakM3NGMyTFYwcUtlVzBvZ2RnS3RmT2hMdWpCa1FZUmhsMkVrOWFCSWhVRFFZVDk4ejBOWndpNVp2al9CZU1ubGNmbFlmSkt2OGM?oc=5",
       "publisher": "Fox News",
-      "publishedAt": "2026-11-28T10:32:06+00:00",
+      "publishedAt": "2026-11-28T08:00:00+00:00",
       "scopes": [
         "Texas"
       ],
@@ -140,7 +154,7 @@
       "title": "“Absolute religious freedom in Tamil Nadu”: Congress MP Karti Chidambaram says traditions followed without hindrance",
       "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOc0NWaHpQdFhYMWZEY1g1S1NzQ1hVTy1fMTVqMGg1bWlNUDlfcUFnUHVNODZNcnlxNE84R1dYSllwdEIwcmN0QzdPNXhuNEhSV3Z0R01mYldhd2gxNDJYenBkVlN6U2w4bm1LaElXUkE5UmFIckRtTFdEV0dWejZQSF9sZGk2YlBwWGJsLVo3NG1hOEFrR1cyOGFpQ0t4SGxKQnRhS2Y4eHJHSFI1amw1elVRZ3hLYnNSaUQ5bEE4Y2JzWkJRdGJRQmtpZ1Z1Z0otMjJWMVNwTGdxQTEwTkFJQjFoVzN1dTRmTVl6aGtzRXNzV25YSG1KU2lDRlplQTA3WTJxZHV0MThELW1jeVlOSVhPOA?oc=5",
       "publisher": "ANI News",
-      "publishedAt": "2026-11-28T08:00:00+00:00",
+      "publishedAt": "2026-11-28T05:38:00+00:00",
       "scopes": [
         "National"
       ],
@@ -263,20 +277,6 @@
       ]
     },
     {
-      "id": "27f20ad62dcbfa44",
-      "title": "Texas Ten Commandments Law Faces Repeal Effort Following Democratic Election Gains",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbnlMc0h1cXhMT0xaakNKWHJSN3ZQeXE1MEpNcS1COUFTMnhMSVV1eE1WMG1lcDFsMllTUTRIWFNUYXVNd3daaWVIZWtZWVlMR0ROVUNST2pKSDVhZWR5ckp3Zzdfdm1vcF9qUlZIRXVTbmx3LXJZcmVsTjc5QWlaMGRaLXFvbUd5MWE1bEVkYlQzMlFJ?oc=5",
-      "publisher": "Christianity Daily",
-      "publishedAt": "2026-11-19T14:43:00+00:00",
-      "scopes": [
-        "Texas"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "texas"
-      ]
-    },
-    {
       "id": "9d95df7e4d6a5147",
       "title": "Texas Muslims welcome pledge to reverse CAIR terror label",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNN2Z6NEFxcFhXeUNoSHJWSlJ6T0szUGMtQVhNNE5KYVBxQ29NRVFybzZoQ3AxbEpyMnBpdnd3LUF2ZHBLdlJSMmwtei1oN0ZaX2F2aGgyeXpHUDBTZ3NvWHBLcGlzYnNIWUQtNUJFV25rRkt1UnFpZlI3QTRpMUFPaUVvLW8tRjFoU3RKSlIwZ1M?oc=5",
@@ -295,6 +295,20 @@
       "title": "Democrats to take control of Texas education board, setting stage for curriculum debates",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPdG5rWmY3S3I3Q2k5R1EwTUUtUXY5WXFqeG5oZEt1UlJ3bnNfelREa2ZmZ1AyZlpvZmc2MGdxaUdtR21aQjdLaWo0em41cDBVOXJORXFDNDV0MGRTWUNpUWZ1b2I3Ukxfd2Y3eXgzOXdiS2IyZmN2X2kwOXJBTGZBTHdybERaUlhFR08tZzliSXpPRWZyWVVkVGVfRzFKeWQ4X0Z6Sm9sTXF1dVhGOEczbzFONTJUVGFGRlR5QndsQnJfZFoxZE1McHVkQVdPemRINGM5UWdIa3dEUFcxeHlvbnctLVNKNmPSAe8BQVVfeXFMUHlUNTBGaEYyUmRESmU3dndDQldLa0lzMGlIX09fNl9iUXdZYmZncThubUZLV0lOTHdGNDdzeEZxeHZXeHJRR3BuVDlZajFMVFdELTlJNGZxVmx4dktfSDhYRm1WaFFMLTRqVW9mcHZYOVJOREQ1UVBqYjFyZDJsbG5wWi1tMlZCdXdHOFpLU2xBR3RaaDl4Z1RQQlBtY3hCeEdBNTRlSzI3ZzRaTXlGXzM2WDJxM0VSbUhpOXlfTnVVUjRxNUVKczNkbDFRNXJKb180X0xrUkZHOFAwQXZSNjJlR3E1X21ZQVZ5ZTZqa28?oc=5",
       "publisher": "NBC 5 Dallas-Fort Worth",
+      "publishedAt": "2026-11-19T08:00:00+00:00",
+      "scopes": [
+        "Texas"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
+      ]
+    },
+    {
+      "id": "27f20ad62dcbfa44",
+      "title": "Texas Ten Commandments Law Faces Repeal Effort Following Democratic Election Gains",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbnlMc0h1cXhMT0xaakNKWHJSN3ZQeXE1MEpNcS1COUFTMnhMSVV1eE1WMG1lcDFsMllTUTRIWFNUYXVNd3daaWVIZWtZWVlMR0ROVUNST2pKSDVhZWR5ckp3Zzdfdm1vcF9qUlZIRXVTbmx3LXJZcmVsTjc5QWlaMGRaLXFvbUd5MWE1bEVkYlQzMlFJ?oc=5",
+      "publisher": "Christianity Daily",
       "publishedAt": "2026-11-19T08:00:00+00:00",
       "scopes": [
         "Texas"
