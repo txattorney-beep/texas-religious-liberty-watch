@@ -1,31 +1,31 @@
 {
   "version": 1,
-  "windowStart": "2026-06-11",
-  "windowEnd": "2026-12-08",
+  "windowStart": "2026-06-12",
+  "windowEnd": "2026-12-09",
   "windowDays": 180,
-  "checkedAt": "2026-12-08T23:57:34.641053+00:00",
-  "updatedAt": "2026-12-08T23:57:34.641053+00:00",
+  "checkedAt": "2026-12-10T03:25:00.378969+00:00",
+  "updatedAt": "2026-12-10T03:25:00.378969+00:00",
   "status": "ok",
   "editorialCheckedAt": "2026-11-11",
   "sources": [
     {
       "id": "scotus",
       "label": "U.S. Supreme Court",
-      "url": "https://www.courtlistener.com/feed/search/?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+RLUIPA+OR+RFRA+OR+%22church+autonomy%22+OR+%22ecclesiastical+abstention%22+OR+%22religious+accommodation%22+OR+%22religious+discrimination%22+OR+%22Establishment+Clause%22+OR+%22ministerial+exception%22%29+dateFiled%3A%5B2026-06-11+TO+2026-12-08%5D&court=scotus&order_by=dateFiled+desc&type=o",
-      "checkedAt": "2026-12-08T23:57:34.641053+00:00",
+      "url": "https://www.courtlistener.com/feed/search/?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+RLUIPA+OR+RFRA+OR+%22church+autonomy%22+OR+%22ecclesiastical+abstention%22+OR+%22religious+accommodation%22+OR+%22religious+discrimination%22+OR+%22Establishment+Clause%22+OR+%22ministerial+exception%22%29+dateFiled%3A%5B2026-06-12+TO+2026-12-09%5D&court=scotus&order_by=dateFiled+desc&type=o",
+      "checkedAt": "2026-12-10T03:25:00.378969+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-08T23:57:34.641053+00:00",
-      "count": 6,
-      "returnedCount": 6,
+      "lastSuccessAt": "2026-12-10T03:25:00.378969+00:00",
+      "count": 5,
+      "returnedCount": 5,
       "possiblyLimited": false
     },
     {
       "id": "fifth",
       "label": "Fifth Circuit",
-      "url": "https://www.courtlistener.com/feed/search/?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+RLUIPA+OR+RFRA+OR+%22church+autonomy%22+OR+%22ecclesiastical+abstention%22+OR+%22religious+accommodation%22+OR+%22religious+discrimination%22+OR+%22Establishment+Clause%22+OR+%22ministerial+exception%22%29+dateFiled%3A%5B2026-06-11+TO+2026-12-08%5D&court=ca5&order_by=dateFiled+desc&type=o",
-      "checkedAt": "2026-12-08T23:57:34.641053+00:00",
+      "url": "https://www.courtlistener.com/feed/search/?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+RLUIPA+OR+RFRA+OR+%22church+autonomy%22+OR+%22ecclesiastical+abstention%22+OR+%22religious+accommodation%22+OR+%22religious+discrimination%22+OR+%22Establishment+Clause%22+OR+%22ministerial+exception%22%29+dateFiled%3A%5B2026-06-12+TO+2026-12-09%5D&court=ca5&order_by=dateFiled+desc&type=o",
+      "checkedAt": "2026-12-10T03:25:00.378969+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-08T23:57:34.641053+00:00",
+      "lastSuccessAt": "2026-12-10T03:25:00.378969+00:00",
       "count": 6,
       "returnedCount": 6,
       "possiblyLimited": false
@@ -33,10 +33,10 @@
     {
       "id": "tx-federal",
       "label": "Texas federal district courts",
-      "url": "https://www.courtlistener.com/feed/search/?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+RLUIPA+OR+RFRA+OR+%22church+autonomy%22+OR+%22ecclesiastical+abstention%22+OR+%22religious+accommodation%22+OR+%22religious+discrimination%22+OR+%22Establishment+Clause%22+OR+%22ministerial+exception%22%29+dateFiled%3A%5B2026-06-11+TO+2026-12-08%5D&court=txed+txnd+txsd+txwd&order_by=dateFiled+desc&type=o",
-      "checkedAt": "2026-12-08T23:57:34.641053+00:00",
+      "url": "https://www.courtlistener.com/feed/search/?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+RLUIPA+OR+RFRA+OR+%22church+autonomy%22+OR+%22ecclesiastical+abstention%22+OR+%22religious+accommodation%22+OR+%22religious+discrimination%22+OR+%22Establishment+Clause%22+OR+%22ministerial+exception%22%29+dateFiled%3A%5B2026-06-12+TO+2026-12-09%5D&court=txed+txnd+txsd+txwd&order_by=dateFiled+desc&type=o",
+      "checkedAt": "2026-12-10T03:25:00.378969+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-08T23:57:34.641053+00:00",
+      "lastSuccessAt": "2026-12-10T03:25:00.378969+00:00",
       "count": 0,
       "returnedCount": 0,
       "possiblyLimited": false
@@ -44,10 +44,10 @@
     {
       "id": "la-ms-federal",
       "label": "Louisiana & Mississippi federal district courts",
-      "url": "https://www.courtlistener.com/feed/search/?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+RLUIPA+OR+RFRA+OR+%22church+autonomy%22+OR+%22ecclesiastical+abstention%22+OR+%22religious+accommodation%22+OR+%22religious+discrimination%22+OR+%22Establishment+Clause%22+OR+%22ministerial+exception%22%29+dateFiled%3A%5B2026-06-11+TO+2026-12-08%5D&court=laed+lamd+lawd+msnd+mssd&order_by=dateFiled+desc&type=o",
-      "checkedAt": "2026-12-08T23:57:34.641053+00:00",
+      "url": "https://www.courtlistener.com/feed/search/?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+RLUIPA+OR+RFRA+OR+%22church+autonomy%22+OR+%22ecclesiastical+abstention%22+OR+%22religious+accommodation%22+OR+%22religious+discrimination%22+OR+%22Establishment+Clause%22+OR+%22ministerial+exception%22%29+dateFiled%3A%5B2026-06-12+TO+2026-12-09%5D&court=laed+lamd+lawd+msnd+mssd&order_by=dateFiled+desc&type=o",
+      "checkedAt": "2026-12-10T03:25:00.378969+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-08T23:57:34.641053+00:00",
+      "lastSuccessAt": "2026-12-10T03:25:00.378969+00:00",
       "count": 0,
       "returnedCount": 0,
       "possiblyLimited": false
@@ -55,10 +55,10 @@
     {
       "id": "tx-state",
       "label": "Texas state courts",
-      "url": "https://www.courtlistener.com/feed/search/?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+RLUIPA+OR+RFRA+OR+%22church+autonomy%22+OR+%22ecclesiastical+abstention%22+OR+%22religious+accommodation%22+OR+%22religious+discrimination%22+OR+%22Establishment+Clause%22+OR+%22ministerial+exception%22%29+dateFiled%3A%5B2026-06-11+TO+2026-12-08%5D&court=tex+texapp&order_by=dateFiled+desc&type=o",
-      "checkedAt": "2026-12-08T23:57:34.641053+00:00",
+      "url": "https://www.courtlistener.com/feed/search/?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+RLUIPA+OR+RFRA+OR+%22church+autonomy%22+OR+%22ecclesiastical+abstention%22+OR+%22religious+accommodation%22+OR+%22religious+discrimination%22+OR+%22Establishment+Clause%22+OR+%22ministerial+exception%22%29+dateFiled%3A%5B2026-06-12+TO+2026-12-09%5D&court=tex+texapp&order_by=dateFiled+desc&type=o",
+      "checkedAt": "2026-12-10T03:25:00.378969+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-08T23:57:34.641053+00:00",
+      "lastSuccessAt": "2026-12-10T03:25:00.378969+00:00",
       "count": 6,
       "returnedCount": 6,
       "possiblyLimited": false
@@ -66,10 +66,10 @@
     {
       "id": "la-state",
       "label": "Louisiana state courts",
-      "url": "https://www.courtlistener.com/feed/search/?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+RLUIPA+OR+RFRA+OR+%22church+autonomy%22+OR+%22ecclesiastical+abstention%22+OR+%22religious+accommodation%22+OR+%22religious+discrimination%22+OR+%22Establishment+Clause%22+OR+%22ministerial+exception%22%29+dateFiled%3A%5B2026-06-11+TO+2026-12-08%5D&court=la+lactapp&order_by=dateFiled+desc&type=o",
-      "checkedAt": "2026-12-08T23:57:34.641053+00:00",
+      "url": "https://www.courtlistener.com/feed/search/?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+RLUIPA+OR+RFRA+OR+%22church+autonomy%22+OR+%22ecclesiastical+abstention%22+OR+%22religious+accommodation%22+OR+%22religious+discrimination%22+OR+%22Establishment+Clause%22+OR+%22ministerial+exception%22%29+dateFiled%3A%5B2026-06-12+TO+2026-12-09%5D&court=la+lactapp&order_by=dateFiled+desc&type=o",
+      "checkedAt": "2026-12-10T03:25:00.378969+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-08T23:57:34.641053+00:00",
+      "lastSuccessAt": "2026-12-10T03:25:00.378969+00:00",
       "count": 0,
       "returnedCount": 0,
       "possiblyLimited": false
@@ -77,10 +77,10 @@
     {
       "id": "ms-state",
       "label": "Mississippi state courts",
-      "url": "https://www.courtlistener.com/feed/search/?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+RLUIPA+OR+RFRA+OR+%22church+autonomy%22+OR+%22ecclesiastical+abstention%22+OR+%22religious+accommodation%22+OR+%22religious+discrimination%22+OR+%22Establishment+Clause%22+OR+%22ministerial+exception%22%29+dateFiled%3A%5B2026-06-11+TO+2026-12-08%5D&court=miss+missctapp&order_by=dateFiled+desc&type=o",
-      "checkedAt": "2026-12-08T23:57:34.641053+00:00",
+      "url": "https://www.courtlistener.com/feed/search/?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+RLUIPA+OR+RFRA+OR+%22church+autonomy%22+OR+%22ecclesiastical+abstention%22+OR+%22religious+accommodation%22+OR+%22religious+discrimination%22+OR+%22Establishment+Clause%22+OR+%22ministerial+exception%22%29+dateFiled%3A%5B2026-06-12+TO+2026-12-09%5D&court=miss+missctapp&order_by=dateFiled+desc&type=o",
+      "checkedAt": "2026-12-10T03:25:00.378969+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-08T23:57:34.641053+00:00",
+      "lastSuccessAt": "2026-12-10T03:25:00.378969+00:00",
       "count": 1,
       "returnedCount": 1,
       "possiblyLimited": false
@@ -589,22 +589,6 @@
         "scotus"
       ],
       "firstSeenAt": "2026-11-28T22:30:50.477485+00:00"
-    },
-    {
-      "id": "cl-8be5afe7981587c3",
-      "name": "FS Credit Opportunities Corp. v. Saba Capital Master Fund, Ltd.",
-      "court": "Supreme Court of the United States",
-      "group": "U.S. Supreme Court",
-      "state": "National",
-      "date": "2026-06-11",
-      "sourceUrl": "https://www.courtlistener.com/opinion/10873664/fs-credit-opportunities-corp-v-saba-capital-master-fund-ltd/",
-      "sourceLabel": "CourtListener opinion",
-      "excerpt": "exercise has been burdened in violation of [the Religious Freedom Restoration Act] may assert that violation",
-      "reviewState": "Opinion match",
-      "feedIds": [
-        "scotus"
-      ],
-      "firstSeenAt": "2026-12-04T10:51:00.819492+00:00"
     }
   ]
 }
