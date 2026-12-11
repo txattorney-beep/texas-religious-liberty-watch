@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-10T03:24:59.390707+00:00",
-  "checkedAt": "2026-12-10T03:24:59.390707+00:00",
+  "updatedAt": "2026-12-11T06:00:43.362814+00:00",
+  "checkedAt": "2026-12-11T06:00:43.362814+00:00",
   "status": "ok",
   "sources": [
     {
@@ -9,10 +9,10 @@
       "label": "Texas religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (Texas OR \"Fifth Circuit\" OR \"5th Circuit\") when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28Texas+OR+%22Fifth+Circuit%22+OR+%225th+Circuit%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-12-10T03:24:59.390707+00:00",
+      "checkedAt": "2026-12-11T06:00:43.362814+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-10T03:24:59.390707+00:00",
-      "count": 42
+      "lastSuccessAt": "2026-12-11T06:00:43.362814+00:00",
+      "count": 36
     },
     {
       "id": "national",
@@ -20,10 +20,10 @@
       "label": "United States religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (\"United States\" OR U.S. OR \"U.S. Supreme Court\" OR Congress OR federal) when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28%22United+States%22+OR+U.S.+OR+%22U.S.+Supreme+Court%22+OR+Congress+OR+federal%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-12-10T03:24:59.390707+00:00",
+      "checkedAt": "2026-12-11T06:00:43.362814+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-10T03:24:59.390707+00:00",
-      "count": 22
+      "lastSuccessAt": "2026-12-11T06:00:43.362814+00:00",
+      "count": 24
     },
     {
       "id": "cns-texas-rss",
@@ -32,9 +32,9 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2026-12-10T03:24:59.390707+00:00",
+      "checkedAt": "2026-12-11T06:00:43.362814+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-10T03:24:59.390707+00:00",
+      "lastSuccessAt": "2026-12-11T06:00:43.362814+00:00",
       "count": 0
     },
     {
@@ -44,13 +44,98 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2026-12-10T03:24:59.390707+00:00",
+      "checkedAt": "2026-12-11T06:00:43.362814+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-10T03:24:59.390707+00:00",
+      "lastSuccessAt": "2026-12-11T06:00:43.362814+00:00",
       "count": 0
     }
   ],
   "items": [
+    {
+      "id": "e613e5bee4604542",
+      "title": "Dallas City Council Approves Christmas Display Restrictions Despite Religious Liberty Concerns",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOb2FoRkp2R0dLMG9teHdySkRwcDNrM3RIMHl1ckdYeE5MQWZ4bmRlc2pzU0RWdklhejFQWHZkVk1IdWFOSXhwUXZYS1JrbDgwYVZyV1lndWJDNXlmb0l2UFhFVlhidDhBdS1wOF9nUlJXOFg4STE2QThJS1ZTQzd3YWlDcWVkZWM1MDZkSnpBbU1pSlBLeWo4?oc=5",
+      "publisher": "The Daily Signal",
+      "publishedAt": "2026-12-10T23:40:00+00:00",
+      "scopes": [
+        "Texas"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
+      ]
+    },
+    {
+      "id": "a73d976497d5b950",
+      "title": "Religious Freedom Or Religious Rule? From Afghanistan To Texas",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcE11c3NUYkd5OHBzTUpuakU2RmIzS3ZnZnl4YmlpVVlqTlpYLWVxeHNVR29oVkRmT2lDM0RpdFdDR0NtcnFHNjZGU1JSbi1qM0dVX09sRkhsXzNyNlZEbi1Eb2YxQnk0Mmx0OVBILW1YX084OGg1UUJxRk0tNWxIZGVpdmRYNVhZLUM1dzBnaUUtX1dHeW0tRmV1WUJOZw?oc=5",
+      "publisher": "Dallas Express",
+      "publishedAt": "2026-12-10T18:02:19+00:00",
+      "scopes": [
+        "Texas"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
+      ]
+    },
+    {
+      "id": "fafc5a9e8c869f4b",
+      "title": "Supreme Court hears religious liberty case regarding right to host prayer group",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaW1ia2xkdDdnZ0drdWpxWVdUc042YXFZc1ZwOENqaVh1M0tVaDZSNHc4TVM4ekNTNHk2ZmpQUHNGOWZHQ2lzcEMydlZRLTRGSDN6dGhpTzd4Y3Bfd3phb28wMl9lWnpmOW4xREgydWJ6eFV4RWE2R0trekJyNlRjX2NzUW5aZGZQOElwblNoX3gydG9QdnZ5bUNIc21yamgxZjdObGJ3WG9mNDhqMDBGdVExUngzUWFHZDcxdk93Q1ZNVEFnVDB0Ym8wRQ?oc=5",
+      "publisher": "Baptist Press",
+      "publishedAt": "2026-12-10T15:59:05+00:00",
+      "scopes": [
+        "National"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "national"
+      ]
+    },
+    {
+      "id": "203e91db3cfe7043",
+      "title": "US Supreme Court Weighs Religious Freedom Case Over Home Prayer Gatherings",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeGNyYlBMUDVsaXFINHIyaHAyeE1PMl9zanZfMlRTbzR3NkZoMVF0TXVPTmZJNVBVdzRETXdaQXR0QVZUYW1jeXlLMkRGQU82YXhmZVBaZ1lPLW8yMHBLcGxpZ2FYUzBnbkZ3VkhWX3FSR1V2MXdIUzBTc3RJS1B2eElTTkFrTGxSeEdraTRrdWU0Z2J4WkJ4YTk2T3hEb2M?oc=5",
+      "publisher": "CBN News",
+      "publishedAt": "2026-12-10T14:31:01+00:00",
+      "scopes": [
+        "National"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "national"
+      ]
+    },
+    {
+      "id": "b876a3ec77c6ff3c",
+      "title": "Supreme Court to hear case that pits zoning against religious liberty",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTTZLZ2ctdVFrUmtnSmRzQTRSSFRIVnRxLWY5LWxEaGRYUjZ2aW1LUVk1RHBHaHhIX0ZTZm5KX0xaaG5HOVZaS01uRW1lRGh0TUNJa0I1R0x6VVFfQ2N6Y2U4bkFJNGMtRWhHa2FUTHo2LWtfS0VYTC1iNUg1aE9Id1M1Zm9IZ0Z5YUVrTHBEVUY2dnQ2LWpCVzFvOTVKWlpjWGNpNnNIWDhYWUZ6?oc=5",
+      "publisher": "Planetizen",
+      "publishedAt": "2026-12-10T14:00:00+00:00",
+      "scopes": [
+        "National"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "national",
+        "texas"
+      ]
+    },
+    {
+      "id": "df7dda185c1c3e8e",
+      "title": "U.S. Supreme Court justices press lawyer over Ohio city’s threat to halt prayer gathering",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPenpjSDVSOEZjVGdpQ0p4MDhTWTNjLTBpTWRFQW1EU1dsU016NlBXdDJnQXNiR1hBaXZueTBUNG5lMWFpNFRVdFV0U0dsLXFIMmZWMlpfT1ZzTkQyODlPZnZCQVpHN05sdHdPSlA1RVVmaFE3VDNpX0sycXBfekhSRldVRHZYRkxLV2tVZzB4bTlXRWx5WExFYUdLYjZwRm0xNGczcHlOYk1rWkc3NDJhcw?oc=5",
+      "publisher": "EWTN News",
+      "publishedAt": "2026-12-09T23:37:00+00:00",
+      "scopes": [
+        "National"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "national"
+      ]
+    },
     {
       "id": "9b93c176570a7bc8",
       "title": "Release: War on Christmas Update-Merry Christmas Texas Project Protects Religious Freedom in...",
@@ -133,7 +218,6 @@
       ],
       "scopeVersion": 1,
       "feedIds": [
-        "national",
         "texas"
       ]
     },
@@ -152,11 +236,25 @@
       ]
     },
     {
-      "id": "9dc64df4dcef2a14",
-      "title": "Supreme Court will hear arguments in Ohio zoning case involving Orthodox Jewish prayer group",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdXdhcWtmZW9CZk1MbmFDdWt0Z3Fnc0Ffak42bFJkXzIxS3g5Q210N2s1SE9Xcl93M0dqTTd6LTgxZmVzRXJWWDhESng4TURwbG1yU2ZIenlWOTZTQjhUejZHVWZqWENJVmtuMGkyX05qaGZabTRGWnNjQ2l3bExOdjVSLVlkZWI2cjR1REhyLWNqUEhELXN5d09pOTNZSnJPTlZleF9OSFBTM3lXb1VDYjFrTjg3a3UyelJMMG1uZkpRMzU2czJGc2tRSGs4Zw?oc=5",
-      "publisher": "KSAT",
-      "publishedAt": "2026-12-09T06:01:12+00:00",
+      "id": "1c65948598fe4dee",
+      "title": "University Heights mayor responds to Supreme Court religious discrimination case",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRHNmQUdfVzRwYzBEY2ZzQ0x6MTJNbUFYR0FKVFlsY09Zbm4yWU9ZUnUwVmR3cWlBaU5sXy1NbGIxcHpYVDF0MUJ3VU5NcWFIUVFZeHQyT3dDMXFHZmFjZW5TNGFsOUxXYXhZUGtFRXkzQkVlVnZKeGR3VXdoYWVOQ0lyRWRNanBYdDhJSVNSVUUwLThzSkxrZ0ctQjRYQ2YwSFA3SHczNFo2Rzg2QnZhQUFkc1Frcld6TEJ0SS1LanZWYmVSMVlsOWxYRjdjMFZqX1kw?oc=5",
+      "publisher": "Cleveland.com",
+      "publishedAt": "2026-12-08T22:57:00+00:00",
+      "scopes": [
+        "National"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "national"
+      ]
+    },
+    {
+      "id": "16b2b0103ead78f3",
+      "title": "Can The Government Require A Permit For Your Home Bible Study? Supreme Court To Hear Case",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZUJnMUlKU1RCc0w4d3VKblVmLUxWeC1vRDZOT2lmYnBLbTBLSlF1SFlZUkpyN1RxSmVCLW5TZ0hsMnFzS0FVR0hDVS1EbXZiUVBmbkhndDBFem5HUzg4WEVVbFBlVlMxVVgtTHhqVVFiNXV6YXpOc1RER2VlcE1faDZneklycFgwT0JOSEg4N21wTVJJY3NweE9wUjMzZE9SdW5XUHdSYWFIc1BzMnhHN1RpTm1fb0dsUGR0X3BB?oc=5",
+      "publisher": "WBAP",
+      "publishedAt": "2026-12-08T21:07:31+00:00",
       "scopes": [
         "National"
       ],
@@ -194,34 +292,6 @@
       ]
     },
     {
-      "id": "e0efdee71618cd5e",
-      "title": "Supreme Court Home Prayer Case: What It Means For Texans",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOd1FTVHdTMkM2Nnc1dFIwUmdLaEhhczMzby1PMDA1bnZnNGNRNEZXQTBVMFZXWk5td1BXbnNueWhDZExYakczek5JdnNaUDJjZmFIUkNNXzdNbHVDd1d4LTBSMzVuR0pFcDhBZ3pLa092ZEdNNHJNUk04UWJiRHhuR3hjdWN2LXhVVVNpMFNVX1lkZGRxYWxyZGxKX2daT2pHeVE4MmF4QzI1eC1YNzRLaThlQlB5YlJnTmhEcEJKb0h1Ymc?oc=5",
-      "publisher": "Dallas Express",
-      "publishedAt": "2026-12-08T17:03:13+00:00",
-      "scopes": [
-        "National"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "texas"
-      ]
-    },
-    {
-      "id": "1c65948598fe4dee",
-      "title": "University Heights mayor responds to Supreme Court religious discrimination case",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRHNmQUdfVzRwYzBEY2ZzQ0x6MTJNbUFYR0FKVFlsY09Zbm4yWU9ZUnUwVmR3cWlBaU5sXy1NbGIxcHpYVDF0MUJ3VU5NcWFIUVFZeHQyT3dDMXFHZmFjZW5TNGFsOUxXYXhZUGtFRXkzQkVlVnZKeGR3VXdoYWVOQ0lyRWRNanBYdDhJSVNSVUUwLThzSkxrZ0ctQjRYQ2YwSFA3SHczNFo2Rzg2QnZhQUFkc1Frcld6TEJ0SS1LanZWYmVSMVlsOWxYRjdjMFZqX1kw?oc=5",
-      "publisher": "Cleveland.com",
-      "publishedAt": "2026-12-08T00:11:00+00:00",
-      "scopes": [
-        "National"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "national"
-      ]
-    },
-    {
       "id": "7bf1e84978e9929b",
       "title": "SCOTUS Should Reaffirm Americans’ Right to Gather for Prayer in Their Own Homes",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5kcDhmUnJaMHNvbDNzbFluYjFZSm5WTjE1ODdfQkFnME5rNFlqZDZVT2g4MEpVWDJSRUFjaDBVOENmQi1rVjViOFpFVHBPNFplUmt5RHFmUFZWUGtrNlVTTjM1SDNwNkN4OUZKenNSUQ?oc=5",
@@ -236,39 +306,11 @@
       ]
     },
     {
-      "id": "7cfce46a8a63afd4",
-      "title": "Texas 7 Escapee Faces New Execution Date In Christmas Eve Murder Of Irving Officer",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdUJtMTRYd3pWSk13VFFzeGl3SS10R3IwYWsyX2o2NTFKdjRsWXp5YVdhZHhiUHdGWFJQNTlFbjNXS2JDUktjVjRHR3dSMXh5ZGxjMmZsMUk4bHc0RGkzLU9oeVJEU0paaFVUWFFMRHV3X0wxcndvZDZHM3p1dGVlRTJ1MkpLaGZPOTVvelNVRGxhUUdGUVJzd0EzRElfZHc0RWwtYjF6VmxKbXpFeGd4ZkV2UDhYUQ?oc=5",
-      "publisher": "Dallas Express",
-      "publishedAt": "2026-12-07T08:00:00+00:00",
-      "scopes": [
-        "Texas"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "texas"
-      ]
-    },
-    {
       "id": "8d910d6580a26780",
       "title": "Texas Gov.-Elect Gina Hinojosa Faces Backlash After Vowing to Defend Religious Freedom Following Mosque Fires: ‘Get Ready for Even More Islamification in Texas’",
       "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQcnBCTWFNX3FUVVhaYWpyblg0RGdKR3BfNlJENWgtNTgzR200R3V6SGZKYzlmQTFtOHc1VWEybkJxQW1RcF9MdEd1akhKc2FxeDlicDdZMzJPSjcta25DUUs1SUxBMThKWV9vYU1sZzRvOWkwUkpoTGNYSXdWdE9GWElCLURsbHM0dURfbFBVX3NCYUhnTkk5RnppQzVCLWlyTExHcldoUEwzVlktaDJTVV9FcFVtUi1waXd3WHZYRjRHcUdjOWk3ZjlOOEExTm1kcHNpMTQ4dF9WRWwtQUNacUZkcWhKTDFoYVhRU2MxYlNIVEtIT0I2UE1JMGFtc29RWXZwT3M2empiVm5yalYw?oc=5",
       "publisher": "The Nerd Stash",
       "publishedAt": "2026-12-04T19:15:00+00:00",
-      "scopes": [
-        "Texas"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "texas"
-      ]
-    },
-    {
-      "id": "be3068c5bcfce1a0",
-      "title": "\"Islamophobia has no place in Texas\": State Rep. Lalani condemns mosque fires",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZ0lTR2FLeVMzdG9Qb1dPNUNuSU1lWmlNVG1CV2g5Rmp4X3l5M2VOWEMzeExpS1ZhTklwWXlLdHlEWjJ6dGM3SDcwakRHdndONEd2RVM0bnFsU1JJcmNmTlZZTFIyZFVnRVFBaTVxRG9qMXF4dEZSd3NjdjB4cjFxUEFpalZfWWxUZ0gwSDF6aXJ4UUE5N2lkSWdYWUIwQVE1aEtB?oc=5",
-      "publisher": "KFDM",
-      "publishedAt": "2026-12-03T03:50:01+00:00",
       "scopes": [
         "Texas"
       ],
@@ -351,23 +393,9 @@
     {
       "id": "f519325f5bc91485",
       "title": "The U.S. Supreme Court could decide two religious liberty cases in Maine next year",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNc3JUSWJwU0pNekExbkRJQ0JPVXNjVVI3OF9CY2NpQzBsMlZkUE1MUjE4azVVSGlCeFpXNVNwQm15NzhoUU16Qi04R1otZ0tBd3o5VFVEenRaTEtMVmRhUHlySk1HUHR3SHo3YUVPdjlFMUx4SHZPOEpncHpEZm5DQTRIbDNhb3ZTVlBJTG56RHRYUQ?oc=5",
-      "publisher": "Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ3dQa2J6SUdqUjlXdGdFSlZCaDBUTktIZmNwMFdXY3p1YkFMRENWNVlCeGJYU3hDN3F2dW9CaHhVaGJsUWJZbk10Tzc5MExzQ0dnQTdlRkw4TXJQM0pjQWxPY0pSaFJFekVmWE5kdEZGUGlEX0oxT29DYkZVYUN0ak9GMmgteS13V0swU0x1TW5QYXZrR2JpbzA3c0VZMnRhUXZVb1Zia0s4OHBjX1pR?oc=5",
+      "publisher": "The Maine Monitor",
       "publishedAt": "2026-11-24T08:00:00+00:00",
-      "scopes": [
-        "National"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "national"
-      ]
-    },
-    {
-      "id": "c49464a44f572595",
-      "title": "‘Selection Is Based on Merit’: Rijiju Hits Back at Congress MP’s Religious Discrimination Claim Over Siraj",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOT0xjY29sdUZTdlY3NDlHOWM1ZjJ6UV8zeXJZc0RMcnhET3diSHZPWVZGMzFwS3VkMlprd1dFdDByYUw3ZmtkU2liQlhEUktiQW5HYUJMeWZyRnZKelRGTlVJVzBoSzZXN2VrcFNkWkhsQmhtbUVHNkxBNklTYlBWelM2Q0FfdDQxcTZyNWNsWFJvSWRwM2Rqbk5SMS1WMGgxN0ZabUZiazR3VlJxcHVBbnJYZHlfY0pxS1l3emZhTFhrVkxHREo2VmpRTQ?oc=5",
-      "publisher": "The Observer Post",
-      "publishedAt": "2026-11-21T15:06:20+00:00",
       "scopes": [
         "National"
       ],
@@ -410,20 +438,6 @@
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNN2Z6NEFxcFhXeUNoSHJWSlJ6T0szUGMtQVhNNE5KYVBxQ29NRVFybzZoQ3AxbEpyMnBpdnd3LUF2ZHBLdlJSMmwtei1oN0ZaX2F2aGgyeXpHUDBTZ3NvWHBLcGlzYnNIWUQtNUJFV25rRkt1UnFpZlI3QTRpMUFPaUVvLW8tRjFoU3RKSlIwZ1M?oc=5",
       "publisher": "Muslim Network TV",
       "publishedAt": "2026-11-19T14:36:13+00:00",
-      "scopes": [
-        "Texas"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "texas"
-      ]
-    },
-    {
-      "id": "3589535b74aedbdd",
-      "title": "Democrats to take control of Texas education board, setting stage for curriculum debates",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPdG5rWmY3S3I3Q2k5R1EwTUUtUXY5WXFqeG5oZEt1UlJ3bnNfelREa2ZmZ1AyZlpvZmc2MGdxaUdtR21aQjdLaWo0em41cDBVOXJORXFDNDV0MGRTWUNpUWZ1b2I3Ukxfd2Y3eXgzOXdiS2IyZmN2X2kwOXJBTGZBTHdybERaUlhFR08tZzliSXpPRWZyWVVkVGVfRzFKeWQ4X0Z6Sm9sTXF1dVhGOEczbzFONTJUVGFGRlR5QndsQnJfZFoxZE1McHVkQVdPemRINGM5UWdIa3dEUFcxeHlvbnctLVNKNmPSAe8BQVVfeXFMUHlUNTBGaEYyUmRESmU3dndDQldLa0lzMGlIX09fNl9iUXdZYmZncThubUZLV0lOTHdGNDdzeEZxeHZXeHJRR3BuVDlZajFMVFdELTlJNGZxVmx4dktfSDhYRm1WaFFMLTRqVW9mcHZYOVJOREQ1UVBqYjFyZDJsbG5wWi1tMlZCdXdHOFpLU2xBR3RaaDl4Z1RQQlBtY3hCeEdBNTRlSzI3ZzRaTXlGXzM2WDJxM0VSbUhpOXlfTnVVUjRxNUVKczNkbDFRNXJKb180X0xrUkZHOFAwQXZSNjJlR3E1X21ZQVZ5ZTZqa28?oc=5",
-      "publisher": "NBC 5 Dallas-Fort Worth",
-      "publishedAt": "2026-11-19T08:00:00+00:00",
       "scopes": [
         "Texas"
       ],
@@ -507,20 +521,6 @@
       "title": "What Texas’ Blue Wave Could Mean for Controversial Mosque Development",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcVZ5OFdXVkJBdnp2UU1SMUxrdHNKZWdPS0oxc0VXTjY4RlhCQkY5anN0YU5fR3ZfdkY1Nm5jTFo2UDlqd3NObDNOY0dxQ1pfTElrZDByakpkWWR6cTJsaEY3S1lZTFVCZ1Z3WlNUMS02ZXdjM21oNmNfb3htWmpTeUJzQUdkZVlVMGNWeDlxMG9OMG1CT3N6Z1U2a21odFdKMzdxSw?oc=5",
       "publisher": "Newsweek",
-      "publishedAt": "2026-11-18T08:00:00+00:00",
-      "scopes": [
-        "Texas"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "texas"
-      ]
-    },
-    {
-      "id": "75f839d539faac4d",
-      "title": "Pew Projects Islam To Surpass Christianity Worldwide By 2035 As Texas Congressman Seeks DHS Probe Of Alleged Muslim Brotherhood Ties",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZUt6eWRRbE4taWtDTUgtRmc3UmJOYl85eko4VUtiRXJnNGpxSjZVTTlEeU9vWTRtZWVTU1c0Z0l1OEpJNnZ6MHFZTFdZUk95RzNPa2pwcFBnZng2bzdremFPNjhTNzExQWtlTjBBV2piQ3pPMHBBRm9vcDdRTDFmMEU4MXNYR0pucmRoMkpoVi1jRDMyNW9EYzFodXNYT2Ux?oc=5",
-      "publisher": "Yahoo",
       "publishedAt": "2026-11-18T08:00:00+00:00",
       "scopes": [
         "Texas"
@@ -643,6 +643,20 @@
       ]
     },
     {
+      "id": "a08b0f86ca8b24ca",
+      "title": "The Christian nationalist movement in Texas has been cut off at the knees — for now",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPS2FBZkVoakZ2RDFEdDJhdzlkdG8xNkQyc3pzWG5yb0VuTDBqNEJDZzg4TjdBSU02ZThwc3RkVGRQajE2U2hjOWhpTkZRbGxGLVV6MUJGOFJzV0lrM0ktXzFuZlZjQ28zdXhmUGQ2anEwVlFHdVZOcUtHSmt5R3lVY1hKQVBfN09jNi1DdG85WQ?oc=5",
+      "publisher": "KERA News Breakthroughs",
+      "publishedAt": "2026-11-16T08:00:00+00:00",
+      "scopes": [
+        "Texas"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
+      ]
+    },
+    {
       "id": "9665c868ce0e7256",
       "title": "US Religious Freedom Rankings: Alabama Tops List, Michigan Comes in Dead Last",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPLXZtbWh4a1BMRU45Q0ZFZnlqMmpqc1Y3OUN6T0RIV0RkdGVSUUxGWEVPc3ptMXBIcjNZZUtEbTBwYnNFV05yWkZSNm1VSWhSUkdzSGNwc1ZTRURUZk5YbHVoQ2g2SUVNN0kwVnBSeWlQM2t0dk1KLUF3bUdreS1QdWQ5b054M0xLTXNFLUFCc1BEclFybmVVaTdibzZJVVJ2MUhETjg4Mm56b2Rzb09zZHJ5T0N3d2FMYU03Z1B5MVhUNEJOZ2c?oc=5",
@@ -654,20 +668,6 @@
       "scopeVersion": 1,
       "feedIds": [
         "national",
-        "texas"
-      ]
-    },
-    {
-      "id": "a08b0f86ca8b24ca",
-      "title": "The Christian nationalist movement in Texas has been cut off at the knees — for now",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPS2FBZkVoakZ2RDFEdDJhdzlkdG8xNkQyc3pzWG5yb0VuTDBqNEJDZzg4TjdBSU02ZThwc3RkVGRQajE2U2hjOWhpTkZRbGxGLVV6MUJGOFJzV0lrM0ktXzFuZlZjQ28zdXhmUGQ2anEwVlFHdVZOcUtHSmt5R3lVY1hKQVBfN09jNi1DdG85WQ?oc=5",
-      "publisher": "KERA News Breakthroughs",
-      "publishedAt": "2026-11-16T08:00:00+00:00",
-      "scopes": [
-        "Texas"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
         "texas"
       ]
     },
@@ -697,20 +697,6 @@
       "scopeVersion": 1,
       "feedIds": [
         "national",
-        "texas"
-      ]
-    },
-    {
-      "id": "7cbbffef88eec76e",
-      "title": "'Tax these losers': Texas Evangelical Leaders Spark Outrage for Calling Nation 'Sick' After Midterm Losses",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWHdFdmtHclVBU3ZZWTFpak9xbTV3U3lJN2UxR3RlclVSVWFQckdRYm1TWnNCeVR0T3MyVkxtUGlSTDRiZHJUMENFMER3Tko0NHJlQWxFVWJaVWVyQTZKdi1neWw1WmNScmd2VzJQTTBVeWp0YWxGMzVCbDdJODRIUVlOSG9oNmc5UTM3VHlocDU3VUlmbU01eXJ0NUpsRkpvdXBqTTdIRllHU05pb3ZuVnFkWEp6THJpczVlbEd6UFVYVGlmaWc?oc=5",
-      "publisher": "The Nerd Stash",
-      "publishedAt": "2026-11-16T08:00:00+00:00",
-      "scopes": [
-        "Texas"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
         "texas"
       ]
     },
@@ -810,76 +796,6 @@
       "scopeVersion": 1,
       "feedIds": [
         "texas"
-      ]
-    },
-    {
-      "id": "fe2671b5d21a4a6d",
-      "title": "Conservative legal organization challenges Texas Chief Justice-elect’s priorities in upcoming term",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRnhVWnF6V1hQaHlaWmd1TTdJbnZxV084bEZLcWFBUTkxbGRidXhVUU9ZSGxGaU1vcTBSTUluRFpMUnVDZlNIbWtfZ1VlTnd2LVQyWmRlbkxZNFZERnBHb3gwZW9DZF8taUkzTlp1TEx1RFh5X3J2UFppYlpZT01UbHh2RlVfQ3BMSzgtZDM0UkZBc3NVOXI1d0ZsalZvSmZTX21xbFpuNA?oc=5",
-      "publisher": "Dallas News",
-      "publishedAt": "2026-11-10T08:00:00+00:00",
-      "scopes": [
-        "Texas"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "texas"
-      ]
-    },
-    {
-      "id": "ead86e9181085c90",
-      "title": "How the Fairview Texas Temple dispute unfolded in North Texas",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPLWFXdVhNanl1bEJjWjdTM0UxU1MydnNHZHpfZ0Y1OUtWYzFSelJ3SmVvZXRpOHdycnJqSzhxTExUbm56SWx2dnF1dnl4Uy1qYzlFc1pvZVhKb2pBOVFhNGZIdThjU3JGYVdwV0dCbV9xcDdmZE95UXJ6YkZDdGltX1pjZDg?oc=5",
-      "publisher": "Dallas News",
-      "publishedAt": "2026-11-10T08:00:00+00:00",
-      "scopes": [
-        "Texas"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "texas"
-      ]
-    },
-    {
-      "id": "229ec058a4fe8fe3",
-      "title": "Annunciation House Lawsuit Dropped by Paxton With Prejudice",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVVBfVlFkOS0xTmhHV0pmaVBKUWZfcGt1MWxDaGtETU9aMDVEcjFtYy1xTTc2ZVk0QmRidFZyT2U0THFXNXdXZHRMeHUwM2NOcW1tVEdaTUxjWFlpaEtKNG1udHU4eS1xd0dUellFOHBQV0RZMHg1WHhnQUI3cklkVEJKMDBPR0E?oc=5",
-      "publisher": "immigration-analytics.com",
-      "publishedAt": "2026-11-10T08:00:00+00:00",
-      "scopes": [
-        "Texas"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "texas"
-      ]
-    },
-    {
-      "id": "0d5153a2515b7d3b",
-      "title": "US Congress revisits Nigeria's Christian killings one year after Trump's religious freedom intervention",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUzgyeVJldWE5TEdZY2labWY0Z2RKZzU0TWVGQ3dQNFZvZUJiZmNfUlc5VlpmdnlYa1JDLVNkZHZiQzZYZzVDLVlXcjRiN3g3bENLcnVjblhoMHJoSXJFWVRia195c2pyR1N1QjRlYXd2bzZpX0xFRWhfczd1OEpWQWlHRmZwU3VsWllOVVVWbTk1eTZsbFhHVzFkeUhSV3FhNjVNTmV3UVdrMWtEUGtEeXZDMUZUcG11M1NrM0RKTmllT01PZUZRUVptbWhiUFBGRXB6RW5B?oc=5",
-      "publisher": "Business Insider Africa",
-      "publishedAt": "2026-11-10T08:00:00+00:00",
-      "scopes": [
-        "National"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "national"
-      ]
-    },
-    {
-      "id": "a0f2c9a2e62af74a",
-      "title": "Cissie Graham Lynch Sits for Senate Confirmation Hearing for Religious Freedom Ambassador",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUHA4a0N4NTRITHhFdzd6d2tMd1pxZzI5eWtSSzNfRlhiTEZxVk12UFpEUU1MVG0tLUk3UWxpLXdFMTJEeEZtTGI2VXNYQ25qZjBDYjMwODZ3MlVyMldMYUJBak9fa0FjR0pzYWtVNkdnTGpFdWpmY09uUFRJMjdnZGNnZ1hvNUN5ZXhLRVIyaklyX0JDTzNjd0F4VDNYRm16TTAzcHJ5R0VpRU5uYmxhUEVuZk5xSndkT25pNEJRaXJTdG1PV1N5SUZJUFVpQlIxX3NNeUo2ZW84QQ?oc=5",
-      "publisher": "Billy Graham Evangelistic Association",
-      "publishedAt": "2026-11-10T08:00:00+00:00",
-      "scopes": [
-        "National"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "national"
       ]
     }
   ]
