@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-15T10:11:48.343784+00:00",
-  "checkedAt": "2026-12-15T10:11:48.343784+00:00",
+  "updatedAt": "2026-12-15T10:26:18.678055+00:00",
+  "checkedAt": "2026-12-15T10:26:18.678055+00:00",
   "status": "ok",
   "sources": [
     {
@@ -9,9 +9,9 @@
       "label": "Texas religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (Texas OR \"Fifth Circuit\" OR \"5th Circuit\") when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28Texas+OR+%22Fifth+Circuit%22+OR+%225th+Circuit%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-12-15T10:11:48.343784+00:00",
+      "checkedAt": "2026-12-15T10:26:18.678055+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-15T10:11:48.343784+00:00",
+      "lastSuccessAt": "2026-12-15T10:26:18.678055+00:00",
       "count": 34
     },
     {
@@ -20,9 +20,9 @@
       "label": "United States religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (\"United States\" OR U.S. OR \"U.S. Supreme Court\" OR Congress OR federal) when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28%22United+States%22+OR+U.S.+OR+%22U.S.+Supreme+Court%22+OR+Congress+OR+federal%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-12-15T10:11:48.343784+00:00",
+      "checkedAt": "2026-12-15T10:26:18.678055+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-15T10:11:48.343784+00:00",
+      "lastSuccessAt": "2026-12-15T10:26:18.678055+00:00",
       "count": 24
     },
     {
@@ -32,9 +32,9 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2026-12-15T10:11:48.343784+00:00",
+      "checkedAt": "2026-12-15T10:26:18.678055+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-15T10:11:48.343784+00:00",
+      "lastSuccessAt": "2026-12-15T10:26:18.678055+00:00",
       "count": 0
     },
     {
@@ -44,9 +44,9 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2026-12-15T10:11:48.343784+00:00",
+      "checkedAt": "2026-12-15T10:26:18.678055+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-15T10:11:48.343784+00:00",
+      "lastSuccessAt": "2026-12-15T10:26:18.678055+00:00",
       "count": 0
     }
   ],
@@ -287,6 +287,21 @@
       ]
     },
     {
+      "id": "3ae84adefce70494",
+      "title": "Supreme Court Rejects Challenge to Texas Ten Commandments Law",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE00UlF4ZUl0dWg1bWFta0hJYm12ekhiWE5ZS1pfRjNwNlVRaHJrNGZWTUZsQjZFa05ZR01iaHo4LXlXYkhCdzRTZlJPdFg3ak9lS0FINjJBOWpWa2tLVndjQTJkaVM?oc=5",
+      "publisher": "Peradaban.id",
+      "publishedAt": "2026-12-14T16:15:48+00:00",
+      "scopes": [
+        "National",
+        "Texas"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
+      ]
+    },
+    {
       "id": "da4f0c213a7f1a96",
       "title": "Supreme Court declines to hear challenge to Texas Ten Commandments law, leaving classroom displays in place",
       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPZEhMRnZycHhTSGg0WVB2ZVZwbkZiVXZzUW1BdjFJX1BVaWFUWll2a1NWYkdaRVFmUkMyWnotaVJLcUVtQk1OQy1XN09PenY4cjN1dl9MZUhqTXVNOFVtT3J6MkRObWZBeE0yaV9XYUVzcWpuU1JERTFTcUppMkg1TzhwcWQwbk40a29YZGtNNHg0ODl5ZGNWdmpIa0w3dVJFcjVZTGZhQ2psZkhUbTY4SFlvVEtIdGtuNjJvd0NGRFlXMGZhMUI5MHI1N0RwTVYwV3I2RlVMdERiYkt3VVZfb2N4MHc3RUgtY0M2aFUtSEw?oc=5",
@@ -322,21 +337,6 @@
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9IN0doOGNJOFlUZ1RCX1BwaDg0c2hTZjBZNlpPSWJrd1ZuLTBhVjZHRjVpVjlXQmJkcXJQSmh0akNUemkwM005VEI3Sk9xZ193ZGJWQlB2QVpyaDAwSWJFVmFXb1ZyV3NKOHJkQ2swSlA0TkVp?oc=5",
       "publisher": "BeritaJejaring.co.id",
       "publishedAt": "2026-12-14T15:36:56+00:00",
-      "scopes": [
-        "National",
-        "Texas"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "texas"
-      ]
-    },
-    {
-      "id": "3ae84adefce70494",
-      "title": "Supreme Court Rejects Challenge to Texas Ten Commandments Law",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xZmxNSHJEeGgwd2wyaXpQMXBKcjY4ajNBSDExVWI1N2kyMjdhODNIRHJaMHlySFpTa2pWb21iMndSVXQ0VmJYb2NKTW5SZDI1bFlHV0U3TWJKS1RMOGhGQWNUN2IwUDZYX2FMa1FUcw?oc=5",
-      "publisher": "Demokratis.co.id",
-      "publishedAt": "2026-12-14T15:36:52+00:00",
       "scopes": [
         "National",
         "Texas"
