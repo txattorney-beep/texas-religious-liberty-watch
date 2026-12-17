@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-16T21:17:08.026879+00:00",
-  "checkedAt": "2026-12-16T21:17:08.026879+00:00",
+  "updatedAt": "2026-12-17T01:50:35.110481+00:00",
+  "checkedAt": "2026-12-17T01:50:35.110481+00:00",
   "status": "ok",
   "sources": [
     {
@@ -9,10 +9,10 @@
       "label": "Texas religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (Texas OR \"Fifth Circuit\" OR \"5th Circuit\") when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28Texas+OR+%22Fifth+Circuit%22+OR+%225th+Circuit%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-12-16T21:17:08.026879+00:00",
+      "checkedAt": "2026-12-17T01:50:35.110481+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-16T21:17:08.026879+00:00",
-      "count": 35
+      "lastSuccessAt": "2026-12-17T01:50:35.110481+00:00",
+      "count": 36
     },
     {
       "id": "national",
@@ -20,10 +20,10 @@
       "label": "United States religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (\"United States\" OR U.S. OR \"U.S. Supreme Court\" OR Congress OR federal) when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28%22United+States%22+OR+U.S.+OR+%22U.S.+Supreme+Court%22+OR+Congress+OR+federal%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-12-16T21:17:08.026879+00:00",
+      "checkedAt": "2026-12-17T01:50:35.110481+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-16T21:17:08.026879+00:00",
-      "count": 23
+      "lastSuccessAt": "2026-12-17T01:50:35.110481+00:00",
+      "count": 24
     },
     {
       "id": "cns-texas-rss",
@@ -32,9 +32,9 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2026-12-16T21:17:08.026879+00:00",
+      "checkedAt": "2026-12-17T01:50:35.110481+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-16T21:17:08.026879+00:00",
+      "lastSuccessAt": "2026-12-17T01:50:35.110481+00:00",
       "count": 0
     },
     {
@@ -44,9 +44,9 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2026-12-16T21:17:08.026879+00:00",
+      "checkedAt": "2026-12-17T01:50:35.110481+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-16T21:17:08.026879+00:00",
+      "lastSuccessAt": "2026-12-17T01:50:35.110481+00:00",
       "count": 0
     }
   ],
@@ -346,6 +346,20 @@
       ]
     },
     {
+      "id": "170e13dd3af17ac4",
+      "title": "Texas Ten Commandments Plaintiff: “We Are Devastated”",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTXBEQWRFbEZRUWtjRlVqVS1sQ0JxanRLTDdueWV1T2llekhwSDEzc05mZExLZDNUcFBWLU8ycjRUcGtPemhMRmZ5Z3JiODRiTnJ3VjRUM05HdmFYaklBVmJhV3lnRWVuNng5TjhkUkVIaVNUMzNfZUY4dXhwczkzZ000VWFWQzVidnUySGJB?oc=5",
+      "publisher": "Houston Press",
+      "publishedAt": "2026-12-14T17:40:44+00:00",
+      "scopes": [
+        "Texas"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
+      ]
+    },
+    {
       "id": "e718ebdbd87265ce",
       "title": "Supreme Court hands win to Texas; the state can require classrooms to display the Ten Commandments",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWjRRTHNVTS1Kemtvb2xDQXFZNkF3Z0xEV1paaFJtUkNuaGNyUjd0eTFacVVMSEU5alhiWGJTQXN6bVV1LTZkZk1LbW44U2h5c01XX0p5NWZvNE12VTJYV1EzbWRDTmFOZUY1MmgyREV1NnNmXzdUbm1TeFRUVnpST2Uwb3pkUmpOVFp4OV8tSjRzZFBEc1JPQVplU2tYdHVRTDZQTjZnTi1xejVDYjNLRnpONjNydnJJQ0hxYXlQTXk0Z3NCY2VLZWswSWZ2ZlE2NXYtNWk5OW1DQQ?oc=5",
@@ -618,6 +632,20 @@
       ]
     },
     {
+      "id": "e872e9f51826564e",
+      "title": "U.S. Supreme Court to hear Northeast Ohio religious freedom case",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQlpDbkhVUTkxTFB5T3B2WEhqRHN0VC1qV1Q1cnpISXJyOXFmZVdWVU1wU0p2RTQ5ak85Yi1Qa3R0TG53SWVaNWhHbG1LWDB3VmJvRXlrQTFPMmVpbkI5VnNwVEN5NkctS1NZMGZmT1F5TFBtYXQtMTJweF8xWl80Qkg1U09FMmRUdGtyc3BvVmVqZXpoNkdDSTlaeWpUaEJG0gG0AUFVX3lxTE5scUQwYlo2MUhTX3o1c3U3VnhnVXhBUmZzRVhUaXd3ZzZZRFRCZmtMbURkZ29tb09YVTN0MXdoU0JLbFBGLXhDNVk1Q0tFcWtOMGQ2MEdET1VDQ0JGZGJOQ1ozMzllWlJNUThiSHdxUkFjM1JNeVcwZy11UjFMSjBramgxZ28yNUFfOEg5Sy16VWViNkotSlA4ay1WM3J2aDZVbTB3SUptT2poWVc0d0NfNVk5aQ?oc=5",
+      "publisher": "Cleveland 19 News",
+      "publishedAt": "2026-12-08T17:35:00+00:00",
+      "scopes": [
+        "National"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "national"
+      ]
+    },
+    {
       "id": "52f3866116b136b5",
       "title": "Texas T-Mobile Manager Files Religious Discrimination Charge Over Sunday Work",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNblhxeF9GS0VFNjdFcFRleklwNGtyTVBTQmMwajREdXltMjQtd2x2bkJhUVdlR0R2WjJlcGNuMXdhalNsZWVGZk9jMDRGaFdXZkNrZDgycGtKbklOZHFhN3ZvVVF2eDE3ZUhVNG9ZTHhnb2FveGhVblFLdWhteEZIR2lWVGlsNzhycHJCaGNySGxnVUJjcjltcnY4OGVHNjJrblJzbmFNRHdvcXd1NE5MUmtIRQ?oc=5",
@@ -675,10 +703,10 @@
       ]
     },
     {
-      "id": "6c75aec1edea0ac8",
-      "title": "The Supreme Court’s Next Big Battles: Executive Power, Gun Rights & Religious Freedom",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNU25vYkxiLUpDelVORUZGVWs3LUdlcTlrQjByb1N4NWNUM0Ryc0FQM0dtZm4xVWRQSndYU0FjU1NpcWhkOUUwdTJhZVFZcmdSeFNMS3RqdGhvMmZINGJ4a3UtOE9La0VmWV9lOTdzVHdLVVJLb3JsRWl6REN2X2FMeFF6N0l0T2NwWjRkWkE2OHJqY0VsU0JCdjlhNVJfMFFJcTA3cDdCcUFNREhOVVJjZ0lNZy1tM0VCb3JQMklpa3JVdlhscHNIM3h2X3UtV1lLVTBna0hEX1VTbldxb043NFdoR2p2aWV5ejBFSjQ0ODFGYlhfd3Bj0gH_AUFVX3lxTE1GekxER01TSHBLMVlwT29Zbl9PMEc2cFJZd1lnWk51UUZSMFZzeWk0c3RZTTB6NzNHaTRqaUVLanI3SFBXLTNvX1RUeW1mYWc4X2xkUkRqaGhrN0d0dVpvTkNnUk44OF84ejdZWGdlRnU0OVk3QXpGMmNMazJ4bUxubndoRXVkRm5NN0hOR1JrT3NOdFo5M29kdlVmMjJiakZnb0ZSRURHdWE5V1N6R19TeFRYaXJ4MmtQUnZ3c0RGZ1EzMFkzZ1FEc0Q5dlhxMFkxVzVsaUx3d0pQblhMdC1IZm45d0hyVUgzLVEyX205NTlnSE5aNG1oYkhtQXRSYw?oc=5",
-      "publisher": "Houston Public Media",
+      "id": "f519325f5bc91485",
+      "title": "The U.S. Supreme Court could decide two religious liberty cases in Maine next year",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ3dQa2J6SUdqUjlXdGdFSlZCaDBUTktIZmNwMFdXY3p1YkFMRENWNVlCeGJYU3hDN3F2dW9CaHhVaGJsUWJZbk10Tzc5MExzQ0dnQTdlRkw4TXJQM0pjQWxPY0pSaFJFekVmWE5kdEZGUGlEX0oxT29DYkZVYUN0ak9GMmgteS13V0swU0x1TW5QYXZrR2JpbzA3c0VZMnRhUXZVb1Zia0s4OHBjX1pR?oc=5",
+      "publisher": "The Maine Monitor",
       "publishedAt": "2026-11-24T08:00:00+00:00",
       "scopes": [
         "National"
@@ -689,10 +717,10 @@
       ]
     },
     {
-      "id": "f519325f5bc91485",
-      "title": "The U.S. Supreme Court could decide two religious liberty cases in Maine next year",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ3dQa2J6SUdqUjlXdGdFSlZCaDBUTktIZmNwMFdXY3p1YkFMRENWNVlCeGJYU3hDN3F2dW9CaHhVaGJsUWJZbk10Tzc5MExzQ0dnQTdlRkw4TXJQM0pjQWxPY0pSaFJFekVmWE5kdEZGUGlEX0oxT29DYkZVYUN0ak9GMmgteS13V0swU0x1TW5QYXZrR2JpbzA3c0VZMnRhUXZVb1Zia0s4OHBjX1pR?oc=5",
-      "publisher": "The Maine Monitor",
+      "id": "6c75aec1edea0ac8",
+      "title": "The Supreme Court’s Next Big Battles: Executive Power, Gun Rights & Religious Freedom",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNU25vYkxiLUpDelVORUZGVWs3LUdlcTlrQjByb1N4NWNUM0Ryc0FQM0dtZm4xVWRQSndYU0FjU1NpcWhkOUUwdTJhZVFZcmdSeFNMS3RqdGhvMmZINGJ4a3UtOE9La0VmWV9lOTdzVHdLVVJLb3JsRWl6REN2X2FMeFF6N0l0T2NwWjRkWkE2OHJqY0VsU0JCdjlhNVJfMFFJcTA3cDdCcUFNREhOVVJjZ0lNZy1tM0VCb3JQMklpa3JVdlhscHNIM3h2X3UtV1lLVTBna0hEX1VTbldxb043NFdoR2p2aWV5ejBFSjQ0ODFGYlhfd3Bj0gH_AUFVX3lxTE1GekxER01TSHBLMVlwT29Zbl9PMEc2cFJZd1lnWk51UUZSMFZzeWk0c3RZTTB6NzNHaTRqaUVLanI3SFBXLTNvX1RUeW1mYWc4X2xkUkRqaGhrN0d0dVpvTkNnUk44OF84ejdZWGdlRnU0OVk3QXpGMmNMazJ4bUxubndoRXVkRm5NN0hOR1JrT3NOdFo5M29kdlVmMjJiakZnb0ZSRURHdWE5V1N6R19TeFRYaXJ4MmtQUnZ3c0RGZ1EzMFkzZ1FEc0Q5dlhxMFkxVzVsaUx3d0pQblhMdC1IZm45d0hyVUgzLVEyX205NTlnSE5aNG1oYkhtQXRSYw?oc=5",
+      "publisher": "Houston Public Media",
       "publishedAt": "2026-11-24T08:00:00+00:00",
       "scopes": [
         "National"
