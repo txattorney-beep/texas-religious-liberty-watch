@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-18T01:33:18.018043+00:00",
-  "checkedAt": "2026-12-18T01:33:18.018043+00:00",
-  "status": "ok",
+  "updatedAt": "2026-12-18T17:46:34.052509+00:00",
+  "checkedAt": "2026-12-18T17:46:34.052509+00:00",
+  "status": "partial",
   "sources": [
     {
       "id": "texas",
@@ -9,10 +9,11 @@
       "label": "Texas religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (Texas OR \"Fifth Circuit\" OR \"5th Circuit\") when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28Texas+OR+%22Fifth+Circuit%22+OR+%225th+Circuit%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-12-18T01:33:18.018043+00:00",
-      "status": "ok",
+      "checkedAt": "2026-12-18T17:46:34.052509+00:00",
+      "status": "error",
       "lastSuccessAt": "2026-12-18T01:33:18.018043+00:00",
-      "count": 34
+      "error": "curl: (22) The requested URL returned error: 503\ncurl: (22) The requested URL returned error: 503\ncurl: (22) The requested URL returned error: 503",
+      "count": 31
     },
     {
       "id": "national",
@@ -20,10 +21,11 @@
       "label": "United States religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (\"United States\" OR U.S. OR \"U.S. Supreme Court\" OR Congress OR federal) when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28%22United+States%22+OR+U.S.+OR+%22U.S.+Supreme+Court%22+OR+Congress+OR+federal%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-12-18T01:33:18.018043+00:00",
-      "status": "ok",
+      "checkedAt": "2026-12-18T17:46:34.052509+00:00",
+      "status": "error",
       "lastSuccessAt": "2026-12-18T01:33:18.018043+00:00",
-      "count": 21
+      "error": "curl: (22) The requested URL returned error: 503\ncurl: (22) The requested URL returned error: 503\ncurl: (22) The requested URL returned error: 503",
+      "count": 20
     },
     {
       "id": "cns-texas-rss",
@@ -32,9 +34,9 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2026-12-18T01:33:18.018043+00:00",
+      "checkedAt": "2026-12-18T17:46:34.052509+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-18T01:33:18.018043+00:00",
+      "lastSuccessAt": "2026-12-18T17:46:34.052509+00:00",
       "count": 0
     },
     {
@@ -44,9 +46,9 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2026-12-18T01:33:18.018043+00:00",
+      "checkedAt": "2026-12-18T17:46:34.052509+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-18T01:33:18.018043+00:00",
+      "lastSuccessAt": "2026-12-18T17:46:34.052509+00:00",
       "count": 0
     }
   ],
@@ -742,34 +744,6 @@
       "scopeVersion": 1,
       "feedIds": [
         "national"
-      ]
-    },
-    {
-      "id": "fda538f3c16b62ff",
-      "title": "Texas Democrats target Ten Commandments displays in public schools as religious liberty concerns mount",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbm1WUG94RVpvaHI1b2RfYmJSR2pWcUc1R1U0LVo4cWxBYmVzWWloTFpoYndkNW1LVU13d1NteFBRQkl6OF9xN1N5VXdTSWtWdXlwVHdIY1A1X0RyZ3h0d3lReDMxTjFPQ0IxZVVmYUlwWFNkNnNjMktTUEN1dkxsTTBYV2oyQ3F2cFBBUg?oc=5",
-      "publisher": "Christian Post",
-      "publishedAt": "2026-11-18T08:00:00+00:00",
-      "scopes": [
-        "Texas"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "texas"
-      ]
-    },
-    {
-      "id": "02933235c2ea18e9",
-      "title": "Texas Muslim group sues Republican Governor Abbott over cancelled Eid event",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYmd0dU55Sm05VUVGcUlLMnZXeFpVRm5RalZhVWlnWEpVMV9WZVpPcmdRNFk3VkpsN2pOT1czUmxydWNzOHpYY3JIRFdLTzFMbXFRRzNwQVJNMnlaMUlMSjc2Nk1vVk45QTFENmZjajBqQ05RMnRoN09PRWpTdTYxNkpoOHBmdnNCZDJRMGlKcF82QTNsT3RYUEU4dmgwOUtFRnRIVnBwQVV1Qm9S?oc=5",
-      "publisher": "Geo News",
-      "publishedAt": "2026-11-18T08:00:00+00:00",
-      "scopes": [
-        "Texas"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "texas"
       ]
     }
   ]
