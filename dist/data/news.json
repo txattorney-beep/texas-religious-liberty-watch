@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T01:07:13.512245+00:00",
-  "checkedAt": "2026-12-18T01:07:13.512245+00:00",
+  "updatedAt": "2026-12-18T01:33:18.018043+00:00",
+  "checkedAt": "2026-12-18T01:33:18.018043+00:00",
   "status": "ok",
   "sources": [
     {
@@ -9,9 +9,9 @@
       "label": "Texas religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (Texas OR \"Fifth Circuit\" OR \"5th Circuit\") when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28Texas+OR+%22Fifth+Circuit%22+OR+%225th+Circuit%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-12-18T01:07:13.512245+00:00",
+      "checkedAt": "2026-12-18T01:33:18.018043+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-18T01:07:13.512245+00:00",
+      "lastSuccessAt": "2026-12-18T01:33:18.018043+00:00",
       "count": 34
     },
     {
@@ -20,10 +20,10 @@
       "label": "United States religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (\"United States\" OR U.S. OR \"U.S. Supreme Court\" OR Congress OR federal) when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28%22United+States%22+OR+U.S.+OR+%22U.S.+Supreme+Court%22+OR+Congress+OR+federal%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-12-18T01:07:13.512245+00:00",
+      "checkedAt": "2026-12-18T01:33:18.018043+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-18T01:07:13.512245+00:00",
-      "count": 20
+      "lastSuccessAt": "2026-12-18T01:33:18.018043+00:00",
+      "count": 21
     },
     {
       "id": "cns-texas-rss",
@@ -32,9 +32,9 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2026-12-18T01:07:13.512245+00:00",
+      "checkedAt": "2026-12-18T01:33:18.018043+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-18T01:07:13.512245+00:00",
+      "lastSuccessAt": "2026-12-18T01:33:18.018043+00:00",
       "count": 0
     },
     {
@@ -44,9 +44,9 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2026-12-18T01:07:13.512245+00:00",
+      "checkedAt": "2026-12-18T01:33:18.018043+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-18T01:07:13.512245+00:00",
+      "lastSuccessAt": "2026-12-18T01:33:18.018043+00:00",
       "count": 0
     }
   ],
@@ -82,6 +82,20 @@
       ]
     },
     {
+      "id": "76b8af6d2b6bbf69",
+      "title": "U.S. Supreme Court Denies Review Of Rulings In Religious Discrimination Cases",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeEIxU2JHSHhVQW9uVlNBcDJaRjhsem9wZ1Y3OGtJQWR1YjFxXzJSWDBLanQ0SThTY0Y2bXpxcm5OVUpBNGhkWVJtcS1FVjBOa2xzaGVDOEQ2WVN5YWc2TDR1ZVRTMTltbFZ4anF1ZGhZZV9WRkNneFIzWFpyRnBLMG50OTl4UFJCYk94VUFlX2twNnZLejZTU09PdGZueTlJRlZ6TUw1cVdkWmdiUUo0UWdpanFJM2UxdlZ1NlFpUE9rRWR4Z0Q5YnJrRUpTeFV0TzBWQU5CV0dlSU1y0gFiQVVfeXFMTl8xXzROaHpIcEZNSWZoZkhmT0xzYWd3UFl5NHdMSGZXcDRnanNGU3piSG4yQXpwRlBFR2NMTjRqVFBQczk5Qi1iT3B5YU4xZVVuTDhicmZyS2JEbXYwSThBZHc?oc=5",
+      "publisher": "Mealey's",
+      "publishedAt": "2026-12-16T17:19:32+00:00",
+      "scopes": [
+        "National"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "national"
+      ]
+    },
+    {
       "id": "3b330d0c7d3736e1",
       "title": "'War on Christmas': Dallas council member says new display rules threaten religious liberty",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSWhQSzYxdzBrRTktYV8tandfM3hveHdoYXhLM0VZcTByRGZCRG1pcXJZM1ZRSWQ5SVVXNjZJeFlSRGZBVzRreldGTUJhQS1rNWFzdzFvOWhtY0lTOWEzalBwWndWS05aS1ZJcWFqQnFkU2RzRDc4MF8zZW92UHd2Znk3M28yUFJaMzlDQUYtTzZnUXBDRWRURWlyY1Utdw?oc=5",
@@ -104,6 +118,21 @@
       "publishedAt": "2026-12-16T04:52:45+00:00",
       "scopes": [
         "National"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
+      ]
+    },
+    {
+      "id": "26f4384e24109d89",
+      "title": "Supreme Court won’t stop Texas from requiring display of Ten Commandments in public schools",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVGgzODhLb2xLQ1BHam16QlBmWVFyaS1raGJLWjBOQUJVdTVLZTJWdGtvb0xBNTNjVmE2ZWRyWko1SzRncXZqbmh1OE1kRXNQN0JiVGxXdXRHQ3h5TzNoTDgzM0xTOEh6RlR3czNwMXB5SGVHZklsQWRYbEVreUtCSHljZkRMMnMxQkl2aDdKSDJOSzFtcW1DcE5zZEJDbmxlaXdSeW1lLXhEcnZ2Q1lOMDJYbXZ2LVBIYXdDdFhOa0hzUlZPaHo3MWFvOFZJMW8?oc=5",
+      "publisher": "Houston Style Magazine",
+      "publishedAt": "2026-12-15T18:57:32+00:00",
+      "scopes": [
+        "National",
+        "Texas"
       ],
       "scopeVersion": 1,
       "feedIds": [
@@ -148,21 +177,6 @@
       "publishedAt": "2026-12-15T09:13:38+00:00",
       "scopes": [
         "National"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "texas"
-      ]
-    },
-    {
-      "id": "47d1963ecef921b8",
-      "title": "Supreme Court Lets Texas and Louisiana Keep Ten Commandments Mandates in Schools, Sparking Backlash",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUG1PTTVkRXlOU1FyX1h3WUp1VGlxTi1lbHZxcE9xdGFYSjZCMlZQOThFMHc2SGRBeWJJR0dvUlp5MFZMLW92Y2xTNFJhN3VKX0ZOME4xV0hQNE5ER21hYzNTcHplRjlJaXF4TnpySmZzTmQ1Z1lVRGxDc09qa2RVaEd3?oc=5",
-      "publisher": "International Business Times UK",
-      "publishedAt": "2026-12-15T07:24:03+00:00",
-      "scopes": [
-        "National",
-        "Texas"
       ],
       "scopeVersion": 1,
       "feedIds": [
