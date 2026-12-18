@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T18:12:27.890239+00:00",
-  "checkedAt": "2026-12-17T18:12:27.890239+00:00",
+  "updatedAt": "2026-12-18T00:50:39.216139+00:00",
+  "checkedAt": "2026-12-18T00:50:39.216139+00:00",
   "status": "ok",
   "sources": [
     {
@@ -9,10 +9,10 @@
       "label": "Texas religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (Texas OR \"Fifth Circuit\" OR \"5th Circuit\") when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28Texas+OR+%22Fifth+Circuit%22+OR+%225th+Circuit%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-12-17T18:12:27.890239+00:00",
+      "checkedAt": "2026-12-18T00:50:39.216139+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-17T18:12:27.890239+00:00",
-      "count": 34
+      "lastSuccessAt": "2026-12-18T00:50:39.216139+00:00",
+      "count": 36
     },
     {
       "id": "national",
@@ -20,10 +20,10 @@
       "label": "United States religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (\"United States\" OR U.S. OR \"U.S. Supreme Court\" OR Congress OR federal) when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28%22United+States%22+OR+U.S.+OR+%22U.S.+Supreme+Court%22+OR+Congress+OR+federal%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-12-17T18:12:27.890239+00:00",
+      "checkedAt": "2026-12-18T00:50:39.216139+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-17T18:12:27.890239+00:00",
-      "count": 22
+      "lastSuccessAt": "2026-12-18T00:50:39.216139+00:00",
+      "count": 21
     },
     {
       "id": "cns-texas-rss",
@@ -32,9 +32,9 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2026-12-17T18:12:27.890239+00:00",
+      "checkedAt": "2026-12-18T00:50:39.216139+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-17T18:12:27.890239+00:00",
+      "lastSuccessAt": "2026-12-18T00:50:39.216139+00:00",
       "count": 0
     },
     {
@@ -44,9 +44,9 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2026-12-17T18:12:27.890239+00:00",
+      "checkedAt": "2026-12-18T00:50:39.216139+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-17T18:12:27.890239+00:00",
+      "lastSuccessAt": "2026-12-18T00:50:39.216139+00:00",
       "count": 0
     }
   ],
@@ -57,6 +57,21 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVmR6S2IyZUp0YkItNEJxb2lwNDUyTFRMejFGN3BMTWNaUHpZQnBZaDZXWmU0cHFpdC1HN3B1cnFVeUszdGhGTVVmS0kyT3M0MkV4N3FhTTFzYk02RDFUendWTDh6Nm1oVC1fRzVHbEY1dy1YWlRVOVZOV2RLYUhIUEJmdl9KZGlIaU1haGlRa3hQNnhMTktDM1lLUjhJZml4ajdfand2RTg2RTQ4bXdvcVVTSQ?oc=5",
       "publisher": "njtoday.news",
       "publishedAt": "2026-12-17T14:21:25+00:00",
+      "scopes": [
+        "National",
+        "Texas"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
+      ]
+    },
+    {
+      "id": "0caaf8e3723f21b8",
+      "title": "U.S. Supreme Court Denies Challenges to Ten Commandments Requirements in Texas and Louisiana",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbFJCVHY2djhONmdRZlR1VWdvbUh4bE9nY2dfeEtFclJKOTFBZ18yeHp4dGVGTC1NUGN2RjB1ZWFWQXRzYzNpc0RsMTFQanp2UTNnc2hYTUs0NkNkLWZKb2JJN2Zyb1FQUWNLNXRuTG90T0VwUEtCT2JPZHFHakRkM2VxS1Q2dFhoV3hmZ3Y3RXg4c3FSNTlPYm1laGJkMzdlTFRMOXkzMi1mQ2x1ZGZUelgyTjFDQ0x2U0FXT1g3Rkc4aGd5SnlfRkF1LW9LWFJzMkt5d1JNbWc?oc=5",
+      "publisher": "FindLaw",
+      "publishedAt": "2026-12-17T03:42:52+00:00",
       "scopes": [
         "National",
         "Texas"
@@ -141,6 +156,35 @@
       ]
     },
     {
+      "id": "30abce43b77f826f",
+      "title": "Supreme Court leaves in place laws requiring Ten Commandments in public schools",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUzM0LTRuUnJMdXVsY01yQ1JydmtXa1hLU1gwTDRaWTh2SkU2UUJYRnRhYll1Z2RpVGJiXzIydjNuZ0NJSHhBRDY2Z3ZJQjRXZUx6eTZrOFREX2VYQ3hBMVJkelVJWU01Z0pHTUZQOTBTOXJwMzJ4cnZfQXNRVHdQNFdhLXFjaEJrbXpfdk5ncGFzbnRFcmhmN3BTcEdsbVZJRDhQWUtpQ0NjbXRYWm1sZTRUd2pXdk5EdHE1ZkI3TVFndw?oc=5",
+      "publisher": "NPR",
+      "publishedAt": "2026-12-15T09:13:38+00:00",
+      "scopes": [
+        "National"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
+      ]
+    },
+    {
+      "id": "47d1963ecef921b8",
+      "title": "Supreme Court Lets Texas and Louisiana Keep Ten Commandments Mandates in Schools, Sparking Backlash",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUG1PTTVkRXlOU1FyX1h3WUp1VGlxTi1lbHZxcE9xdGFYSjZCMlZQOThFMHc2SGRBeWJJR0dvUlp5MFZMLW92Y2xTNFJhN3VKX0ZOME4xV0hQNE5ER21hYzNTcHplRjlJaXF4TnpySmZzTmQ1Z1lVRGxDc09qa2RVaEd3?oc=5",
+      "publisher": "International Business Times UK",
+      "publishedAt": "2026-12-15T07:24:03+00:00",
+      "scopes": [
+        "National",
+        "Texas"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
+      ]
+    },
+    {
       "id": "be931955f9a4d8fc",
       "title": "Rajasthan passes UCC bill amid Congress boycott as Muslim groups warn of religious freedom violations",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWmlOaWpGM3ZRcGdGOXcyMjI5V0NVclRkdmJiSmNINkFDbjgwaDFpV0ZzZkRTZ3hCSExqaHg5Y1BNVlpMdkY4b21OOWVQMTFwRVpmRjZtSWlNOWp2a0xSU3ZyNlhNMHFQR2FqN3VPX013cWRydXJHS2FBQTh0ZkpqRXJwc29GYjJRNExrRUtGN19GenNqMnd4dXAwcGt2Z0JFTXlvdzN3MXNYOExEaVZhY1dUNzdaSmRwMWRaS2luVU55dzlFVFotb1JMYjBTei1EbEZPMjRRSTd1Z01yWUo0?oc=5",
@@ -152,20 +196,6 @@
       "scopeVersion": 1,
       "feedIds": [
         "national"
-      ]
-    },
-    {
-      "id": "5f9cf3a85e6430b8",
-      "title": "Supreme Court Allows Ten Commandment Displays In Classrooms – The Epoch Times",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeHlpdjctbkZhRXR0WFRnendQclpEcVdJbFhJZ0cxX3dfZUpScFNHeEVUdTI3Z0RLRTN1T2RfelhrZVNXSWZTLWJPakV2QzRXQ0cxdnRvdFFsaUN4aWhXVzVTYWdBWGI2LVFNNWRGeGtmOHR1MzJfLW1IRDRaTGV1aktzZjUtRDduMzZ4Nk9VU2h1alZvbXBPbTBDOGlBeVFXbFJSdWp1aVFHTUxnU29ubUxZSQ?oc=5",
-      "publisher": "Prescott eNews",
-      "publishedAt": "2026-12-15T05:11:18+00:00",
-      "scopes": [
-        "National"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "texas"
       ]
     },
     {
@@ -422,20 +452,6 @@
       ]
     },
     {
-      "id": "c3d5421d8d2a124f",
-      "title": "Dallas approves Christmas display rules amid religious liberty concerns",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOS1fZ1k3VTNMcEUzT0lrUWQtbXBucHZZaDQ2SW1HSk5yOXJQaWMwYnF6RlY5ZGw2Wjh0aDFCSWhPS20wczRONU9VYWpfbmNqLXN5X3dJc2lJYVFYLVQ2TmphaUpHOVBrLXJ2V0tVZFQxNFI5SDY4NUE1NXVGa0lvdDI3alE2ZXFBX3RwcmVUMHptaTROejNVWXpXenJOMWlmeWc?oc=5",
-      "publisher": "Heartlander News",
-      "publishedAt": "2026-12-11T15:49:14+00:00",
-      "scopes": [
-        "Texas"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "texas"
-      ]
-    },
-    {
       "id": "6040ec3c9ee449eb",
       "title": "Supreme Court Case on Religious Freedom Enjoys ‘Broad Support’",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9JRXV4LUpfNHEwdmVxSGpSWW9pd1NkMVAyZWk3MktYSllCUmc2WUE3dlRPandLZmZQLTZpbUNTSFFjTnhlUGoyVTF1LUhPS0pNNDI3dDNmZFlRWWEtalhjRjc0SkF1RkhvVzVNMTYxYXUycTVBbnY3LXBpdmw?oc=5",
@@ -447,6 +463,20 @@
       "scopeVersion": 1,
       "feedIds": [
         "national"
+      ]
+    },
+    {
+      "id": "c3d5421d8d2a124f",
+      "title": "Dallas Approves Christmas Display Rules Amid Religious Liberty Concerns",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOb2FoRkp2R0dLMG9teHdySkRwcDNrM3RIMHl1ckdYeE5MQWZ4bmRlc2pzU0RWdklhejFQWHZkVk1IdWFOSXhwUXZYS1JrbDgwYVZyV1lndWJDNXlmb0l2UFhFVlhidDhBdS1wOF9nUlJXOFg4STE2QThJS1ZTQzd3YWlDcWVkZWM1MDZkSnpBbU1pSlBLeWo4?oc=5",
+      "publisher": "The Daily Signal",
+      "publishedAt": "2026-12-10T23:40:00+00:00",
+      "scopes": [
+        "Texas"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
       ]
     },
     {
@@ -475,20 +505,6 @@
       "scopeVersion": 1,
       "feedIds": [
         "texas"
-      ]
-    },
-    {
-      "id": "5236d7cea61425a5",
-      "title": "US Supreme Court Case: Can Cities Require a Permit to Pray with Friends in Your Own Home?",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd2hlMjVYbGpzU1F1OXJYU2tQV21SVXZjaFhNN0VGR1lrMkJUcktGVlFWWG0weGxBQTlvcE42WjM5QjNNTjNWTVdKTDFNMTFObnRKRjdRZnZVTHBPRjBXWFUxdWpVU3g2Wi1pLWVNaWp2Wms0QXJVRVRMZE1fMTFGZHpWVEFEYlRGSkx5aExVVHNmdWIxQWI4YnVlSDlxeW8?oc=5",
-      "publisher": "CBN.com",
-      "publishedAt": "2026-12-10T14:31:01+00:00",
-      "scopes": [
-        "National"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "national"
       ]
     },
     {
@@ -566,7 +582,7 @@
       "title": "LISTEN: Supreme Court hears religious liberty case involving Orthodox Jewish prayer group",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNN3BGaHpZYXhJLVNjUHF2RXBNMVdUTm8zd0hHWjN4VFF2VnBIeGpTcFRnRzRfb1hQbFZpOTBqM2ozajNXeHM1T1Y1QlVHbnZSNDdNZUpmZzdIUzdxbTREUDl3eENhc0Z6R1YtSjRONGJxSzlPYXp5SnMzQ0xYZ3YzNDRRcGZoTDlkbTZuREJPeXNWdWs3Z2E5UW40N1lkdTQ3RldEMkQ3b3NrSXdZRmdHbkgySXpabHg3MGZIeWtRN203eExzU1BLSlRScw?oc=5",
       "publisher": "PBS",
-      "publishedAt": "2026-12-09T16:03:48+00:00",
+      "publishedAt": "2026-12-09T08:00:00+00:00",
       "scopes": [
         "National"
       ],
@@ -622,7 +638,7 @@
       "id": "57e9557df0a9f955",
       "title": "Texas’ new attorney general won’t defend the Ten Commandments-in-Classrooms law",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1pOERKODFLQjdTdTJDamEtR3ZTaUtObGROS1N5LTg1MlN6RFZSOWthYi1BVWZDdEdyRGh6enVGajNReTRXQXk2V245Yzd1T19LQ2RPTEh4c0otVU85RllGTmdkaGpIV0txZE9XWFlDRDZ0SThOdTRnTXM3eGU?oc=5",
-      "publisher": "Friendly Atheist",
+      "publisher": "Friendly Atheist | Hemant Mehta",
       "publishedAt": "2026-11-30T08:00:00+00:00",
       "scopes": [
         "Texas"
