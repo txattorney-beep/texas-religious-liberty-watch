@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T00:50:39.216139+00:00",
-  "checkedAt": "2026-12-18T00:50:39.216139+00:00",
+  "updatedAt": "2026-12-18T01:07:13.512245+00:00",
+  "checkedAt": "2026-12-18T01:07:13.512245+00:00",
   "status": "ok",
   "sources": [
     {
@@ -9,10 +9,10 @@
       "label": "Texas religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (Texas OR \"Fifth Circuit\" OR \"5th Circuit\") when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28Texas+OR+%22Fifth+Circuit%22+OR+%225th+Circuit%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-12-18T00:50:39.216139+00:00",
+      "checkedAt": "2026-12-18T01:07:13.512245+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-18T00:50:39.216139+00:00",
-      "count": 36
+      "lastSuccessAt": "2026-12-18T01:07:13.512245+00:00",
+      "count": 34
     },
     {
       "id": "national",
@@ -20,10 +20,10 @@
       "label": "United States religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (\"United States\" OR U.S. OR \"U.S. Supreme Court\" OR Congress OR federal) when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28%22United+States%22+OR+U.S.+OR+%22U.S.+Supreme+Court%22+OR+Congress+OR+federal%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-12-18T00:50:39.216139+00:00",
+      "checkedAt": "2026-12-18T01:07:13.512245+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-18T00:50:39.216139+00:00",
-      "count": 21
+      "lastSuccessAt": "2026-12-18T01:07:13.512245+00:00",
+      "count": 20
     },
     {
       "id": "cns-texas-rss",
@@ -32,9 +32,9 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2026-12-18T00:50:39.216139+00:00",
+      "checkedAt": "2026-12-18T01:07:13.512245+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-18T00:50:39.216139+00:00",
+      "lastSuccessAt": "2026-12-18T01:07:13.512245+00:00",
       "count": 0
     },
     {
@@ -44,9 +44,9 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2026-12-18T00:50:39.216139+00:00",
+      "checkedAt": "2026-12-18T01:07:13.512245+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-18T00:50:39.216139+00:00",
+      "lastSuccessAt": "2026-12-18T01:07:13.512245+00:00",
       "count": 0
     }
   ],
@@ -104,21 +104,6 @@
       "publishedAt": "2026-12-16T04:52:45+00:00",
       "scopes": [
         "National"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "texas"
-      ]
-    },
-    {
-      "id": "26f4384e24109d89",
-      "title": "Supreme Court won’t stop Texas from requiring display of Ten Commandments in public schools",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVGgzODhLb2xLQ1BHam16QlBmWVFyaS1raGJLWjBOQUJVdTVLZTJWdGtvb0xBNTNjVmE2ZWRyWko1SzRncXZqbmh1OE1kRXNQN0JiVGxXdXRHQ3h5TzNoTDgzM0xTOEh6RlR3czNwMXB5SGVHZklsQWRYbEVreUtCSHljZkRMMnMxQkl2aDdKSDJOSzFtcW1DcE5zZEJDbmxlaXdSeW1lLXhEcnZ2Q1lOMDJYbXZ2LVBIYXdDdFhOa0hzUlZPaHo3MWFvOFZJMW8?oc=5",
-      "publisher": "Houston Style Magazine",
-      "publishedAt": "2026-12-15T18:57:32+00:00",
-      "scopes": [
-        "National",
-        "Texas"
       ],
       "scopeVersion": 1,
       "feedIds": [
@@ -347,21 +332,6 @@
       ]
     },
     {
-      "id": "49b452f3962e277d",
-      "title": "Supreme Court Lets Texas and Louisiana Ten Commandments Classroom Laws Stand",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWGhaTVRoeHJxZzVheE5lQjB1bVp6Q3Nxcm0zeXNoMWF0aFhSbUVaREZwWkNrdGhoLWhpeG9TZGhRRGtBT19CcEN6T21sb1ZROFhfT0hPbjI4c3Rid1lVdW9fZUN4bDQyd0EwTnU3UkRyOHJ6d0hqWGhMT2dBSVNFOE5YMURucWZOQzJHcnpLbGVfSzFuQm1HclE3bl8?oc=5",
-      "publisher": "Law Commentary",
-      "publishedAt": "2026-12-14T17:26:00+00:00",
-      "scopes": [
-        "National",
-        "Texas"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "texas"
-      ]
-    },
-    {
       "id": "e718ebdbd87265ce",
       "title": "Supreme Court hands win to Texas; the state can require classrooms to display the Ten Commandments",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWjRRTHNVTS1Kemtvb2xDQXFZNkF3Z0xEV1paaFJtUkNuaGNyUjd0eTFacVVMSEU5alhiWGJTQXN6bVV1LTZkZk1LbW44U2h5c01XX0p5NWZvNE12VTJYV1EzbWRDTmFOZUY1MmgyREV1NnNmXzdUbm1TeFRUVnpST2Uwb3pkUmpOVFp4OV8tSjRzZFBEc1JPQVplU2tYdHVRTDZQTjZnTi1xejVDYjNLRnpONjNydnJJQ0hxYXlQTXk0Z3NCY2VLZWswSWZ2ZlE2NXYtNWk5OW1DQQ?oc=5",
@@ -482,9 +452,9 @@
     {
       "id": "fafc5a9e8c869f4b",
       "title": "Supreme Court hears religious liberty case regarding right to host prayer group",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVUJocm5iOG81eUdwdWVDamZYbTUyR3V3blp1MWVGQm9MT0g0Mkx4dGYzNElJWXVlX2hMaXp3WTQ4dGUwdXd1LUM0cklrQ3NhX0tFeDk3U2h5S05ud01wOVRFc1ExYjg3V1RzNUQ5akVFMUtEbWlXZThFZDdvWUtPZm5VZ1JzeTAteEEtNnhtM0ZMQ1pkVG01MWhDYnJKamlzNGgwaVh3?oc=5",
-      "publisher": "The Ethics and Religious Liberty Commission",
-      "publishedAt": "2026-12-10T18:17:47+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV2o4WEZNNTYtQnpPX2doRkMzRE0tWl91YzFTLXUySE1aLXQ1Z0ZRN1I5QnBxYU12OXprSDF6cFVBbzZKc25PeUdPMTg0WEhlSHNZTGNvQUh6eG9YanJ2UE1pNGFWVW9HeWZtM2I5V2lhd2g3dWVKWHBnN0NRR3E1YWEtT3I2blUxZVpzODF4NWVPeGNuRUQwSnd3cXQxdTlmTGVYai04SXNEWjA?oc=5",
+      "publisher": "Biblical Recorder",
+      "publishedAt": "2026-12-10T20:56:39+00:00",
       "scopes": [
         "National"
       ],
@@ -496,9 +466,9 @@
     {
       "id": "a73d976497d5b950",
       "title": "Religious Freedom Or Religious Rule? From Afghanistan To Texas",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNT3VheXE3R0N5bFBjcWNMcTNVYVBrVzF1UTVJWE5wSTVEUUxaSXV2RDdCSk5uekFnLWZ1LUMxaUowRVJHcFB5bndWVWxYYUh0TUp2Q0JYTDdibVZkVGd6QkNjaGs2aER3UEdCb1F3QzZSMnRSRURndktFWFBWeGhOTDNVUjEwd204cjAxWlJsZlNUcW5oeVltakQzdXFXVHM?oc=5",
-      "publisher": "Yahoo",
-      "publishedAt": "2026-12-10T17:57:42+00:00",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcE11c3NUYkd5OHBzTUpuakU2RmIzS3ZnZnl4YmlpVVlqTlpYLWVxeHNVR29oVkRmT2lDM0RpdFdDR0NtcnFHNjZGU1JSbi1qM0dVX09sRkhsXzNyNlZEbi1Eb2YxQnk0Mmx0OVBILW1YX084OGg1UUJxRk0tNWxIZGVpdmRYNVhZLUM1dzBnaUUtX1dHeW0tRmV1WUJOZw?oc=5",
+      "publisher": "Dallas Express",
+      "publishedAt": "2026-12-10T18:02:19+00:00",
       "scopes": [
         "Texas"
       ],
