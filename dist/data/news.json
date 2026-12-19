@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T00:47:09.651382+00:00",
-  "checkedAt": "2026-12-19T00:47:09.651382+00:00",
+  "updatedAt": "2026-12-19T01:00:20.600397+00:00",
+  "checkedAt": "2026-12-19T01:00:20.600397+00:00",
   "status": "ok",
   "sources": [
     {
@@ -9,10 +9,10 @@
       "label": "Texas religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (Texas OR \"Fifth Circuit\" OR \"5th Circuit\") when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28Texas+OR+%22Fifth+Circuit%22+OR+%225th+Circuit%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-12-19T00:47:09.651382+00:00",
+      "checkedAt": "2026-12-19T01:00:20.600397+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-19T00:47:09.651382+00:00",
-      "count": 41
+      "lastSuccessAt": "2026-12-19T01:00:20.600397+00:00",
+      "count": 40
     },
     {
       "id": "national",
@@ -20,9 +20,9 @@
       "label": "United States religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (\"United States\" OR U.S. OR \"U.S. Supreme Court\" OR Congress OR federal) when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28%22United+States%22+OR+U.S.+OR+%22U.S.+Supreme+Court%22+OR+Congress+OR+federal%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-12-19T00:47:09.651382+00:00",
+      "checkedAt": "2026-12-19T01:00:20.600397+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-19T00:47:09.651382+00:00",
+      "lastSuccessAt": "2026-12-19T01:00:20.600397+00:00",
       "count": 22
     },
     {
@@ -32,9 +32,9 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2026-12-19T00:47:09.651382+00:00",
+      "checkedAt": "2026-12-19T01:00:20.600397+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-19T00:47:09.651382+00:00",
+      "lastSuccessAt": "2026-12-19T01:00:20.600397+00:00",
       "count": 0
     },
     {
@@ -44,13 +44,27 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2026-12-19T00:47:09.651382+00:00",
+      "checkedAt": "2026-12-19T01:00:20.600397+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-19T00:47:09.651382+00:00",
+      "lastSuccessAt": "2026-12-19T01:00:20.600397+00:00",
       "count": 0
     }
   ],
   "items": [
+    {
+      "id": "75d01a5dd884558e",
+      "title": "Ten Commandments Will Continue to Be Displayed in Texas Schools",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRjJ4OF9CMFlyRllXalJvZWl2STd1aWZCcEcySDJvLWNTeHZNNUdYTUVQaWVhZzFscTJhWGFmNG5UaGo1dkk0c3hGNGpmMU1WN3p6RFhBRlVYQi01d2dYNVFBZ1JLVERwSGxLd3I3Rk9jZkdiMk1laXR4UDlkRXJpRnRudHA5bkV6aWlNczgtcy1CYldCZW85M3p3?oc=5",
+      "publisher": "First Liberty Institute",
+      "publishedAt": "2026-12-18T21:24:52+00:00",
+      "scopes": [
+        "Texas"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
+      ]
+    },
     {
       "id": "f56fc9544645258f",
       "title": "SCOTUS Declines to Hear Appeals of Louisiana and Texas Ten Commandments Laws",
@@ -171,9 +185,9 @@
     {
       "id": "142a2db3e91f7997",
       "title": "HAF flays US Supreme Court move allowing Ten Commandments displays in public schools",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSFFjVVZuck4zUU0xdDh0LUp6QS04NERaWGlWb3ZBNjRiR2lZV2dLdXhYQzYwWlFDbWpsbG5FdmpmRmthYlJMQjN3clFJa0lMcDZ3bjRnbHNNd2dKTG5za1NFUFo2bE5kdUE4QjdNbjFiUlFwbWJqejZRelRWNnh5aldGaWhIM3ZEMmFQZzB4bVNuLUtFeWZJd2VPSlZsa2VPcUNpTHZhTmpVdnJuZnRpQndaNHhTUjNLcXNoZHQ4OGx1MV9u?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdzY2LTdLODlGU3YtWExUeGFtcTJNY2kwd2VaZ1gwU0VKVlk0VDNkdnd5TU1jOXJibERWWHZLeERaeUJXMEJmZ0RPeVg3bk02Um1yWXRYcFJXaHBLX2M5N0ZNMkhXYUZZSmUwaGgtMXdTVmVLdkY0VFJkek16ZUF6bzVqdThxUTJtSjQ5cnhkdzRjQS1QX3VPVnhkMElGYl94ZTc1OUhkQ2FIS1BUbnBYcGo2MTVfaDJTWVlYOHM5OHI2MkJzX2M4?oc=5",
       "publisher": "New India Abroad",
-      "publishedAt": "2026-12-16T04:52:45+00:00",
+      "publishedAt": "2026-12-16T00:42:45+00:00",
       "scopes": [
         "National"
       ],
@@ -422,21 +436,6 @@
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWGhaTVRoeHJxZzVheE5lQjB1bVp6Q3Nxcm0zeXNoMWF0aFhSbUVaREZwWkNrdGhoLWhpeG9TZGhRRGtBT19CcEN6T21sb1ZROFhfT0hPbjI4c3Rid1lVdW9fZUN4bDQyd0EwTnU3UkRyOHJ6d0hqWGhMT2dBSVNFOE5YMURucWZOQzJHcnpLbGVfSzFuQm1HclE3bl8?oc=5",
       "publisher": "Law Commentary",
       "publishedAt": "2026-12-14T17:26:00+00:00",
-      "scopes": [
-        "National",
-        "Texas"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "texas"
-      ]
-    },
-    {
-      "id": "fdf6f70c97ebca86",
-      "title": "Ten Commandments to remain in Texas classrooms as Supreme Court rejects appeal",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc0YwTzNvcUN4U2ZQN2JSYXNpM3RGR1dSME9ta05ON1czS1lsbHdpelRGTnFPYXhDcEJ4SEhTRlZNVVVWQ3ZuTkw0ZHFfR2QwZ2hYdjlVWEFfQ3VBN3Q1dGNSbUlUQ0JhZkxZcTlwbEF1UWFhSkpveHpCdHJxckczZmN0OTdHU1h6MUxYZnFucnlSeHhxckx0Tk9RZmxaTWYyVGpYVENrZG9NYkplRGVaRzVR?oc=5",
-      "publisher": "Jang",
-      "publishedAt": "2026-12-14T16:45:36+00:00",
       "scopes": [
         "National",
         "Texas"
@@ -715,20 +714,6 @@
       "scopeVersion": 1,
       "feedIds": [
         "national"
-      ]
-    },
-    {
-      "id": "7cfce46a8a63afd4",
-      "title": "Texas 7 Escapee Faces New Execution Date In Christmas Eve Murder Of Irving Officer",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdUJtMTRYd3pWSk13VFFzeGl3SS10R3IwYWsyX2o2NTFKdjRsWXp5YVdhZHhiUHdGWFJQNTlFbjNXS2JDUktjVjRHR3dSMXh5ZGxjMmZsMUk4bHc0RGkzLU9oeVJEU0paaFVUWFFMRHV3X0wxcndvZDZHM3p1dGVlRTJ1MkpLaGZPOTVvelNVRGxhUUdGUVJzd0EzRElfZHc0RWwtYjF6VmxKbXpFeGd4ZkV2UDhYUQ?oc=5",
-      "publisher": "Dallas Express",
-      "publishedAt": "2026-12-07T08:00:00+00:00",
-      "scopes": [
-        "Texas"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "texas"
       ]
     },
     {
