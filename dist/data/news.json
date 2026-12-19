@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T01:00:20.600397+00:00",
-  "checkedAt": "2026-12-19T01:00:20.600397+00:00",
+  "updatedAt": "2026-12-19T01:22:44.147017+00:00",
+  "checkedAt": "2026-12-19T01:22:44.147017+00:00",
   "status": "ok",
   "sources": [
     {
@@ -9,10 +9,10 @@
       "label": "Texas religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (Texas OR \"Fifth Circuit\" OR \"5th Circuit\") when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28Texas+OR+%22Fifth+Circuit%22+OR+%225th+Circuit%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-12-19T01:00:20.600397+00:00",
+      "checkedAt": "2026-12-19T01:22:44.147017+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-19T01:00:20.600397+00:00",
-      "count": 40
+      "lastSuccessAt": "2026-12-19T01:22:44.147017+00:00",
+      "count": 39
     },
     {
       "id": "national",
@@ -20,9 +20,9 @@
       "label": "United States religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (\"United States\" OR U.S. OR \"U.S. Supreme Court\" OR Congress OR federal) when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28%22United+States%22+OR+U.S.+OR+%22U.S.+Supreme+Court%22+OR+Congress+OR+federal%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-12-19T01:00:20.600397+00:00",
+      "checkedAt": "2026-12-19T01:22:44.147017+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-19T01:00:20.600397+00:00",
+      "lastSuccessAt": "2026-12-19T01:22:44.147017+00:00",
       "count": 22
     },
     {
@@ -32,9 +32,9 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2026-12-19T01:00:20.600397+00:00",
+      "checkedAt": "2026-12-19T01:22:44.147017+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-19T01:00:20.600397+00:00",
+      "lastSuccessAt": "2026-12-19T01:22:44.147017+00:00",
       "count": 0
     },
     {
@@ -44,27 +44,13 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2026-12-19T01:00:20.600397+00:00",
+      "checkedAt": "2026-12-19T01:22:44.147017+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-19T01:00:20.600397+00:00",
+      "lastSuccessAt": "2026-12-19T01:22:44.147017+00:00",
       "count": 0
     }
   ],
   "items": [
-    {
-      "id": "75d01a5dd884558e",
-      "title": "Ten Commandments Will Continue to Be Displayed in Texas Schools",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRjJ4OF9CMFlyRllXalJvZWl2STd1aWZCcEcySDJvLWNTeHZNNUdYTUVQaWVhZzFscTJhWGFmNG5UaGo1dkk0c3hGNGpmMU1WN3p6RFhBRlVYQi01d2dYNVFBZ1JLVERwSGxLd3I3Rk9jZkdiMk1laXR4UDlkRXJpRnRudHA5bkV6aWlNczgtcy1CYldCZW85M3p3?oc=5",
-      "publisher": "First Liberty Institute",
-      "publishedAt": "2026-12-18T21:24:52+00:00",
-      "scopes": [
-        "Texas"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "texas"
-      ]
-    },
     {
       "id": "f56fc9544645258f",
       "title": "SCOTUS Declines to Hear Appeals of Louisiana and Texas Ten Commandments Laws",
