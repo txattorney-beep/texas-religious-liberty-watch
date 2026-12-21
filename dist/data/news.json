@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T00:54:28.577373+00:00",
-  "checkedAt": "2026-12-21T00:54:28.577373+00:00",
+  "updatedAt": "2026-12-21T01:16:35.517876+00:00",
+  "checkedAt": "2026-12-21T01:16:35.517876+00:00",
   "status": "ok",
   "sources": [
     {
@@ -9,10 +9,10 @@
       "label": "Texas religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (Texas OR \"Fifth Circuit\" OR \"5th Circuit\") when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28Texas+OR+%22Fifth+Circuit%22+OR+%225th+Circuit%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-12-21T00:54:28.577373+00:00",
+      "checkedAt": "2026-12-21T01:16:35.517876+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-21T00:54:28.577373+00:00",
-      "count": 48
+      "lastSuccessAt": "2026-12-21T01:16:35.517876+00:00",
+      "count": 49
     },
     {
       "id": "national",
@@ -20,9 +20,9 @@
       "label": "United States religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (\"United States\" OR U.S. OR \"U.S. Supreme Court\" OR Congress OR federal) when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28%22United+States%22+OR+U.S.+OR+%22U.S.+Supreme+Court%22+OR+Congress+OR+federal%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-12-21T00:54:28.577373+00:00",
+      "checkedAt": "2026-12-21T01:16:35.517876+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-21T00:54:28.577373+00:00",
+      "lastSuccessAt": "2026-12-21T01:16:35.517876+00:00",
       "count": 22
     },
     {
@@ -32,9 +32,9 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2026-12-21T00:54:28.577373+00:00",
+      "checkedAt": "2026-12-21T01:16:35.517876+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-21T00:54:28.577373+00:00",
+      "lastSuccessAt": "2026-12-21T01:16:35.517876+00:00",
       "count": 0
     },
     {
@@ -44,9 +44,9 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2026-12-21T00:54:28.577373+00:00",
+      "checkedAt": "2026-12-21T01:16:35.517876+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-21T00:54:28.577373+00:00",
+      "lastSuccessAt": "2026-12-21T01:16:35.517876+00:00",
       "count": 0
     }
   ],
@@ -313,6 +313,21 @@
       ]
     },
     {
+      "id": "bc7a573050f29ae6",
+      "title": "Why The Supreme Court Left Texas And Louisiana Ten Commandments Laws Alone",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaHJuM1FuSDQtbGt2YmhDMklJUG52di1wM1dxclZuYXRjR28ydHNlTHNaVWFuQkRaOVp4a1NlMm5JZncyYWFWTENGUUd6MW5UdHdkVm9PVTZCU2hLOWF5VmduLU95bUFwOG81QllnRW12YWJTRlJ4dXhKbzB0WlFYNE1mcVlVMmhXZVg5dTJjeGQ?oc=5",
+      "publisher": "ИФЗ РАН",
+      "publishedAt": "2026-12-15T00:37:55+00:00",
+      "scopes": [
+        "National",
+        "Texas"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
+      ]
+    },
+    {
       "id": "3276afdbdcbf3244",
       "title": "Texas AG Won't Defend Ten Commandments Law After Supreme Court Ruling",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ZQlRqYWhFVFlCTUt3am5ZUmZfQi1sWHEteFpabkhtdDVyZWVxYkJrU2w2ZEhaU1hnVFgyLXY5LVFvZnp3anFkYVFrai1Zb3JDN3hkd19WTWJUQ0Vwb0MxNG9mQlZDWHBjSmZfT1JzVExpN09TZjNycQ?oc=5",
@@ -328,11 +343,11 @@
       ]
     },
     {
-      "id": "cb5c5dbf08544bab",
-      "title": "Ten Commandments law update sparks classroom clash in Texas & Louisiana",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeUhYMEN4SnJTam53eDlIcFFQNVV6MDFRWmRvT2VqX3BYSGhFcUlpcEk2Z1VSLVRYdGVFakl1UkdwWEZmeGlTZEw0Z18tTVVTZnRUenJONkN3X1VNZTQ2Q29odmNid09hdjV6dmdtMW9tR2lYQnY1OUZNVDVDWmNIWjI1SW9aLWRhdGZsTlFR?oc=5",
-      "publisher": "The Sun",
-      "publishedAt": "2026-12-14T22:06:39+00:00",
+      "id": "b186ee007e71b6d3",
+      "title": "Texas Ten Commandments Law Stands",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE45aW1mNVZXVG5ia1NDNEYwdDVXbURic01IRFhLMXFVUmxJckdpUDJ6aUljWm5JbE5KMkZoTWhNSU5kTm9uNHJaUTBsNDhIMW5UV3JkLUdXeTlvaGEzZS1TQy1vVXJLSWl3Y1hRZ0czNV90QWVrUzVTNw?oc=5",
+      "publisher": "Texas Scorecard",
+      "publishedAt": "2026-12-14T22:15:32+00:00",
       "scopes": [
         "Texas"
       ],
@@ -342,13 +357,12 @@
       ]
     },
     {
-      "id": "c834712e83913711",
-      "title": "Supreme Court allows Ten Commandments laws in Texas, Louisiana",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQemJ1ZDMwMVA5RndqYnc1Z1hSTWdEdUhzbEpmSFJIRXlzQUluMWlYQ2xWM3I0cEpHMy1aQlN2Rkw1V0FjVzhJVVI4NUhMUk5HbFVrYWUtTUVqQkItaDJtdXBDUGhWT1M1bXk0ZERMR0ZGMzZfY1l2UkI2RThUS2tfT09ZcFRCRzczLWo0M09GT0pJM1cxUkZBNnVxUHdmS1lT?oc=5",
-      "publisher": "Everett Post",
-      "publishedAt": "2026-12-14T20:49:01+00:00",
+      "id": "cb5c5dbf08544bab",
+      "title": "Ten Commandments law update sparks classroom clash in Texas & Louisiana",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeUhYMEN4SnJTam53eDlIcFFQNVV6MDFRWmRvT2VqX3BYSGhFcUlpcEk2Z1VSLVRYdGVFakl1UkdwWEZmeGlTZEw0Z18tTVVTZnRUenJONkN3X1VNZTQ2Q29odmNid09hdjV6dmdtMW9tR2lYQnY1OUZNVDVDWmNIWjI1SW9aLWRhdGZsTlFR?oc=5",
+      "publisher": "The Sun",
+      "publishedAt": "2026-12-14T22:06:39+00:00",
       "scopes": [
-        "National",
         "Texas"
       ],
       "scopeVersion": 1,
@@ -397,6 +411,21 @@
       "scopeVersion": 1,
       "feedIds": [
         "national",
+        "texas"
+      ]
+    },
+    {
+      "id": "c834712e83913711",
+      "title": "Supreme Court allows Ten Commandments laws in Texas, Louisiana",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM3BnVTVQRkVab2hYREtuZXR6OG5aODNyLS1NTG5Fc2xqazlZUzV1cHVWVUh2Z2d6V0x5V0pzQjFfX3lFVTN1VVZMcHd3a3dEN3BmX1BJNFNtUlRaNXJPVURWaWtYNEZnMHd5VUtEMVZ1b1J3YjFLa0JNc3pDN2pMSWVnY0tZVlcyaXZHd2RBZ2tDUHIyWk5IZnFR?oc=5",
+      "publisher": "1430wcmy.com",
+      "publishedAt": "2026-12-14T18:58:23+00:00",
+      "scopes": [
+        "National",
+        "Texas"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
         "texas"
       ]
     },
@@ -555,20 +584,6 @@
       "scopes": [
         "National",
         "Texas"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "texas"
-      ]
-    },
-    {
-      "id": "cea4b3af782ccd99",
-      "title": "US Supreme Court leaves rulings allowing Ten Commandments in public schools in place",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbVBjTnhfN2FWMTNNZ0FoVmxRUjZvNG5pM1FOSFRXWi1SM1Ytdk9SdTdRLUhJTmF4ME5FcUlvY19OVFV0SHJHUDN2dlNZcGJOdzN0amNGcjBScUZucWhmV3FHVV94RGQ3VEhzM3Z5bC0wUG5WemZ3eVVwbng3cWI2SWhtRmJOQ18wek94T1ZpZThMYjdHbUVvNUJJa1FHUE1FUFIxZXdoWEcyY3FXVlVxOV9rZ1ZrTE1qN1VxMmxfeGd0WmVyelpzUVRvR3FLSWZqVnc3WXRjUkt6UER6MV9VUV81dFFFdVBLX0E?oc=5",
-      "publisher": "The Detroit News",
-      "publishedAt": "2026-12-14T15:29:00+00:00",
-      "scopes": [
-        "National"
       ],
       "scopeVersion": 1,
       "feedIds": [
