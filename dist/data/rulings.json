@@ -1,42 +1,40 @@
 {
   "version": 1,
-  "windowStart": "2026-06-23",
-  "windowEnd": "2026-12-20",
+  "windowStart": "2026-06-24",
+  "windowEnd": "2026-12-21",
   "windowDays": 180,
-  "checkedAt": "2026-12-21T01:17:27.269503+00:00",
-  "updatedAt": "2026-12-21T01:17:27.269503+00:00",
+  "checkedAt": "2026-12-21T21:15:59.186326+00:00",
+  "updatedAt": "2026-12-21T21:15:59.186326+00:00",
   "status": "partial",
   "editorialCheckedAt": "2026-11-11",
   "sources": [
     {
       "id": "scotus",
       "label": "U.S. Supreme Court",
-      "url": "https://www.courtlistener.com/feed/search/?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+RLUIPA+OR+RFRA+OR+%22church+autonomy%22+OR+%22ecclesiastical+abstention%22+OR+%22religious+accommodation%22+OR+%22religious+discrimination%22+OR+%22Establishment+Clause%22+OR+%22ministerial+exception%22%29+dateFiled%3A%5B2026-06-23+TO+2026-12-20%5D&court=scotus&order_by=dateFiled+desc&type=o",
-      "checkedAt": "2026-12-21T01:17:27.269503+00:00",
+      "url": "https://www.courtlistener.com/feed/search/?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+RLUIPA+OR+RFRA+OR+%22church+autonomy%22+OR+%22ecclesiastical+abstention%22+OR+%22religious+accommodation%22+OR+%22religious+discrimination%22+OR+%22Establishment+Clause%22+OR+%22ministerial+exception%22%29+dateFiled%3A%5B2026-06-24+TO+2026-12-21%5D&court=scotus&order_by=dateFiled+desc&type=o",
+      "checkedAt": "2026-12-21T21:15:59.186326+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-21T01:17:27.269503+00:00",
-      "count": 5,
-      "returnedCount": 5,
+      "lastSuccessAt": "2026-12-21T21:15:59.186326+00:00",
+      "count": 0,
+      "returnedCount": 0,
       "possiblyLimited": false
     },
     {
       "id": "fifth",
       "label": "Fifth Circuit",
-      "url": "https://www.courtlistener.com/feed/search/?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+RLUIPA+OR+RFRA+OR+%22church+autonomy%22+OR+%22ecclesiastical+abstention%22+OR+%22religious+accommodation%22+OR+%22religious+discrimination%22+OR+%22Establishment+Clause%22+OR+%22ministerial+exception%22%29+dateFiled%3A%5B2026-06-23+TO+2026-12-20%5D&court=ca5&order_by=dateFiled+desc&type=o",
-      "checkedAt": "2026-12-21T01:17:27.269503+00:00",
-      "status": "ok",
+      "url": "https://www.courtlistener.com/feed/search/?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+RLUIPA+OR+RFRA+OR+%22church+autonomy%22+OR+%22ecclesiastical+abstention%22+OR+%22religious+accommodation%22+OR+%22religious+discrimination%22+OR+%22Establishment+Clause%22+OR+%22ministerial+exception%22%29+dateFiled%3A%5B2026-06-24+TO+2026-12-21%5D&court=ca5&order_by=dateFiled+desc&type=o",
+      "checkedAt": "2026-12-21T21:15:59.186326+00:00",
+      "status": "error",
       "lastSuccessAt": "2026-12-21T01:17:27.269503+00:00",
-      "count": 6,
-      "returnedCount": 6,
-      "possiblyLimited": false
+      "error": "curl: (28) Operation timed out after 35000 milliseconds with 0 bytes received\ncurl: (28) Operation timed out after 35002 milliseconds with 0 bytes received"
     },
     {
       "id": "tx-federal",
       "label": "Texas federal district courts",
-      "url": "https://www.courtlistener.com/feed/search/?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+RLUIPA+OR+RFRA+OR+%22church+autonomy%22+OR+%22ecclesiastical+abstention%22+OR+%22religious+accommodation%22+OR+%22religious+discrimination%22+OR+%22Establishment+Clause%22+OR+%22ministerial+exception%22%29+dateFiled%3A%5B2026-06-23+TO+2026-12-20%5D&court=txed+txnd+txsd+txwd&order_by=dateFiled+desc&type=o",
-      "checkedAt": "2026-12-21T01:17:27.269503+00:00",
+      "url": "https://www.courtlistener.com/feed/search/?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+RLUIPA+OR+RFRA+OR+%22church+autonomy%22+OR+%22ecclesiastical+abstention%22+OR+%22religious+accommodation%22+OR+%22religious+discrimination%22+OR+%22Establishment+Clause%22+OR+%22ministerial+exception%22%29+dateFiled%3A%5B2026-06-24+TO+2026-12-21%5D&court=txed+txnd+txsd+txwd&order_by=dateFiled+desc&type=o",
+      "checkedAt": "2026-12-21T21:15:59.186326+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-21T01:17:27.269503+00:00",
+      "lastSuccessAt": "2026-12-21T21:15:59.186326+00:00",
       "count": 0,
       "returnedCount": 0,
       "possiblyLimited": false
@@ -44,10 +42,10 @@
     {
       "id": "la-ms-federal",
       "label": "Louisiana & Mississippi federal district courts",
-      "url": "https://www.courtlistener.com/feed/search/?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+RLUIPA+OR+RFRA+OR+%22church+autonomy%22+OR+%22ecclesiastical+abstention%22+OR+%22religious+accommodation%22+OR+%22religious+discrimination%22+OR+%22Establishment+Clause%22+OR+%22ministerial+exception%22%29+dateFiled%3A%5B2026-06-23+TO+2026-12-20%5D&court=laed+lamd+lawd+msnd+mssd&order_by=dateFiled+desc&type=o",
-      "checkedAt": "2026-12-21T01:17:27.269503+00:00",
+      "url": "https://www.courtlistener.com/feed/search/?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+RLUIPA+OR+RFRA+OR+%22church+autonomy%22+OR+%22ecclesiastical+abstention%22+OR+%22religious+accommodation%22+OR+%22religious+discrimination%22+OR+%22Establishment+Clause%22+OR+%22ministerial+exception%22%29+dateFiled%3A%5B2026-06-24+TO+2026-12-21%5D&court=laed+lamd+lawd+msnd+mssd&order_by=dateFiled+desc&type=o",
+      "checkedAt": "2026-12-21T21:15:59.186326+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-21T01:17:27.269503+00:00",
+      "lastSuccessAt": "2026-12-21T21:15:59.186326+00:00",
       "count": 0,
       "returnedCount": 0,
       "possiblyLimited": false
@@ -55,21 +53,19 @@
     {
       "id": "tx-state",
       "label": "Texas state courts",
-      "url": "https://www.courtlistener.com/feed/search/?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+RLUIPA+OR+RFRA+OR+%22church+autonomy%22+OR+%22ecclesiastical+abstention%22+OR+%22religious+accommodation%22+OR+%22religious+discrimination%22+OR+%22Establishment+Clause%22+OR+%22ministerial+exception%22%29+dateFiled%3A%5B2026-06-23+TO+2026-12-20%5D&court=tex+texapp&order_by=dateFiled+desc&type=o",
-      "checkedAt": "2026-12-21T01:17:27.269503+00:00",
-      "status": "ok",
+      "url": "https://www.courtlistener.com/feed/search/?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+RLUIPA+OR+RFRA+OR+%22church+autonomy%22+OR+%22ecclesiastical+abstention%22+OR+%22religious+accommodation%22+OR+%22religious+discrimination%22+OR+%22Establishment+Clause%22+OR+%22ministerial+exception%22%29+dateFiled%3A%5B2026-06-24+TO+2026-12-21%5D&court=tex+texapp&order_by=dateFiled+desc&type=o",
+      "checkedAt": "2026-12-21T21:15:59.186326+00:00",
+      "status": "error",
       "lastSuccessAt": "2026-12-21T01:17:27.269503+00:00",
-      "count": 6,
-      "returnedCount": 6,
-      "possiblyLimited": false
+      "error": "curl: (28) Operation timed out after 35001 milliseconds with 0 bytes received\ncurl: (28) Operation timed out after 35002 milliseconds with 0 bytes received"
     },
     {
       "id": "la-state",
       "label": "Louisiana state courts",
-      "url": "https://www.courtlistener.com/feed/search/?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+RLUIPA+OR+RFRA+OR+%22church+autonomy%22+OR+%22ecclesiastical+abstention%22+OR+%22religious+accommodation%22+OR+%22religious+discrimination%22+OR+%22Establishment+Clause%22+OR+%22ministerial+exception%22%29+dateFiled%3A%5B2026-06-23+TO+2026-12-20%5D&court=la+lactapp&order_by=dateFiled+desc&type=o",
-      "checkedAt": "2026-12-21T01:17:27.269503+00:00",
+      "url": "https://www.courtlistener.com/feed/search/?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+RLUIPA+OR+RFRA+OR+%22church+autonomy%22+OR+%22ecclesiastical+abstention%22+OR+%22religious+accommodation%22+OR+%22religious+discrimination%22+OR+%22Establishment+Clause%22+OR+%22ministerial+exception%22%29+dateFiled%3A%5B2026-06-24+TO+2026-12-21%5D&court=la+lactapp&order_by=dateFiled+desc&type=o",
+      "checkedAt": "2026-12-21T21:15:59.186326+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-21T01:17:27.269503+00:00",
+      "lastSuccessAt": "2026-12-21T21:15:59.186326+00:00",
       "count": 0,
       "returnedCount": 0,
       "possiblyLimited": false
@@ -77,11 +73,13 @@
     {
       "id": "ms-state",
       "label": "Mississippi state courts",
-      "url": "https://www.courtlistener.com/feed/search/?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+RLUIPA+OR+RFRA+OR+%22church+autonomy%22+OR+%22ecclesiastical+abstention%22+OR+%22religious+accommodation%22+OR+%22religious+discrimination%22+OR+%22Establishment+Clause%22+OR+%22ministerial+exception%22%29+dateFiled%3A%5B2026-06-23+TO+2026-12-20%5D&court=miss+missctapp&order_by=dateFiled+desc&type=o",
-      "checkedAt": "2026-12-21T01:17:27.269503+00:00",
-      "status": "error",
-      "lastSuccessAt": "2026-12-21T00:54:30.104490+00:00",
-      "error": "curl: (28) Operation timed out after 35002 milliseconds with 0 bytes received\ncurl: (28) Operation timed out after 35002 milliseconds with 0 bytes received"
+      "url": "https://www.courtlistener.com/feed/search/?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+RLUIPA+OR+RFRA+OR+%22church+autonomy%22+OR+%22ecclesiastical+abstention%22+OR+%22religious+accommodation%22+OR+%22religious+discrimination%22+OR+%22Establishment+Clause%22+OR+%22ministerial+exception%22%29+dateFiled%3A%5B2026-06-24+TO+2026-12-21%5D&court=miss+missctapp&order_by=dateFiled+desc&type=o",
+      "checkedAt": "2026-12-21T21:15:59.186326+00:00",
+      "status": "ok",
+      "lastSuccessAt": "2026-12-21T21:15:59.186326+00:00",
+      "count": 1,
+      "returnedCount": 1,
+      "possiblyLimited": false
     }
   ],
   "rulings": [
@@ -387,76 +385,6 @@
       "matchNames": [],
       "checkedAt": "2026-11-11",
       "reviewState": "Source checked"
-    },
-    {
-      "id": "landor-20260623",
-      "name": "Landor v. Louisiana Department of Corrections and Public Safety",
-      "court": "U.S. Supreme Court",
-      "group": "U.S. Supreme Court",
-      "state": "National",
-      "date": "2026-06-23",
-      "docket": "23-1197 · 609 U.S. 59",
-      "kind": "Merits opinion",
-      "topics": [
-        "RLUIPA",
-        "Prisons",
-        "Civil remedies"
-      ],
-      "summary": "The Court affirmed dismissal of a Rastafarian prisoner’s RLUIPA damages claims against Louisiana corrections officers who allegedly forcibly shaved his head.  Because the officers had not knowingly and voluntarily agreed to personal liability under the statute’s federal-funding conditions, the Spending Clause did not permit those claims.  The Court did not decide whether RLUIPA otherwise authorizes money damages.",
-      "sourceUrl": "https://www.supremecourt.gov/opinions/25pdf/609us1r55_h315.pdf",
-      "sourceLabel": "Court opinion",
-      "statusNote": "",
-      "matchNames": [
-        "Landor v. Louisiana Department of Corrections",
-        "Landor v. Louisiana Dept. of Corrections and Public Safety",
-        "Landor v. Louisiana Dept of Corrections and Public Safety Revisions: 6/24/26"
-      ],
-      "checkedAt": "2026-11-11",
-      "reviewState": "Source checked"
-    },
-    {
-      "id": "cisco-20260623",
-      "name": "Cisco Systems, Inc. v. Doe",
-      "court": "U.S. Supreme Court",
-      "group": "U.S. Supreme Court",
-      "state": "National",
-      "date": "2026-06-23",
-      "docket": "24-856 · 609 U.S. 141",
-      "kind": "Merits opinion",
-      "topics": [
-        "Religious persecution",
-        "Civil remedies"
-      ],
-      "summary": "Falun Gong practitioners alleged that Cisco supplied surveillance technology enabling religious persecution in China.  The Court reversed and remanded, holding that federal courts cannot create new causes of action under the Alien Tort Statute for violations of international norms and that the Torture Victim Protection Act does not authorize aiding-and-abetting liability.",
-      "sourceUrl": "https://www.supremecourt.gov/opinions/25pdf/609us1r57_db8e.pdf",
-      "sourceLabel": "Court opinion",
-      "statusNote": "A civil-remedies decision involving religious-persecution allegations, rather than a domestic Free Exercise holding.",
-      "matchNames": [
-        "Cisco Systems v. Doe"
-      ],
-      "checkedAt": "2026-11-11",
-      "reviewState": "Source checked"
-    },
-    {
-      "id": "leach-20260623",
-      "name": "Leach v. Gateway Church",
-      "court": "U.S. District Court, Eastern District of Texas",
-      "group": "Federal district",
-      "state": "Texas",
-      "date": "2026-06-23",
-      "docket": "4:24-cv-00885-ALM · Doc. 101",
-      "kind": "Dismissal order",
-      "topics": [
-        "Church autonomy",
-        "Religious governance"
-      ],
-      "summary": "The court dismissed congregants’ claims challenging Gateway Church’s allocation of donated tithes.  Applying Fifth Circuit church-autonomy precedent, it concluded that deciding whether spending fulfilled the church’s religious mission would require an impermissible inquiry into ecclesiastical matters.  The ruling closed the civil action; it did not adjudicate whether the alleged financial misconduct occurred.",
-      "sourceUrl": "https://www.govinfo.gov/content/pkg/USCOURTS-txed-4_24-cv-00885/pdf/USCOURTS-txed-4_24-cv-00885-1.pdf",
-      "sourceLabel": "Court opinion on GovInfo",
-      "statusNote": "",
-      "matchNames": [],
-      "checkedAt": "2026-11-11",
-      "reviewState": "Source checked"
     }
   ],
   "matches": [
@@ -571,38 +499,6 @@
         "tx-state"
       ],
       "firstSeenAt": "2026-11-11T22:22:33.522470+00:00"
-    },
-    {
-      "id": "cl-4d000bdeb67b8699",
-      "name": "Cisco Systems, Inc. v. Doe I",
-      "court": "Supreme Court of the United States",
-      "group": "U.S. Supreme Court",
-      "state": "National",
-      "date": "2026-06-23",
-      "sourceUrl": "https://www.courtlistener.com/opinion/11076267/cisco-systems-inc-v-doe-i/",
-      "sourceLabel": "CourtListener opinion",
-      "excerpt": "including \"particularly severe violations of religious freedom.\" Brief for United States as Amicus Curiae",
-      "reviewState": "Opinion match",
-      "feedIds": [
-        "scotus"
-      ],
-      "firstSeenAt": "2026-11-28T20:24:10.123637+00:00"
-    },
-    {
-      "id": "cl-cc88a3ad360c4bc2",
-      "name": "Damon Landor v. Louisiana Department of Corrections and Public Safety",
-      "court": "Supreme Court of the United States",
-      "group": "U.S. Supreme Court",
-      "state": "National",
-      "date": "2026-06-23",
-      "sourceUrl": "https://www.courtlistener.com/opinion/11077461/damon-landor-v-louisiana-department-of-corrections-and-public-safety/",
-      "sourceLabel": "CourtListener opinion",
-      "excerpt": "Use and Institutionalized Persons Act of 2000 (RLUIPA) to ensure that state and local prisons respect",
-      "reviewState": "Opinion match",
-      "feedIds": [
-        "scotus"
-      ],
-      "firstSeenAt": "2026-11-28T22:30:50.477485+00:00"
     }
   ]
 }
