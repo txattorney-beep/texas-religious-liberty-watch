@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T02:45:59.533402+00:00",
-  "checkedAt": "2026-12-22T02:45:59.533402+00:00",
+  "updatedAt": "2026-12-22T03:03:16.986552+00:00",
+  "checkedAt": "2026-12-22T03:03:16.986552+00:00",
   "status": "ok",
   "sources": [
     {
@@ -9,10 +9,10 @@
       "label": "Texas religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (Texas OR \"Fifth Circuit\" OR \"5th Circuit\") when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28Texas+OR+%22Fifth+Circuit%22+OR+%225th+Circuit%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-12-22T02:45:59.533402+00:00",
+      "checkedAt": "2026-12-22T03:03:16.986552+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-22T02:45:59.533402+00:00",
-      "count": 49
+      "lastSuccessAt": "2026-12-22T03:03:16.986552+00:00",
+      "count": 50
     },
     {
       "id": "national",
@@ -20,9 +20,9 @@
       "label": "United States religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (\"United States\" OR U.S. OR \"U.S. Supreme Court\" OR Congress OR federal) when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28%22United+States%22+OR+U.S.+OR+%22U.S.+Supreme+Court%22+OR+Congress+OR+federal%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-12-22T02:45:59.533402+00:00",
+      "checkedAt": "2026-12-22T03:03:16.986552+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-22T02:45:59.533402+00:00",
+      "lastSuccessAt": "2026-12-22T03:03:16.986552+00:00",
       "count": 21
     },
     {
@@ -32,9 +32,9 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2026-12-22T02:45:59.533402+00:00",
+      "checkedAt": "2026-12-22T03:03:16.986552+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-22T02:45:59.533402+00:00",
+      "lastSuccessAt": "2026-12-22T03:03:16.986552+00:00",
       "count": 0
     },
     {
@@ -44,13 +44,27 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2026-12-22T02:45:59.533402+00:00",
+      "checkedAt": "2026-12-22T03:03:16.986552+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-22T02:45:59.533402+00:00",
+      "lastSuccessAt": "2026-12-22T03:03:16.986552+00:00",
       "count": 0
     }
   ],
   "items": [
+    {
+      "id": "593145fe3c747f7f",
+      "title": "Texas Muslim Leaders Call for Stronger Protections After Mosque Attack",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUjlxYXpCYmcyY0pyZDJzcXNEWTNrYmZ0M1U5YmlrRU4zNjE3TXpnVkZfMUN5eWd5REpGVFphOFlaRlBTZ0oyZHBBUUtQNjUyQlFQdmI1OFQ3U0ZGVkJOSFNiNmFhcmNsOFlVNUpRNmY3Y2xEWEpJMlFHXzVJUURVMC1xMzRwdEhmbVYzSWluV1QzNlRTWWMybXdwQzF5YzN1UlpNeWNmd1o3bmFLeEx3dS1OZktCdGdFNW94Zl8ycGtuWmJ4R0dCWkp4SzR5REdVSHk1YjE5SlFrNGpkWnRjcHpmQU5TU3VCOGc?oc=5",
+      "publisher": "12newsnow.com",
+      "publishedAt": "2026-12-22T01:52:50+00:00",
+      "scopes": [
+        "Texas"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
+      ]
+    },
     {
       "id": "8e1477cdfab180bd",
       "title": "‘War on Christmas’: Dallas Homeowner Refuses to Get Permit for Christmas Lights, Citing Religious Freedom",
@@ -287,21 +301,6 @@
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUTZLZThzd0pYTWZaTUF1QlVJMzhJd3dVVFRROVpNQ2oyRUNsdW9BNlpVWklnYU1rRjFzcDMzeFR5dUxwZFVOSEt6M2FxbmtBb0oxQ2E1c0dMdGJidkRKSzJSMlZBdTR3VWdSeXpudkpsN0FTYlM3NGVLYXNRSkxNQjRGUE96YUJPUUJULUZwdlhJVlU?oc=5",
       "publisher": "KEYE",
       "publishedAt": "2026-12-15T00:51:11+00:00",
-      "scopes": [
-        "National",
-        "Texas"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "texas"
-      ]
-    },
-    {
-      "id": "bc7a573050f29ae6",
-      "title": "Why The Supreme Court Left Texas And Louisiana Ten Commandments Laws Alone",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaHJuM1FuSDQtbGt2YmhDMklJUG52di1wM1dxclZuYXRjR28ydHNlTHNaVWFuQkRaOVp4a1NlMm5JZncyYWFWTENGUUd6MW5UdHdkVm9PVTZCU2hLOWF5VmduLU95bUFwOG81QllnRW12YWJTRlJ4dXhKbzB0WlFYNE1mcVlVMmhXZVg5dTJjeGQ?oc=5",
-      "publisher": "ИФЗ РАН",
-      "publishedAt": "2026-12-15T00:37:55+00:00",
       "scopes": [
         "National",
         "Texas"
@@ -553,6 +552,21 @@
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOHB2NzVqZUdGczJhQ2dpZGhPNVk0VkVtcktyY0djMGdoS0ctZW5pQU10UG5CZ05yQzdiMVBhTUFiSm8tWUVNMW9fcVV5ckwwU0d3QXN1bWFjOG1QN2Fpby1CazFBWlNCeEc3OGFQZGV3bG52Q0tEOWhtZi04T29jTW9SeVhvdG5yM0hyVUpldVAxZmk2eWRlc0RndktyZkt6YzBBM21PMjN5V29VRWRwZnd5UXR6b0lQRmFsdk1BalFMekpfSnU2cGM3X0s1TnF4dF90LWpHcV9YMk0?oc=5",
       "publisher": "American Civil Liberties Union",
       "publishedAt": "2026-12-14T15:52:26+00:00",
+      "scopes": [
+        "National",
+        "Texas"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
+      ]
+    },
+    {
+      "id": "78bacab8dc61357f",
+      "title": "Supreme Court Declines Texas School Ten Commandments Challenge",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9IN0doOGNJOFlUZ1RCX1BwaDg0c2hTZjBZNlpPSWJrd1ZuLTBhVjZHRjVpVjlXQmJkcXJQSmh0akNUemkwM005VEI3Sk9xZ193ZGJWQlB2QVpyaDAwSWJFVmFXb1ZyV3NKOHJkQ2swSlA0TkVp?oc=5",
+      "publisher": "BeritaJejaring.co.id",
+      "publishedAt": "2026-12-14T15:36:56+00:00",
       "scopes": [
         "National",
         "Texas"
