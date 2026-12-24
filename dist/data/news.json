@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T19:21:30.423814+00:00",
-  "checkedAt": "2026-12-24T19:21:30.423814+00:00",
+  "updatedAt": "2026-12-24T19:30:32.792095+00:00",
+  "checkedAt": "2026-12-24T19:30:32.792095+00:00",
   "status": "ok",
   "sources": [
     {
@@ -9,9 +9,9 @@
       "label": "Texas religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (Texas OR \"Fifth Circuit\" OR \"5th Circuit\") when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28Texas+OR+%22Fifth+Circuit%22+OR+%225th+Circuit%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-12-24T19:21:30.423814+00:00",
+      "checkedAt": "2026-12-24T19:30:32.792095+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-24T19:21:30.423814+00:00",
+      "lastSuccessAt": "2026-12-24T19:30:32.792095+00:00",
       "count": 49
     },
     {
@@ -20,9 +20,9 @@
       "label": "United States religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (\"United States\" OR U.S. OR \"U.S. Supreme Court\" OR Congress OR federal) when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28%22United+States%22+OR+U.S.+OR+%22U.S.+Supreme+Court%22+OR+Congress+OR+federal%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-12-24T19:21:30.423814+00:00",
+      "checkedAt": "2026-12-24T19:30:32.792095+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-24T19:21:30.423814+00:00",
+      "lastSuccessAt": "2026-12-24T19:30:32.792095+00:00",
       "count": 21
     },
     {
@@ -32,9 +32,9 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2026-12-24T19:21:30.423814+00:00",
+      "checkedAt": "2026-12-24T19:30:32.792095+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-24T19:21:30.423814+00:00",
+      "lastSuccessAt": "2026-12-24T19:30:32.792095+00:00",
       "count": 0
     },
     {
@@ -44,9 +44,9 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2026-12-24T19:21:30.423814+00:00",
+      "checkedAt": "2026-12-24T19:30:32.792095+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-24T19:21:30.423814+00:00",
+      "lastSuccessAt": "2026-12-24T19:30:32.792095+00:00",
       "count": 0
     }
   ],
@@ -276,6 +276,20 @@
       "scopes": [
         "National",
         "Texas"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
+      ]
+    },
+    {
+      "id": "76c0712f9c3ea595",
+      "title": "Supreme Court Leaves Ten Commandments Mandates in Public Schools",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVWZubVV5VV9sYkZVMkhESHNNeXpwaUtaQmxKMWh4QXl1dmdxRVZ4LWlYbWpEWTBYcWVyRnVIb3hBeFdWVEt6QTczQUJMVEthcXlNQi1IdWU0NlRNazBQNGlQaDh2UWl5YUFOdGQ5dUE4dGZfaU4xRDBxOHdQQ0JVQlYxZXk4RTdQUmoxMUNwYzVJU1I0TThfOUN4dw?oc=5",
+      "publisher": "Reason Magazine",
+      "publishedAt": "2026-12-15T08:00:00+00:00",
+      "scopes": [
+        "National"
       ],
       "scopeVersion": 1,
       "feedIds": [
@@ -607,7 +621,7 @@
       "title": "Supreme Court Case on Religious Freedom Enjoys ‘Broad Support’",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9JRXV4LUpfNHEwdmVxSGpSWW9pd1NkMVAyZWk3MktYSllCUmc2WUE3dlRPandLZmZQLTZpbUNTSFFjTnhlUGoyVTF1LUhPS0pNNDI3dDNmZFlRWWEtalhjRjc0SkF1RkhvVzVNMTYxYXUycTVBbnY3LXBpdmw?oc=5",
       "publisher": "The Daily Signal",
-      "publishedAt": "2026-12-11T15:45:00+00:00",
+      "publishedAt": "2026-12-11T08:00:00+00:00",
       "scopes": [
         "National"
       ],
@@ -924,20 +938,6 @@
       "scopeVersion": 1,
       "feedIds": [
         "national"
-      ]
-    },
-    {
-      "id": "90dbf403243d33c7",
-      "title": "Are Texas Republicans Trying to Criminalize Same-Sex Weddings?",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeXVPbFV0YmtxREJHUV9OdWtya3MwZTNOdXU0dEVrWTlkaFh1b0Z6dEx3WEZ5c2I1Y3lmSXVrNWpCQXAyZzMybzNLNFQxcFN3VGduM2JnRUhEdzVPWXYzS0I5TXByVU5pbjVXRkQ0aE5uWUhjd2RET2oySXBQMXpUelFPWWtHVXVCTWU4VmhVVWthYkxaQ1p6VXJqUQ?oc=5",
-      "publisher": "Newsweek",
-      "publishedAt": "2026-11-26T08:00:00+00:00",
-      "scopes": [
-        "Texas"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "texas"
       ]
     },
     {
