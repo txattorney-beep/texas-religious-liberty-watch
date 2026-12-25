@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T02:38:51.820467+00:00",
-  "checkedAt": "2026-12-25T02:38:51.820467+00:00",
+  "updatedAt": "2026-12-25T18:54:19.040300+00:00",
+  "checkedAt": "2026-12-25T18:54:19.040300+00:00",
   "status": "ok",
   "sources": [
     {
@@ -9,10 +9,10 @@
       "label": "Texas religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (Texas OR \"Fifth Circuit\" OR \"5th Circuit\") when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28Texas+OR+%22Fifth+Circuit%22+OR+%225th+Circuit%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-12-25T02:38:51.820467+00:00",
+      "checkedAt": "2026-12-25T18:54:19.040300+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-25T02:38:51.820467+00:00",
-      "count": 50
+      "lastSuccessAt": "2026-12-25T18:54:19.040300+00:00",
+      "count": 47
     },
     {
       "id": "national",
@@ -20,9 +20,9 @@
       "label": "United States religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (\"United States\" OR U.S. OR \"U.S. Supreme Court\" OR Congress OR federal) when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28%22United+States%22+OR+U.S.+OR+%22U.S.+Supreme+Court%22+OR+Congress+OR+federal%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-12-25T02:38:51.820467+00:00",
+      "checkedAt": "2026-12-25T18:54:19.040300+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-25T02:38:51.820467+00:00",
+      "lastSuccessAt": "2026-12-25T18:54:19.040300+00:00",
       "count": 21
     },
     {
@@ -32,9 +32,9 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2026-12-25T02:38:51.820467+00:00",
+      "checkedAt": "2026-12-25T18:54:19.040300+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-25T02:38:51.820467+00:00",
+      "lastSuccessAt": "2026-12-25T18:54:19.040300+00:00",
       "count": 0
     },
     {
@@ -44,13 +44,27 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2026-12-25T02:38:51.820467+00:00",
+      "checkedAt": "2026-12-25T18:54:19.040300+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-25T02:38:51.820467+00:00",
+      "lastSuccessAt": "2026-12-25T18:54:19.040300+00:00",
       "count": 0
     }
   ],
   "items": [
+    {
+      "id": "e2847e5d3855b1a8",
+      "title": "Congress can shut down the persecutor lobby",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTnZ2b0NJOGVzaEh3dmgtSjd4RmJpLV9PYnVQQkFyLWdjbnVzSm1OMG9YTWlKSFdENmFRRGtRTEZneHVQOU5Na1o5SldmRDJhTVl6R0xvN2VEblZfaUVQU3plQXlZLUN0bTQ1NlQzanNSeXAxX2dLRG9SNjJBNGs1Y2FNU3Q4TE1QZ0g00gGQAUFVX3lxTFBveDBLaW53bmNpT09FMHZqa0JfTFluakIxYUFSX1l1aFU1Vk9xWFZlZnZMbmpfZk1vc2M4R2Q4aldmakh4TnVyMTA1a090NHdYY0J2QWFycXhwbHc3M0hHVDNtZGZBdUVFU2w4Q0J3YzFYYi02T1V2QklyOHdLQ1RQQjFURXZrVUo2Ym9iRDBFMQ?oc=5",
+      "publisher": "The Hill",
+      "publishedAt": "2026-12-25T17:07:41+00:00",
+      "scopes": [
+        "National"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "national"
+      ]
+    },
     {
       "id": "1620c12a96d412eb",
       "title": "The U.S. Senate confirms Cissie Graham Lynch as ambassador for international religious freedom",
@@ -94,20 +108,6 @@
       ]
     },
     {
-      "id": "8e1477cdfab180bd",
-      "title": "‘War on Christmas’: Dallas Homeowner Refuses to Get Permit for Christmas Lights, Citing Religious Freedom",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVDVWS25PRVVfSEhOY1o4SzVrWWNFanY3a0J1cFM5Zi10VmhTZHlkVmFMSWl0UW1yT0FBRnRESmZiNWZuc19sUTBQVEhuNm1YdGNIYlIwVFlrOEFaaVFfMmJfYmdJVWdsbWtpZk40eEpuaEdfT1dveV9ELS13T29pUHdfRk9vUHY5ZnFUS3N4ajJGYm1BRnRObm5KTE5lbTljQ091NnNSWG0xUnFnWHlCNGtwS1phd0xacjN3UVZweHBGNkZ0b2tuNTBNZkRKY1d4c1BCYUdLVFZIYlM5QW94V3lySkpLQQ?oc=5",
-      "publisher": "Beliefnet",
-      "publishedAt": "2026-12-21T22:30:30+00:00",
-      "scopes": [
-        "Texas"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "texas"
-      ]
-    },
-    {
       "id": "f56fc9544645258f",
       "title": "SCOTUS Declines to Hear Appeals of Louisiana and Texas Ten Commandments Laws",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaUtmQWNLUTNiZFBZRTdKdmU1eElhLWo5dkIzYkJHYlVram9xUWx1T2RFQlMyVjZoTGEwQ1JOMjgzM2xKZ1pzTW5OcEkwTlhiMHlxYUpPSmNEV29jN2R4UzNlWTZmTkdULXpSNGhSSFhDQW0wR3RQY3ZQNHZhLXhwTTVjVQ?oc=5",
@@ -128,6 +128,20 @@
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcFhNR3JFT0VRZmcxTEtoLUd5ZW1BZjFyUHlkMjNQWkNFRjVPdW1DUEZtQ1FjQUZsbWlmaEpMWnBRVVFRalFnbXBFU3dKcGZuQVh4VHJSVHlQLWllRXB2NWQxQkcyN0MwTEZDbzd6N213bVZVaUVyR0habzBVd0t2RC1LTXNVOHJxNERMNno3cFo1Ty0zanBNVWZ2OTRiclE?oc=5",
       "publisher": "San Antonio Express-News",
       "publishedAt": "2026-12-18T10:07:52+00:00",
+      "scopes": [
+        "Texas"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
+      ]
+    },
+    {
+      "id": "4ff2b14e87a11129",
+      "title": "What to know about the Texas law requiring public schools to display the Ten Commandments",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRjdrUkpsUThfVkpibnJpR1VQQ2pPN2lzb0Nna2lfYTFqUmRzUm40UzdkX0JweXJubzBVdFdtOG5uV0VQS1FrUk5DbUJ4R252SldWelZ0NmlCQTQwVzJNXzJIWkxFSGtuTElPTXdVc3BDSlEwZV85R014U0hHUDZzQWlPRHRkMkhuTlZoelozRFR1UQ?oc=5",
+      "publisher": "Dallas News",
+      "publishedAt": "2026-12-17T08:00:00+00:00",
       "scopes": [
         "Texas"
       ],
@@ -354,53 +368,11 @@
       ]
     },
     {
-      "id": "d352fde90ece248b",
-      "title": "U.S. Supreme Court Declines Challenge to Ten Commandments Display in Public Schools",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQa0FIVFh0bUpKZjJZbklKc0ZwT2NZUkZIQlVMNHZIdkJvaU1TaEJ4d1VTRXZyMzBTLXQ3X0VJWWFEeks5THg3dWItVG5mN2IwZ1JVQ2NzZDVsb0Q0LVJ2TjhZYkZnVTNtbFFqWVBTV0tTQjk5T2xwVkxIZXVzbzZvNWgtMVg0MUItU1U0T0hMRTgxUHNTQ2dONG5SLThWRXZONkM2cUswc3ZCM2l4VXRTbi1UNWtSNTNYeHpZdUJWcEhjSzRjckdQNTVYdlgzM1VwVUVZUUIzaDc1UUJHdnE5VThYNzZ1MmQtZ19Za0xjelNUb2IwbDBiUGstRXhIQlgtYkgzUE8xMm9nUQ?oc=5",
-      "publisher": "Haaretz",
-      "publishedAt": "2026-12-14T18:38:00+00:00",
-      "scopes": [
-        "National"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "texas"
-      ]
-    },
-    {
       "id": "feb85a192738e9c2",
       "title": "BJC disappointed by SCOTUS denial of Ten Commandments case",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPY2UwZVctXzVoRGdJa0VnbG00dDJGMlIzMmJNU1lySVFORjZ1SjBIUmQ1aFlEU2xubm1tRjd1T3Q4WU96a1l0SVpRNUg1cGZVUjd1bnZ0dERpSEVCdV92eEtXOVRIVlFKRHBGWVVxUVF0MVVYb3VNeHRXVHp3TDgzNTdLOHdZZGd0VjNyRkZJVnNNQUtMZzZIRmxIVQ?oc=5",
       "publisher": "BJC Online",
       "publishedAt": "2026-12-14T18:15:11+00:00",
-      "scopes": [
-        "National"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "texas"
-      ]
-    },
-    {
-      "id": "85c012cf6a212e63",
-      "title": "SCOTUS Allows Ten Commandments In Every Classroom, But Not Books About LGBTQ+ People",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Pd2Z6MFZDUy0tRlFrNlpJZ3hmaEI4QkZ0a3J2VThVYzlscHFFaTRJU2VZN01LbzRLcDkwdDEwUDdwT3kzMVBKdWlRMnlWYnQ1eHR4LVhaMmNyVHFmbHdLR1NJeWxrS1lrRjlheWVwNEhoYXNsSWZV?oc=5",
-      "publisher": "Erin In The Morning | Substack",
-      "publishedAt": "2026-12-14T17:09:03+00:00",
-      "scopes": [
-        "National"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "texas"
-      ]
-    },
-    {
-      "id": "3a01d156c26efcc0",
-      "title": "'A welcome victory': Supreme Court leaves Ten Commandments laws in place",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQnNVdUJSNUZib3hGdnF2eF9yY2YzTW1xNHkwNUN3WlJEa2hJMUxCU3BTZ0NUcFZkTG8wX0RmQ1lPRkJVY2hEVk14SkVzZlJObDlNSFh1RndaY1hVYlM4Z3Zpeng5VS0zaUdISU1yY29LLTBBUDJ1RWRFVU1CaTRiTkwxMHZtNGFoSzVhTUF4cFJTNENkeV9qdXZ1eFpnQVBrS2pV?oc=5",
-      "publisher": "Christian Post",
-      "publishedAt": "2026-12-14T16:37:51+00:00",
       "scopes": [
         "National"
       ],
@@ -418,20 +390,6 @@
       "scopes": [
         "National",
         "Texas"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "texas"
-      ]
-    },
-    {
-      "id": "cea4b3af782ccd99",
-      "title": "US Supreme Court leaves rulings allowing Ten Commandments in public schools in place",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbVBjTnhfN2FWMTNNZ0FoVmxRUjZvNG5pM1FOSFRXWi1SM1Ytdk9SdTdRLUhJTmF4ME5FcUlvY19OVFV0SHJHUDN2dlNZcGJOdzN0amNGcjBScUZucWhmV3FHVV94RGQ3VEhzM3Z5bC0wUG5WemZ3eVVwbng3cWI2SWhtRmJOQ18wek94T1ZpZThMYjdHbUVvNUJJa1FHUE1FUFIxZXdoWEcyY3FXVlVxOV9rZ1ZrTE1qN1VxMmxfeGd0WmVyelpzUVRvR3FLSWZqVnc3WXRjUkt6UER6MV9VUV81dFFFdVBLX0E?oc=5",
-      "publisher": "The Detroit News",
-      "publishedAt": "2026-12-14T15:29:00+00:00",
-      "scopes": [
-        "National"
       ],
       "scopeVersion": 1,
       "feedIds": [
@@ -588,6 +546,20 @@
       ]
     },
     {
+      "id": "98c96038090e49bb",
+      "title": "Supreme Court leaves in place rulings on Ten Commandments displays in public schools",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOY0VrS1haTjVXTWN3THVzRzM0b0EyYzE1bzZnaGJGNkExOTdUdnBOaFZRUGRnMnBzQVNGWWhqenhPM2lBc1U2dlJOSDR0U0NRaUhKZjR4UXV5dWcxVFFSMU13Vm92d1Q1YWdTT2wteC0xYmRXLXcxN1lSa0ZUM3o3UjluTG1hWXBUNWFLOWNCY2x4VFN4UWo5V0RFNGdSR1E3NGtlMmwySXNJTFM1ZEE?oc=5",
+      "publisher": "OSV News",
+      "publishedAt": "2026-12-14T08:00:00+00:00",
+      "scopes": [
+        "National"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
+      ]
+    },
+    {
       "id": "7d4be27a4897d307",
       "title": "Supreme Court leaves Texas’ Ten Commandments mandate for schools in place",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQejFSNlUzSG1VQmdoUWt2UTdGRHc5NWZZTUxMWXFUanI3Y0VHVzV6eWItSFUxZy1mamxuSUVPZE5YbTZ1Rk5va0Jzb0xFajdjNjdyUWh6alpETFNGZE8yS1BpNVdWX0lhb2pwUW9zaWJmMExoekh1Q2VlM29WVWhfVllVczFLcTFQSWgtMnRMYmtLdDYwRFR3c3hqcmJucnB5eElIcWJNV3BIUFBUVjNKUHJB?oc=5",
@@ -617,10 +589,39 @@
       ]
     },
     {
+      "id": "85c012cf6a212e63",
+      "title": "SCOTUS Allows Ten Commandments In Every Classroom, But Not Books About LGBTQ+ People",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Pd2Z6MFZDUy0tRlFrNlpJZ3hmaEI4QkZ0a3J2VThVYzlscHFFaTRJU2VZN01LbzRLcDkwdDEwUDdwT3kzMVBKdWlRMnlWYnQ1eHR4LVhaMmNyVHFmbHdLR1NJeWxrS1lrRjlheWVwNEhoYXNsSWZV?oc=5",
+      "publisher": "Erin In The Morning | Substack",
+      "publishedAt": "2026-12-14T08:00:00+00:00",
+      "scopes": [
+        "National"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
+      ]
+    },
+    {
       "id": "78bacab8dc61357f",
       "title": "Supreme Court Declines Texas School Ten Commandments Challenge",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9IN0doOGNJOFlUZ1RCX1BwaDg0c2hTZjBZNlpPSWJrd1ZuLTBhVjZHRjVpVjlXQmJkcXJQSmh0akNUemkwM005VEI3Sk9xZ193ZGJWQlB2QVpyaDAwSWJFVmFXb1ZyV3NKOHJkQ2swSlA0TkVp?oc=5",
       "publisher": "BeritaJejaring.co.id",
+      "publishedAt": "2026-12-14T08:00:00+00:00",
+      "scopes": [
+        "National",
+        "Texas"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
+      ]
+    },
+    {
+      "id": "3ae84adefce70494",
+      "title": "Supreme Court Rejects Challenge to Texas Ten Commandments Law",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xZmxNSHJEeGgwd2wyaXpQMXBKcjY4ajNBSDExVWI1N2kyMjdhODNIRHJaMHlySFpTa2pWb21iMndSVXQ0VmJYb2NKTW5SZDI1bFlHV0U3TWJKS1RMOGhGQWNUN2IwUDZYX2FMa1FUcw?oc=5",
+      "publisher": "Demokratis.co.id",
       "publishedAt": "2026-12-14T08:00:00+00:00",
       "scopes": [
         "National",
@@ -657,20 +658,6 @@
       "scopeVersion": 1,
       "feedIds": [
         "national"
-      ]
-    },
-    {
-      "id": "65a7092c264a9757",
-      "title": "Don’t Mess with Christmas in Texas!",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtZE41M3FTelBYTkVXdWc5ZFZrTFJ1cTJKdktnTlc2Y3d4RG93bnVvZ0JwWllzd3dvYUdFSkduYk1aY0o1cmlDV3BTal9XczBYZjFoaHRzeDV4M0oxeEFlbnpPeElxUQ?oc=5",
-      "publisher": "Texas Values",
-      "publishedAt": "2026-12-10T08:09:09+00:00",
-      "scopes": [
-        "Texas"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "texas"
       ]
     },
     {
@@ -937,8 +924,7 @@
       ],
       "scopeVersion": 1,
       "feedIds": [
-        "national",
-        "texas"
+        "national"
       ]
     },
     {
@@ -947,20 +933,6 @@
       "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNcnFXSG16WHdLSjBKX1p4blBBNW1XUGJXUWVZbk9tdHNqNGZmRkFDbEpYdW13NGdKWUNzTWJsakxhVXRqdXc0eXViSlgtcFVGWFZIaXFNYjVud25Vbm1KRU5DTGl3YlRsMlFrR3gxclh6cExOQ1NYS2M4M1FlTmdSZ0x5bU91U1BiS2c2VXFTTmpwOURZUnBucE02UjAyRUxibE0zdWhqUzhNb3FrOVBXMy1iNnU1R3ZJN2o5N1c2YzJWQS1EbmEzM2d1RVZMUnNvR194N2wxMHBOUDNmMHNzVTZ2UUdBdjJLQWJSWWt2WlFPZzRDbVlOYng5QjdZLXRhaHZndTJGa0ZZV19sa2o1dmtyX1g?oc=5",
       "publisher": "ANI News",
       "publishedAt": "2026-11-28T08:00:00+00:00",
-      "scopes": [
-        "National"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "national"
-      ]
-    },
-    {
-      "id": "745e6a7885292384",
-      "title": "Recent SCOTUS case frames religious freedom as license to discriminate",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBKLV85enNtbU1ZbWdNUzRsUFFad0kydGFBdjNrdE40MW1tRGViRGJFR3BtZ09KS0MyeDZKNzJKWjJIVGFyeDNCdkRjLVZnM3lXc21ZbUdadlFoX0JMMzZlc0ZIbEgzejFESG1ONzNMUC1pb252RFBXdQ?oc=5",
-      "publisher": "Americans United",
-      "publishedAt": "2026-11-25T08:00:00+00:00",
       "scopes": [
         "National"
       ],
