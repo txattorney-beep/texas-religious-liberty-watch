@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T18:54:19.040300+00:00",
-  "checkedAt": "2026-12-25T18:54:19.040300+00:00",
+  "updatedAt": "2026-12-26T01:26:59.128119+00:00",
+  "checkedAt": "2026-12-26T01:26:59.128119+00:00",
   "status": "ok",
   "sources": [
     {
@@ -9,10 +9,10 @@
       "label": "Texas religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (Texas OR \"Fifth Circuit\" OR \"5th Circuit\") when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28Texas+OR+%22Fifth+Circuit%22+OR+%225th+Circuit%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-12-25T18:54:19.040300+00:00",
+      "checkedAt": "2026-12-26T01:26:59.128119+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-25T18:54:19.040300+00:00",
-      "count": 47
+      "lastSuccessAt": "2026-12-26T01:26:59.128119+00:00",
+      "count": 48
     },
     {
       "id": "national",
@@ -20,10 +20,10 @@
       "label": "United States religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (\"United States\" OR U.S. OR \"U.S. Supreme Court\" OR Congress OR federal) when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28%22United+States%22+OR+U.S.+OR+%22U.S.+Supreme+Court%22+OR+Congress+OR+federal%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-12-25T18:54:19.040300+00:00",
+      "checkedAt": "2026-12-26T01:26:59.128119+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-25T18:54:19.040300+00:00",
-      "count": 21
+      "lastSuccessAt": "2026-12-26T01:26:59.128119+00:00",
+      "count": 20
     },
     {
       "id": "cns-texas-rss",
@@ -32,9 +32,9 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2026-12-25T18:54:19.040300+00:00",
+      "checkedAt": "2026-12-26T01:26:59.128119+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-25T18:54:19.040300+00:00",
+      "lastSuccessAt": "2026-12-26T01:26:59.128119+00:00",
       "count": 0
     },
     {
@@ -44,9 +44,9 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2026-12-25T18:54:19.040300+00:00",
+      "checkedAt": "2026-12-26T01:26:59.128119+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-25T18:54:19.040300+00:00",
+      "lastSuccessAt": "2026-12-26T01:26:59.128119+00:00",
       "count": 0
     }
   ],
@@ -177,20 +177,6 @@
       "scopeVersion": 1,
       "feedIds": [
         "national",
-        "texas"
-      ]
-    },
-    {
-      "id": "73ba2b803e93e636",
-      "title": "Supreme Court allows Ten Commandments laws to stand in 2 states. What happens elsewhere?",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUl9DX2EteTk0a2VHZU9RVzBpNUpOazlNb0IwekFCLXh4SENfd0l1TmM5UlN2a2EyUUVZeUJFQXlnNjY1bkgzWGVxOS1fM3pfc1Q4NmowaW1sLXJxTk5FbGktR2wtQXJRWkswQ1dmaDYwcmdRNmNuaFJaS2dpRTNNVHdsSVJyVHlzT0RHTmJnNVB3ZExOaHRnelQwS1NCWUhrRTNWWkNfSExuZlhxY3hPNVFRN3NYMk9RNWtOeTNKbjc3Z21fVkt6ZdIB3AFBVV95cUxNWnh0UUw5dXljVVJjSTdYYjByQ0NXZnYtSFppMnVoTG96dE1uX1BuR3ZCaWFkVWVIMWVuUUFKMXBMZXJQVXctVWNDUzNKbG93RkRZQ0FNeFJ6SUs4cTNuNzFGWU1OdEY5YUQ1VGRBalhLYUtVZjM5MEJiTXpRS2QyR3VNNmYtT18zWjVTUEZibWlXWUVNV2pERmViQl9MSHFGOEhQNXFGekZQSnp4TlBRMWZPVXo1c1hPQ0otRkQtZHlqY3hRU1M2SzZkT2ZXeGp5VUIxQUduZDNvYkx0?oc=5",
-      "publisher": "MassLive",
-      "publishedAt": "2026-12-16T14:30:00+00:00",
-      "scopes": [
-        "National"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
         "texas"
       ]
     },
@@ -914,17 +900,17 @@
       ]
     },
     {
-      "id": "e2eefdeda2f19181",
-      "title": "Kentucky Attorney General Leads 18-State Coalition in U.S. Supreme Court Religious Liberty Case",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeTYyd0g5M1pkS1F1R3NPTjN4ZnJ5eHBiOU9ZNExTZER3alVqRWdwdE5KSHBlUExyS1psTnNPWkJwS1hwRl9aeGJuZ3VIbU1rWnhPQUJ6YmNIbTBkdlNFWHg2N1lhZGtLeVdDbVM3blBnRHZDalIyQnFSeTJCcFRvZWVHb19TaURYWkxNTk55TDROeENVd1E2OXlTVkk0UncyZlVCQ1NFQzJNZkJOLUdJT0JBNEQwSWV5MEUwTmZOUk9BY1Rq?oc=5",
-      "publisher": "ClayCoNews",
-      "publishedAt": "2026-11-29T08:00:00+00:00",
+      "id": "9c5b763fb684d17e",
+      "title": "Texas attorney general-elect refuses to defend Ten Commandments classroom law",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYU5Dbk5RaC1sY2d5UktveE0tcmlmQUI2LTF6bi1JTW1ONXg1ZGg2WlNBN0dld2F0ejdoMFkzdC15WTRLS1J5T0xLcW42dnBvLU84SXFBeXU2M3VVNmxta1E1QkNwQVhrclNnVFV6bmFkVGFPTlFnUjZ6V1NNOFdDd2pEVllrRS1SVWFOVUdHRk9MWDBmMG1aS1pFNEJzWUZxZng2cS1LMHJKQ2vSAbABQVVfeXFMTlpjMHJsUDFMTE1tSHlyaUNIc1kzeXRGQ2t5VEROVUxEQzA4UlVXWHJuNDdseE5COXJ4b29Yc0RNZFVLeWJNVjB4WThlUllvMGFBTHZSTTdmNHdQWUJYS2RZNzdtdW5KakM3NGMyTFYwcUtlVzBvZ2RnS3RmT2hMdWpCa1FZUmhsMkVrOWFCSWhVRFFZVDk4ejBOWndpNVp2al9CZU1ubGNmbFlmSkt2OGM?oc=5",
+      "publisher": "Fox News",
+      "publishedAt": "2026-11-28T08:00:00+00:00",
       "scopes": [
-        "National"
+        "Texas"
       ],
       "scopeVersion": 1,
       "feedIds": [
-        "national"
+        "texas"
       ]
     },
     {
@@ -939,6 +925,20 @@
       "scopeVersion": 1,
       "feedIds": [
         "national"
+      ]
+    },
+    {
+      "id": "90dbf403243d33c7",
+      "title": "Are Texas Republicans Trying to Criminalize Same-Sex Weddings?",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeXVPbFV0YmtxREJHUV9OdWtya3MwZTNOdXU0dEVrWTlkaFh1b0Z6dEx3WEZ5c2I1Y3lmSXVrNWpCQXAyZzMybzNLNFQxcFN3VGduM2JnRUhEdzVPWXYzS0I5TXByVU5pbjVXRkQ0aE5uWUhjd2RET2oySXBQMXpUelFPWWtHVXVCTWU4VmhVVWthYkxaQ1p6VXJqUQ?oc=5",
+      "publisher": "Newsweek",
+      "publishedAt": "2026-11-26T08:00:00+00:00",
+      "scopes": [
+        "Texas"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
       ]
     }
   ]
