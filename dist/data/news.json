@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T20:14:21.294507+00:00",
-  "checkedAt": "2026-12-29T20:14:21.294507+00:00",
+  "updatedAt": "2026-12-30T02:05:51.861977+00:00",
+  "checkedAt": "2026-12-30T02:05:51.861977+00:00",
   "status": "ok",
   "sources": [
     {
@@ -9,10 +9,10 @@
       "label": "Texas religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (Texas OR \"Fifth Circuit\" OR \"5th Circuit\") when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28Texas+OR+%22Fifth+Circuit%22+OR+%225th+Circuit%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-12-29T20:14:21.294507+00:00",
+      "checkedAt": "2026-12-30T02:05:51.861977+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-29T20:14:21.294507+00:00",
-      "count": 46
+      "lastSuccessAt": "2026-12-30T02:05:51.861977+00:00",
+      "count": 48
     },
     {
       "id": "national",
@@ -20,9 +20,9 @@
       "label": "United States religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (\"United States\" OR U.S. OR \"U.S. Supreme Court\" OR Congress OR federal) when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28%22United+States%22+OR+U.S.+OR+%22U.S.+Supreme+Court%22+OR+Congress+OR+federal%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-12-29T20:14:21.294507+00:00",
+      "checkedAt": "2026-12-30T02:05:51.861977+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-29T20:14:21.294507+00:00",
+      "lastSuccessAt": "2026-12-30T02:05:51.861977+00:00",
       "count": 22
     },
     {
@@ -32,9 +32,9 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2026-12-29T20:14:21.294507+00:00",
+      "checkedAt": "2026-12-30T02:05:51.861977+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-29T20:14:21.294507+00:00",
+      "lastSuccessAt": "2026-12-30T02:05:51.861977+00:00",
       "count": 0
     },
     {
@@ -44,13 +44,27 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2026-12-29T20:14:21.294507+00:00",
+      "checkedAt": "2026-12-30T02:05:51.861977+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-29T20:14:21.294507+00:00",
+      "lastSuccessAt": "2026-12-30T02:05:51.861977+00:00",
       "count": 0
     }
   ],
   "items": [
+    {
+      "id": "1347932bac516149",
+      "title": "Cruz, Walberg urge Supreme Court to hear Maine religious school cases",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLVZKZDZGYkhLdUc4UEg0aHJHVnRoRWNPM2V2SV9pZDhxWmFNYWFRM2drMkN2Y2w1dnRtaTNyLTM1R2JXUnhsNTFKLWZsSUlYSXRNSWVwbVUxV2t4TnlIYWxnVmw3VUdVWVVfdk5GbkhCYzVZZGR0aFBaOC1oN0VfeDZZSDgxWjhKVGQ0MTBlak93dFQtRFI3VGxsd3R5UQ?oc=5",
+      "publisher": "Heartlander News",
+      "publishedAt": "2026-12-29T21:40:47+00:00",
+      "scopes": [
+        "National"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
+      ]
+    },
     {
       "id": "48ef9b57916fd9b7",
       "title": "BREAKING: Historic Year for Faith, Family, Freedom and Life in Texas",
@@ -267,6 +281,21 @@
       ]
     },
     {
+      "id": "7df6f4b2f8215431",
+      "title": "Supreme Court Allows Texas and Louisiana Schools to Keep Ten Commandments Displays",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSy1QbHVGU3VDTE9BaEZocmVGM21GWWdxbXJDdjVEM1lHUEU2aWlGS042M1V3cE5NRHZ2eU5fWG9KN3lqYkU4NmNyTkFnWG5QdjRkaTZpLVQxUTlyd3hMVkctNzlRUEoxUU9UX0M4UndJN01zd1NyRHJaakNFdEROTzdFV2NjNGprTXRxSlUzRTN0MFZTZUtNQklKLUZjWldfSGtXelJkSEVjSERvd2s2MUcyb1loTFhRUHFPYUFKSU13M1NpZk1MYzBQYlY5U2RKREE?oc=5",
+      "publisher": "University Herald",
+      "publishedAt": "2026-12-15T08:00:00+00:00",
+      "scopes": [
+        "National",
+        "Texas"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
+      ]
+    },
+    {
       "id": "ca1e70551c151326",
       "title": "Texas Ten Commandments classroom display law stands after Supreme Court declines review",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMkJFODJNR0JZaXRYdjNpcDdWOThwb1VLRTdyQ0JTUDVxdExaSUVwNXBOcUJJTnBvcXVSaFN1TE95YUdhM0E1c0pycDJUNFJyZTVHUjR1UTJPcXB3MEQ2UWw1YkJuRXY1OHRrZU5lczVYaWZIVWtpcTFCeVJCcWdGbERyWkFZc2l3ejQ5cGZHNS1PVXpGandja2dVM1ZEVGc2RUg2VElsVVFTVHdqNno5OWFoSU1QOExS?oc=5",
@@ -428,6 +457,21 @@
       ]
     },
     {
+      "id": "3bb6672157477afb",
+      "title": "Supreme Court leaves Texas Ten Commandments law in place",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUTZLZThzd0pYTWZaTUF1QlVJMzhJd3dVVFRROVpNQ2oyRUNsdW9BNlpVWklnYU1rRjFzcDMzeFR5dUxwZFVOSEt6M2FxbmtBb0oxQ2E1c0dMdGJidkRKSzJSMlZBdTR3VWdSeXpudkpsN0FTYlM3NGVLYXNRSkxNQjRGUE96YUJPUUJULUZwdlhJVlU?oc=5",
+      "publisher": "KEYE",
+      "publishedAt": "2026-12-14T08:00:00+00:00",
+      "scopes": [
+        "National",
+        "Texas"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
+      ]
+    },
+    {
       "id": "64958b9b81a16d4c",
       "title": "Supreme Court turns away cases over Texas, Louisiana laws requiring Ten Commandments in public schools",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVjg3ckFPZGY1a0lmNk1RNEtnTVJKY1VkY0dfeHhRcWxIZTVfX1c5X2M5MWVBNGhlVXpyWEtvRmVSZUxIcWRrU3huXzZJTXFjbnlucXB0N1VVblRzZGN5M0hPd1FYc24tV2VBeHUwWVhlNFdjR0JqLTZQMm1WekUyVFc5Ti1BejZGU093QUZuRXFlM0lmWXc?oc=5",
@@ -462,21 +506,6 @@
       "title": "Supreme Court allows Ten Commandments laws in Texas, Louisiana",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQemJ1ZDMwMVA5RndqYnc1Z1hSTWdEdUhzbEpmSFJIRXlzQUluMWlYQ2xWM3I0cEpHMy1aQlN2Rkw1V0FjVzhJVVI4NUhMUk5HbFVrYWUtTUVqQkItaDJtdXBDUGhWT1M1bXk0ZERMR0ZGMzZfY1l2UkI2RThUS2tfT09ZcFRCRzczLWo0M09GT0pJM1cxUkZBNnVxUHdmS1lT?oc=5",
       "publisher": "Everett Post",
-      "publishedAt": "2026-12-14T08:00:00+00:00",
-      "scopes": [
-        "National",
-        "Texas"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "texas"
-      ]
-    },
-    {
-      "id": "3bb6672157477afb",
-      "title": "Supreme Court leaves Texas Ten Commandments law in place",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUTZLZThzd0pYTWZaTUF1QlVJMzhJd3dVVFRROVpNQ2oyRUNsdW9BNlpVWklnYU1rRjFzcDMzeFR5dUxwZFVOSEt6M2FxbmtBb0oxQ2E1c0dMdGJidkRKSzJSMlZBdTR3VWdSeXpudkpsN0FTYlM3NGVLYXNRSkxNQjRGUE96YUJPUUJULUZwdlhJVlU?oc=5",
-      "publisher": "KEYE",
       "publishedAt": "2026-12-14T08:00:00+00:00",
       "scopes": [
         "National",
@@ -531,13 +560,14 @@
       ]
     },
     {
-      "id": "378c35f8e272ef54",
-      "title": "Supreme Court rebuffs challenges to laws in 2 states requiring Ten Commandments in public schools",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOanRwZk05M3p1emh6TWtPLVZZLWlSRm9peHhBdWNTaGVFbThxNENuSlZUYlFwYlZvTUR1SkZmSlgya243a3dtM09LVmVHbGhVc25uZmV3TDYtdC11d2FJUEtpbWdYeFRyYm9tcENlWDRlMlJpbTJhTVNNQ2RkRmN6YTQybDA1a1ppLTBrSXRBZ1JVanpUSG5vU0NmRnh5ZGZIVmx6Um9Obi1zaE1mbUtRemxhekx3Y2trS2VES9IBwgFBVV95cUxQa1VNT2ZFRnpaNHBZYW5wR1h3djViQWxZT3pEWW5vdDNBUjk3c0hXWDFUX19ha0RidkEwYUFZTmVtZkJ6U0VvOTNhOGZ6T0lod3ktakJpQ01yVlFXNXMxRHk2Tkt6eDJOQV9VWXlCLVhWOXlXN3lMRGQzQm00OTAwOFdmbFZGNXlVT0JsRW5HTWc5M2E2b1ZuWktGd0l5Wm1MWjNHM3o1VUY4ZXkxSjA5Sm45YkhfSDhkNHNlNTd4Um9LQQ?oc=5",
-      "publisher": "6abc Philadelphia",
+      "id": "e718ebdbd87265ce",
+      "title": "Supreme Court hands win to Texas; the state can require classrooms to display the Ten Commandments",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWjRRTHNVTS1Kemtvb2xDQXFZNkF3Z0xEV1paaFJtUkNuaGNyUjd0eTFacVVMSEU5alhiWGJTQXN6bVV1LTZkZk1LbW44U2h5c01XX0p5NWZvNE12VTJYV1EzbWRDTmFOZUY1MmgyREV1NnNmXzdUbm1TeFRUVnpST2Uwb3pkUmpOVFp4OV8tSjRzZFBEc1JPQVplU2tYdHVRTDZQTjZnTi1xejVDYjNLRnpONjNydnJJQ0hxYXlQTXk0Z3NCY2VLZWswSWZ2ZlE2NXYtNWk5OW1DQQ?oc=5",
+      "publisher": "Jewish Telegraphic Agency",
       "publishedAt": "2026-12-14T08:00:00+00:00",
       "scopes": [
-        "National"
+        "National",
+        "Texas"
       ],
       "scopeVersion": 1,
       "feedIds": [
@@ -545,10 +575,10 @@
       ]
     },
     {
-      "id": "e718ebdbd87265ce",
-      "title": "Supreme Court hands win to Texas; the state can require classrooms to display the Ten Commandments",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWjRRTHNVTS1Kemtvb2xDQXFZNkF3Z0xEV1paaFJtUkNuaGNyUjd0eTFacVVMSEU5alhiWGJTQXN6bVV1LTZkZk1LbW44U2h5c01XX0p5NWZvNE12VTJYV1EzbWRDTmFOZUY1MmgyREV1NnNmXzdUbm1TeFRUVnpST2Uwb3pkUmpOVFp4OV8tSjRzZFBEc1JPQVplU2tYdHVRTDZQTjZnTi1xejVDYjNLRnpONjNydnJJQ0hxYXlQTXk0Z3NCY2VLZWswSWZ2ZlE2NXYtNWk5OW1DQQ?oc=5",
-      "publisher": "Jewish Telegraphic Agency",
+      "id": "3276afdbdcbf3244",
+      "title": "Texas AG Won't Defend Ten Commandments Law After Supreme Court Ruling",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ZQlRqYWhFVFlCTUt3am5ZUmZfQi1sWHEteFpabkhtdDVyZWVxYkJrU2w2ZEhaU1hnVFgyLXY5LVFvZnp3anFkYVFrai1Zb3JDN3hkd19WTWJUQ0Vwb0MxNG9mQlZDWHBjSmZfT1JzVExpN09TZjNycQ?oc=5",
+      "publisher": "PinkNews",
       "publishedAt": "2026-12-14T08:00:00+00:00",
       "scopes": [
         "National",
@@ -567,6 +597,20 @@
       "publishedAt": "2026-12-14T08:00:00+00:00",
       "scopes": [
         "National",
+        "Texas"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
+      ]
+    },
+    {
+      "id": "170e13dd3af17ac4",
+      "title": "Texas Ten Commandments Plaintiff: “We Are Devastated”",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTXBEQWRFbEZRUWtjRlVqVS1sQ0JxanRLTDdueWV1T2llekhwSDEzc05mZExLZDNUcFBWLU8ycjRUcGtPemhMRmZ5Z3JiODRiTnJ3VjRUM05HdmFYaklBVmJhV3lnRWVuNng5TjhkUkVIaVNUMzNfZUY4dXhwczkzZ000VWFWQzVidnUySGJB?oc=5",
+      "publisher": "Houston Press",
+      "publishedAt": "2026-12-14T08:00:00+00:00",
+      "scopes": [
         "Texas"
       ],
       "scopeVersion": 1,
@@ -787,20 +831,6 @@
       ]
     },
     {
-      "id": "eafe29d815b7747e",
-      "title": "Listen: Supreme Court takes up religious liberty fight over at-home prayer",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWWdIWC1HcXFiLXA2UFBCVjZLZ1pxM2I2aVJBcEpzbHNGZlhBSl81bHpIeTVRQTl1VUVXNnA1QnpjdkZBei1PajZ2Skd5MWxDQlhNc1pHOUp1eEdSTkFmOVVvand3eFV4Z2NVYkRyWTBFX1JaaTR4M0VTVkt3bl9IanpfQ0s3YWp4d0E?oc=5",
-      "publisher": "AOL.co.uk",
-      "publishedAt": "2026-12-09T08:00:00+00:00",
-      "scopes": [
-        "National"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "texas"
-      ]
-    },
-    {
       "id": "22c8b3d6fe787f44",
       "title": "LISTEN: Supreme Court hears religious liberty case involving Orthodox Jewish prayer group",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNN3BGaHpZYXhJLVNjUHF2RXBNMVdUTm8zd0hHWjN4VFF2VnBIeGpTcFRnRzRfb1hQbFZpOTBqM2ozajNXeHM1T1Y1QlVHbnZSNDdNZUpmZzdIUzdxbTREUDl3eENhc0Z6R1YtSjRONGJxSzlPYXp5SnMzQ0xYZ3YzNDRRcGZoTDlkbTZuREJPeXNWdWs3Z2E5UW40N1lkdTQ3RldEMkQ3b3NrSXdZRmdHbkgySXpabHg3MGZIeWtRN203eExzU1BLSlRScw?oc=5",
@@ -875,7 +905,7 @@
       "title": "Texas Gov.-Elect Gina Hinojosa Faces Backlash After Vowing to Defend Religious Freedom Following Mosque Fires: ‘Get Ready for Even More Islamification in Texas’",
       "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQcnBCTWFNX3FUVVhaYWpyblg0RGdKR3BfNlJENWgtNTgzR200R3V6SGZKYzlmQTFtOHc1VWEybkJxQW1RcF9MdEd1akhKc2FxeDlicDdZMzJPSjcta25DUUs1SUxBMThKWV9vYU1sZzRvOWkwUkpoTGNYSXdWdE9GWElCLURsbHM0dURfbFBVX3NCYUhnTkk5RnppQzVCLWlyTExHcldoUEwzVlktaDJTVV9FcFVtUi1waXd3WHZYRjRHcUdjOWk3ZjlOOEExTm1kcHNpMTQ4dF9WRWwtQUNacUZkcWhKTDFoYVhRU2MxYlNIVEtIT0I2UE1JMGFtc29RWXZwT3M2empiVm5yalYw?oc=5",
       "publisher": "The Nerd Stash",
-      "publishedAt": "2026-12-04T19:15:00+00:00",
+      "publishedAt": "2026-12-04T08:00:00+00:00",
       "scopes": [
         "Texas"
       ],
