@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T20:06:45.347641+00:00",
-  "checkedAt": "2026-12-31T20:06:45.347641+00:00",
+  "updatedAt": "2026-12-31T20:21:45.548253+00:00",
+  "checkedAt": "2026-12-31T20:21:45.548253+00:00",
   "status": "ok",
   "sources": [
     {
@@ -9,10 +9,10 @@
       "label": "Texas religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (Texas OR \"Fifth Circuit\" OR \"5th Circuit\") when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28Texas+OR+%22Fifth+Circuit%22+OR+%225th+Circuit%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-12-31T20:06:45.347641+00:00",
+      "checkedAt": "2026-12-31T20:21:45.548253+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-31T20:06:45.347641+00:00",
-      "count": 51
+      "lastSuccessAt": "2026-12-31T20:21:45.548253+00:00",
+      "count": 50
     },
     {
       "id": "national",
@@ -20,9 +20,9 @@
       "label": "United States religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (\"United States\" OR U.S. OR \"U.S. Supreme Court\" OR Congress OR federal) when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28%22United+States%22+OR+U.S.+OR+%22U.S.+Supreme+Court%22+OR+Congress+OR+federal%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2026-12-31T20:06:45.347641+00:00",
+      "checkedAt": "2026-12-31T20:21:45.548253+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-31T20:06:45.347641+00:00",
+      "lastSuccessAt": "2026-12-31T20:21:45.548253+00:00",
       "count": 23
     },
     {
@@ -32,9 +32,9 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2026-12-31T20:06:45.347641+00:00",
+      "checkedAt": "2026-12-31T20:21:45.548253+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-31T20:06:45.347641+00:00",
+      "lastSuccessAt": "2026-12-31T20:21:45.548253+00:00",
       "count": 0
     },
     {
@@ -44,9 +44,9 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2026-12-31T20:06:45.347641+00:00",
+      "checkedAt": "2026-12-31T20:21:45.548253+00:00",
       "status": "ok",
-      "lastSuccessAt": "2026-12-31T20:06:45.347641+00:00",
+      "lastSuccessAt": "2026-12-31T20:21:45.548253+00:00",
       "count": 0
     }
   ],
@@ -329,20 +329,6 @@
       "title": "Supreme Court Declines Challenge to Appellate Ruling, Allowing 10 Commandments in Classrooms",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOR3J4SklXdjBjR1VFNU8xTVBfSWNseGtoTXdGLTA3X1Z0VGhZRDk1aG5Mc05pdVZMMGFpNWVLZ3hjZGtCMHRZR181NnliMUZsYkNqLTF6SllpTEFHWXdmT25kUEtmWHM3VkN6TGVxX1RkbUg2Q0o1S01ZUXhkOWFxazVTeFlvdkNZQTdNajNQN0RmQVFibi1Ob0VVU3NYREFfZTR2ckpoZHcxdUVTRnF2UHdqRnhhNkhuaV9vdWJucGhQaEg4UEVramFxRUhmOHhiUEp3c0xoX294UQ?oc=5",
       "publisher": "The Presidential Prayer Team",
-      "publishedAt": "2026-12-15T08:00:00+00:00",
-      "scopes": [
-        "National"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "texas"
-      ]
-    },
-    {
-      "id": "76c0712f9c3ea595",
-      "title": "Supreme Court Leaves Ten Commandments Mandates in Public Schools",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVWZubVV5VV9sYkZVMkhESHNNeXpwaUtaQmxKMWh4QXl1dmdxRVZ4LWlYbWpEWTBYcWVyRnVIb3hBeFdWVEt6QTczQUJMVEthcXlNQi1IdWU0NlRNazBQNGlQaDh2UWl5YUFOdGQ5dUE4dGZfaU4xRDBxOHdQQ0JVQlYxZXk4RTdQUmoxMUNwYzVJU1I0TThfOUN4dw?oc=5",
-      "publisher": "Reason Magazine",
       "publishedAt": "2026-12-15T08:00:00+00:00",
       "scopes": [
         "National"
