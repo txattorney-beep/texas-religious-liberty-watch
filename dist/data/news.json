@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T02:05:53.404272+00:00",
-  "checkedAt": "2027-01-01T02:05:53.404272+00:00",
+  "updatedAt": "2027-01-01T02:14:34.055614+00:00",
+  "checkedAt": "2027-01-01T02:14:34.055614+00:00",
   "status": "ok",
   "sources": [
     {
@@ -9,10 +9,10 @@
       "label": "Texas religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (Texas OR \"Fifth Circuit\" OR \"5th Circuit\") when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28Texas+OR+%22Fifth+Circuit%22+OR+%225th+Circuit%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2027-01-01T02:05:53.404272+00:00",
+      "checkedAt": "2027-01-01T02:14:34.055614+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T02:05:53.404272+00:00",
-      "count": 47
+      "lastSuccessAt": "2027-01-01T02:14:34.055614+00:00",
+      "count": 49
     },
     {
       "id": "national",
@@ -20,10 +20,10 @@
       "label": "United States religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (\"United States\" OR U.S. OR \"U.S. Supreme Court\" OR Congress OR federal) when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28%22United+States%22+OR+U.S.+OR+%22U.S.+Supreme+Court%22+OR+Congress+OR+federal%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2027-01-01T02:05:53.404272+00:00",
+      "checkedAt": "2027-01-01T02:14:34.055614+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T02:05:53.404272+00:00",
-      "count": 23
+      "lastSuccessAt": "2027-01-01T02:14:34.055614+00:00",
+      "count": 24
     },
     {
       "id": "cns-texas-rss",
@@ -32,9 +32,9 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2027-01-01T02:05:53.404272+00:00",
+      "checkedAt": "2027-01-01T02:14:34.055614+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T02:05:53.404272+00:00",
+      "lastSuccessAt": "2027-01-01T02:14:34.055614+00:00",
       "count": 0
     },
     {
@@ -44,9 +44,9 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2027-01-01T02:05:53.404272+00:00",
+      "checkedAt": "2027-01-01T02:14:34.055614+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T02:05:53.404272+00:00",
+      "lastSuccessAt": "2027-01-01T02:14:34.055614+00:00",
       "count": 0
     }
   ],
@@ -252,6 +252,21 @@
       ]
     },
     {
+      "id": "c7af66f28338e0eb",
+      "title": "Oklahoma Voice: US Supreme Court declines to hear Ten Commandments cases from Louisiana, Texas",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMGF2Ty1DVld0ZXVEZWI4OGpTVjI1SFhqeGxBM3Z2WldEZlp6WWM3czJyX0stYlFsdENacFNDTnFCNkoybjhveTNBWjRmOUxvVFB1MDNRdFVob1JSbkltVGVPbUZhaGhQZEZ3d3BMSFEzU1JSM3psVElnSldHYVZMeHBKd2NCTVRtclhrcEFuUFY2dw?oc=5",
+      "publisher": "cnhinews.com",
+      "publishedAt": "2026-12-15T23:00:00+00:00",
+      "scopes": [
+        "National",
+        "Texas"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
+      ]
+    },
+    {
       "id": "30abce43b77f826f",
       "title": "Supreme Court leaves in place laws requiring Ten Commandments in public schools",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUzM0LTRuUnJMdXVsY01yQ1JydmtXa1hLU1gwTDRaWTh2SkU2UUJYRnRhYll1Z2RpVGJiXzIydjNuZ0NJSHhBRDY2Z3ZJQjRXZUx6eTZrOFREX2VYQ3hBMVJkelVJWU01Z0pHTUZQOTBTOXJwMzJ4cnZfQXNRVHdQNFdhLXFjaEJrbXpfdk5ncGFzbnRFcmhmN3BTcEdsbVZJRDhQWUtpQ0NjbXRYWm1sZTRUd2pXdk5EdHE1ZkI3TVFndw?oc=5",
@@ -425,21 +440,6 @@
       ]
     },
     {
-      "id": "db1a25993922bcff",
-      "title": "Texas Ten Commandments Lawsuits",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQLWluaGh3bjRqWkdYSmpaeWZYWnhsODFscG9wUkctei1IODNZbHBCTkQ0SmhOeXRCaXdPRGpESnlRYjl2djZlYjJEN2dWakdVYTd2VXVjdXZ6VTZWa0w4TVdJOUU4a181Z1RLU0dVbXFDalMtQjYtQ3lQc293a2dPZDZzV0FOUER3ZTQwSlNsaFpLVHEtN0pvQnBoYjV1ZFFOdko4?oc=5",
-      "publisher": "Americans United",
-      "publishedAt": "2026-12-14T08:00:00+00:00",
-      "scopes": [
-        "Texas"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "national",
-        "texas"
-      ]
-    },
-    {
       "id": "c834712e83913711",
       "title": "Supreme Court allows Ten Commandments laws in Texas, Louisiana",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYmlLU29tV29RLW5kUTVWQjg3UG5oUm9uaFdWQXEzUFBUTHFfMXlfWk5TRklyRmkwcGFNOEtaZXZKRnFNenA0WHJZVUVPNGdwNDlocFBTX3Z5UUtjM1B5cTdRYUsycHB0WHpLN3VBSU9rTkxyWGN1VHZIc19aQjd5V1Mxc081Ymp3YjBjMGhRNTZFOHFpdlhKZGM5d2FiV0lKZVZqWWNiQjHSAa4BQVVfeXFMUF9HQkE4WkJOOHZ3RW5NVmFnOE84UXc3UkJiTHBza01vUjBNSHhVUWZrS1Y2cVRuUlJfbjNobWl0U3owSC1HYWtKaDMxVk5hZ0VfRFkxejV1aVVQTU5qakh4Y3pDUlJyUFF1bzBkWm5sOU9CeWthRUJIYnlFZWc1TjcyeDA1NXp4YlZQcVNVLUEtZDVGdjJfeXFMVElyV2c5TWJrOEkyTHY0eFluUUxn?oc=5",
@@ -518,6 +518,21 @@
       "title": "Supreme Court won’t review challenges to Texas’ and Louisiana’s Ten Commandments laws",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdWEyQzl5V252aGxKUGx4Nm1WWW1EZmg0Qm5HcHVLR290c0EyeWpOZ1N5ZjhLMGNwWFRmeVB6QmkzTTEwMU42Q3NnYkFjV0haUGF2Mm0weWdROXBHeUJJYUtEcHZCRjE0NFNHbEoxc3o5c19DVmV6TjR2LTczaXc4UXIxNHBnMWlxRHlHZU1vcHl6TTJvbjBmdFdqYmJ5bkN2S3lJU1R4X1c4QQ?oc=5",
       "publisher": "MS NOW",
+      "publishedAt": "2026-12-14T08:00:00+00:00",
+      "scopes": [
+        "National",
+        "Texas"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
+      ]
+    },
+    {
+      "id": "27e1cc6293b3be35",
+      "title": "Supreme Court Lets Texas Post Ten Commandments in Classrooms (2)",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQd1NhZkpEcjlGNXl3VnM4aDl3Zl9WdUZoakNYM0Z3X2hfUnpRTHByX1Fac2w3TmNZZ0kydHdvdkVsN3hPX240MHRiMmw4Qm9HZ1VuUElkZ0k2aEk5YjZCNm5vNEpwVVB0ZURNT19FUm1VRFVxWVlwblVFUGo4R3dLRXYzLWsyZGFPVTRMeE9FV3JySFcyandRbllKZnRVWW1QQWlxREJlQW0?oc=5",
+      "publisher": "Bloomberg Law News",
       "publishedAt": "2026-12-14T08:00:00+00:00",
       "scopes": [
         "National",
@@ -661,6 +676,20 @@
       ]
     },
     {
+      "id": "85c012cf6a212e63",
+      "title": "SCOTUS Allows Ten Commandments In Every Classroom, But Not Books About LGBTQ+ People",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Pd2Z6MFZDUy0tRlFrNlpJZ3hmaEI4QkZ0a3J2VThVYzlscHFFaTRJU2VZN01LbzRLcDkwdDEwUDdwT3kzMVBKdWlRMnlWYnQ1eHR4LVhaMmNyVHFmbHdLR1NJeWxrS1lrRjlheWVwNEhoYXNsSWZV?oc=5",
+      "publisher": "Erin In The Morning | Substack",
+      "publishedAt": "2026-12-14T08:00:00+00:00",
+      "scopes": [
+        "National"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
+      ]
+    },
+    {
       "id": "214b25bfe7b77a58",
       "title": "SCOTUS Allows Texas and Louisiana To Display Ten Commandments in Classrooms",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaVQwV3dMVUNFVS1PSVNHcEo2bW54SXpDUHRvRmJjUnlEVHQ4eU9zdTlDRmRZLXpRMzVhdUoxQ0xvdzMxdjlaRGhldk5fMWVvRVk4dUlrVmRDRl9OMGlGVEl0YnpvdGZJUmswRXBudE93UU0xMWVYcVljTWl4MDRrazBPV1JIR1ZfVTMwcURPcEFoT3c0dEFSTlRyMXVBaXFlTGJ2YTE5Y0Z2TE8zZEM2MVlvS05nZmM?oc=5",
@@ -691,11 +720,39 @@
       ]
     },
     {
+      "id": "db1a25993922bcff",
+      "title": "Texas Ten Commandments Lawsuits",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQLWluaGh3bjRqWkdYSmpaeWZYWnhsODFscG9wUkctei1IODNZbHBCTkQ0SmhOeXRCaXdPRGpESnlRYjl2djZlYjJEN2dWakdVYTd2VXVjdXZ6VTZWa0w4TVdJOUU4a181Z1RLU0dVbXFDalMtQjYtQ3lQc293a2dPZDZzV0FOUER3ZTQwSlNsaFpLVHEtN0pvQnBoYjV1ZFFOdko4?oc=5",
+      "publisher": "Americans United",
+      "publishedAt": "2026-12-14T08:00:00+00:00",
+      "scopes": [
+        "Texas"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "national"
+      ]
+    },
+    {
       "id": "6040ec3c9ee449eb",
       "title": "Supreme Court Case on Religious Freedom Enjoys ‘Broad Support’",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9JRXV4LUpfNHEwdmVxSGpSWW9pd1NkMVAyZWk3MktYSllCUmc2WUE3dlRPandLZmZQLTZpbUNTSFFjTnhlUGoyVTF1LUhPS0pNNDI3dDNmZFlRWWEtalhjRjc0SkF1RkhvVzVNMTYxYXUycTVBbnY3LXBpdmw?oc=5",
       "publisher": "The Daily Signal",
       "publishedAt": "2026-12-11T08:00:00+00:00",
+      "scopes": [
+        "National"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "national"
+      ]
+    },
+    {
+      "id": "fafc5a9e8c869f4b",
+      "title": "Supreme Court hears religious liberty case regarding right to host prayer group",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVUJocm5iOG81eUdwdWVDamZYbTUyR3V3blp1MWVGQm9MT0g0Mkx4dGYzNElJWXVlX2hMaXp3WTQ4dGUwdXd1LUM0cklrQ3NhX0tFeDk3U2h5S05ud01wOVRFc1ExYjg3V1RzNUQ5akVFMUtEbWlXZThFZDdvWUtPZm5VZ1JzeTAteEEtNnhtM0ZMQ1pkVG01MWhDYnJKamlzNGgwaVh3?oc=5",
+      "publisher": "The Ethics and Religious Liberty Commission",
+      "publishedAt": "2026-12-10T18:17:47+00:00",
       "scopes": [
         "National"
       ],
@@ -766,20 +823,6 @@
       "title": "Supreme Court to hear case that pits zoning against religious liberty",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTTZLZ2ctdVFrUmtnSmRzQTRSSFRIVnRxLWY5LWxEaGRYUjZ2aW1LUVk1RHBHaHhIX0ZTZm5KX0xaaG5HOVZaS01uRW1lRGh0TUNJa0I1R0x6VVFfQ2N6Y2U4bkFJNGMtRWhHa2FUTHo2LWtfS0VYTC1iNUg1aE9Id1M1Zm9IZ0Z5YUVrTHBEVUY2dnQ2LWpCVzFvOTVKWlpjWGNpNnNIWDhYWUZ6?oc=5",
       "publisher": "Planetizen",
-      "publishedAt": "2026-12-10T08:00:00+00:00",
-      "scopes": [
-        "National"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "national"
-      ]
-    },
-    {
-      "id": "fafc5a9e8c869f4b",
-      "title": "Supreme Court hears religious liberty case regarding right to host prayer group",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV2o4WEZNNTYtQnpPX2doRkMzRE0tWl91YzFTLXUySE1aLXQ1Z0ZRN1I5QnBxYU12OXprSDF6cFVBbzZKc25PeUdPMTg0WEhlSHNZTGNvQUh6eG9YanJ2UE1pNGFWVW9HeWZtM2I5V2lhd2g3dWVKWHBnN0NRR3E1YWEtT3I2blUxZVpzODF4NWVPeGNuRUQwSnd3cXQxdTlmTGVYai04SXNEWjA?oc=5",
-      "publisher": "Biblical Recorder",
       "publishedAt": "2026-12-10T08:00:00+00:00",
       "scopes": [
         "National"
