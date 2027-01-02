@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T20:11:13.627155+00:00",
-  "checkedAt": "2027-01-01T20:11:13.627155+00:00",
+  "updatedAt": "2027-01-02T02:12:44.352258+00:00",
+  "checkedAt": "2027-01-02T02:12:44.352258+00:00",
   "status": "ok",
   "sources": [
     {
@@ -9,10 +9,10 @@
       "label": "Texas religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (Texas OR \"Fifth Circuit\" OR \"5th Circuit\") when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28Texas+OR+%22Fifth+Circuit%22+OR+%225th+Circuit%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2027-01-01T20:11:13.627155+00:00",
+      "checkedAt": "2027-01-02T02:12:44.352258+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T20:11:13.627155+00:00",
-      "count": 46
+      "lastSuccessAt": "2027-01-02T02:12:44.352258+00:00",
+      "count": 49
     },
     {
       "id": "national",
@@ -20,10 +20,10 @@
       "label": "United States religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (\"United States\" OR U.S. OR \"U.S. Supreme Court\" OR Congress OR federal) when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28%22United+States%22+OR+U.S.+OR+%22U.S.+Supreme+Court%22+OR+Congress+OR+federal%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2027-01-01T20:11:13.627155+00:00",
+      "checkedAt": "2027-01-02T02:12:44.352258+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T20:11:13.627155+00:00",
-      "count": 22
+      "lastSuccessAt": "2027-01-02T02:12:44.352258+00:00",
+      "count": 20
     },
     {
       "id": "cns-texas-rss",
@@ -32,9 +32,9 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2027-01-01T20:11:13.627155+00:00",
+      "checkedAt": "2027-01-02T02:12:44.352258+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T20:11:13.627155+00:00",
+      "lastSuccessAt": "2027-01-02T02:12:44.352258+00:00",
       "count": 0
     },
     {
@@ -44,9 +44,9 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2027-01-01T20:11:13.627155+00:00",
+      "checkedAt": "2027-01-02T02:12:44.352258+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-01T20:11:13.627155+00:00",
+      "lastSuccessAt": "2027-01-02T02:12:44.352258+00:00",
       "count": 0
     }
   ],
@@ -138,23 +138,9 @@
       ]
     },
     {
-      "id": "5c131f383da5b2dd",
-      "title": "Walberg, Cruz call on Supreme Court to take on religious liberty cases involving Maine Christian schools",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaTlsWi1zdzlINHpCNmpfWF9Yb3BpN0NMM1BZZThaTHBBTnRmZHkyTVZkN3BsVFZjdmZYc2ZBOEFKc2RWTlNnVV92Uzl6a3ViQndqRE13Tktxd3locTlHdVMwZndPb0dDRlBMOHdiRFZ5ZUwxTGdybWw2UDJQekhGdjJpTGxuUWU3cDZpdnF2OXREN05UdlAyR1JJX0Njb0RvZ2pEQW9ROENieGptbFU2dGNFNndKWEZCdnFkZnNfQWt6bDZwcldydkRIdFZqQms1WUl3?oc=5",
-      "publisher": "JNS",
-      "publishedAt": "2026-12-28T21:27:42+00:00",
-      "scopes": [
-        "National"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "national"
-      ]
-    },
-    {
       "id": "e2847e5d3855b1a8",
       "title": "Congress can shut down the persecutor lobby",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTnZ2b0NJOGVzaEh3dmgtSjd4RmJpLV9PYnVQQkFyLWdjbnVzSm1OMG9YTWlKSFdENmFRRGtRTEZneHVQOU5Na1o5SldmRDJhTVl6R0xvN2VEblZfaUVQU3plQXlZLUN0bTQ1NlQzanNSeXAxX2dLRG9SNjJBNGs1Y2FNU3Q4TE1QZ0g0?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTnZ2b0NJOGVzaEh3dmgtSjd4RmJpLV9PYnVQQkFyLWdjbnVzSm1OMG9YTWlKSFdENmFRRGtRTEZneHVQOU5Na1o5SldmRDJhTVl6R0xvN2VEblZfaUVQU3plQXlZLUN0bTQ1NlQzanNSeXAxX2dLRG9SNjJBNGs1Y2FNU3Q4TE1QZ0g00gGQAUFVX3lxTFBveDBLaW53bmNpT09FMHZqa0JfTFluakIxYUFSX1l1aFU1Vk9xWFZlZnZMbmpfZk1vc2M4R2Q4aldmakh4TnVyMTA1a090NHdYY0J2QWFycXhwbHc3M0hHVDNtZGZBdUVFU2w4Q0J3YzFYYi02T1V2QklyOHdLQ1RQQjFURXZrVUo2Ym9iRDBFMQ?oc=5",
       "publisher": "The Hill",
       "publishedAt": "2026-12-25T14:00:00+00:00",
       "scopes": [
@@ -290,6 +276,20 @@
       "scopes": [
         "National",
         "Texas"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
+      ]
+    },
+    {
+      "id": "8f6ca4a67e8c5d12",
+      "title": "Supreme Court Declines Challenge to Appellate Ruling, Allowing 10 Commandments in Classrooms",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOR3J4SklXdjBjR1VFNU8xTVBfSWNseGtoTXdGLTA3X1Z0VGhZRDk1aG5Mc05pdVZMMGFpNWVLZ3hjZGtCMHRZR181NnliMUZsYkNqLTF6SllpTEFHWXdmT25kUEtmWHM3VkN6TGVxX1RkbUg2Q0o1S01ZUXhkOWFxazVTeFlvdkNZQTdNajNQN0RmQVFibi1Ob0VVU3NYREFfZTR2ckpoZHcxdUVTRnF2UHdqRnhhNkhuaV9vdWJucGhQaEg4UEVramFxRUhmOHhiUEp3c0xoX294UQ?oc=5",
+      "publisher": "The Presidential Prayer Team",
+      "publishedAt": "2026-12-15T08:00:00+00:00",
+      "scopes": [
+        "National"
       ],
       "scopeVersion": 1,
       "feedIds": [
@@ -576,6 +576,21 @@
       ]
     },
     {
+      "id": "cf27625f5a31f3a7",
+      "title": "Supreme Court Refuses to Hear Case Challenging Ten Commandments in Texas Schools",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ3E4VnV5WWh3dW9Icm5HWTJkRldIUkFQcmcyMzZ1eHFCQ3FSSlpRYkxiS2djdVd1bnhZMkF6UC1KYTUtOVpjdHY0MDByZXQyWVJnVTVCcURPMzc2UTFfSVhHZDdEQ2F2TVhBdEtDVGI3QTFwcGV4V0N3SmVvWWhsa1V2dVpiVzdLaUtLTHcwQldhUkVNUEwxWUJGaWE3bmw0ZEQ2dUdLVl9LZWJiN1hLaA?oc=5",
+      "publisher": "Truthout",
+      "publishedAt": "2026-12-14T08:00:00+00:00",
+      "scopes": [
+        "National",
+        "Texas"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
+      ]
+    },
+    {
       "id": "170e13dd3af17ac4",
       "title": "Texas Ten Commandments Plaintiff: “We Are Devastated”",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTXBEQWRFbEZRUWtjRlVqVS1sQ0JxanRLTDdueWV1T2llekhwSDEzc05mZExLZDNUcFBWLU8ycjRUcGtPemhMRmZ5Z3JiODRiTnJ3VjRUM05HdmFYaklBVmJhV3lnRWVuNng5TjhkUkVIaVNUMzNfZUY4dXhwczkzZ000VWFWQzVidnUySGJB?oc=5",
@@ -648,6 +663,20 @@
       ]
     },
     {
+      "id": "85c012cf6a212e63",
+      "title": "SCOTUS Allows Ten Commandments In Every Classroom, But Not Books About LGBTQ+ People",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Pd2Z6MFZDUy0tRlFrNlpJZ3hmaEI4QkZ0a3J2VThVYzlscHFFaTRJU2VZN01LbzRLcDkwdDEwUDdwT3kzMVBKdWlRMnlWYnQ1eHR4LVhaMmNyVHFmbHdLR1NJeWxrS1lrRjlheWVwNEhoYXNsSWZV?oc=5",
+      "publisher": "Erin In The Morning | Substack",
+      "publishedAt": "2026-12-14T08:00:00+00:00",
+      "scopes": [
+        "National"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
+      ]
+    },
+    {
       "id": "214b25bfe7b77a58",
       "title": "SCOTUS Allows Texas and Louisiana To Display Ten Commandments in Classrooms",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaVQwV3dMVUNFVS1PSVNHcEo2bW54SXpDUHRvRmJjUnlEVHQ4eU9zdTlDRmRZLXpRMzVhdUoxQ0xvdzMxdjlaRGhldk5fMWVvRVk4dUlrVmRDRl9OMGlGVEl0YnpvdGZJUmswRXBudE93UU0xMWVYcVljTWl4MDRrazBPV1JIR1ZfVTMwcURPcEFoT3c0dEFSTlRyMXVBaXFlTGJ2YTE5Y0Z2TE8zZEM2MVlvS05nZmM?oc=5",
@@ -692,20 +721,6 @@
       ]
     },
     {
-      "id": "fafc5a9e8c869f4b",
-      "title": "Supreme Court hears religious liberty case regarding right to host prayer group",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVUJocm5iOG81eUdwdWVDamZYbTUyR3V3blp1MWVGQm9MT0g0Mkx4dGYzNElJWXVlX2hMaXp3WTQ4dGUwdXd1LUM0cklrQ3NhX0tFeDk3U2h5S05ud01wOVRFc1ExYjg3V1RzNUQ5akVFMUtEbWlXZThFZDdvWUtPZm5VZ1JzeTAteEEtNnhtM0ZMQ1pkVG01MWhDYnJKamlzNGgwaVh3?oc=5",
-      "publisher": "The Ethics and Religious Liberty Commission",
-      "publishedAt": "2026-12-10T18:17:47+00:00",
-      "scopes": [
-        "National"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "national"
-      ]
-    },
-    {
       "id": "a73d976497d5b950",
       "title": "Religious Freedom Or Religious Rule? From Afghanistan To Texas",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcE11c3NUYkd5OHBzTUpuakU2RmIzS3ZnZnl4YmlpVVlqTlpYLWVxeHNVR29oVkRmT2lDM0RpdFdDR0NtcnFHNjZGU1JSbi1qM0dVX09sRkhsXzNyNlZEbi1Eb2YxQnk0Mmx0OVBILW1YX084OGg1UUJxRk0tNWxIZGVpdmRYNVhZLUM1dzBnaUUtX1dHeW0tRmV1WUJOZw?oc=5",
@@ -716,7 +731,6 @@
       ],
       "scopeVersion": 1,
       "feedIds": [
-        "national",
         "texas"
       ]
     },
@@ -732,6 +746,34 @@
       "scopeVersion": 1,
       "feedIds": [
         "texas"
+      ]
+    },
+    {
+      "id": "fafc5a9e8c869f4b",
+      "title": "Supreme Court hears religious liberty case regarding right to host prayer group",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVUJocm5iOG81eUdwdWVDamZYbTUyR3V3blp1MWVGQm9MT0g0Mkx4dGYzNElJWXVlX2hMaXp3WTQ4dGUwdXd1LUM0cklrQ3NhX0tFeDk3U2h5S05ud01wOVRFc1ExYjg3V1RzNUQ5akVFMUtEbWlXZThFZDdvWUtPZm5VZ1JzeTAteEEtNnhtM0ZMQ1pkVG01MWhDYnJKamlzNGgwaVh3?oc=5",
+      "publisher": "The Ethics and Religious Liberty Commission",
+      "publishedAt": "2026-12-10T08:00:00+00:00",
+      "scopes": [
+        "National"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "national"
+      ]
+    },
+    {
+      "id": "b876a3ec77c6ff3c",
+      "title": "Supreme Court to hear case that pits zoning against religious liberty",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTTZLZ2ctdVFrUmtnSmRzQTRSSFRIVnRxLWY5LWxEaGRYUjZ2aW1LUVk1RHBHaHhIX0ZTZm5KX0xaaG5HOVZaS01uRW1lRGh0TUNJa0I1R0x6VVFfQ2N6Y2U4bkFJNGMtRWhHa2FUTHo2LWtfS0VYTC1iNUg1aE9Id1M1Zm9IZ0Z5YUVrTHBEVUY2dnQ2LWpCVzFvOTVKWlpjWGNpNnNIWDhYWUZ6?oc=5",
+      "publisher": "Planetizen",
+      "publishedAt": "2026-12-10T08:00:00+00:00",
+      "scopes": [
+        "National"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "national"
       ]
     },
     {
@@ -753,20 +795,6 @@
       "title": "U.S. Supreme Court justices press lawyer over Ohio city’s threat to halt prayer gathering",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPenpjSDVSOEZjVGdpQ0p4MDhTWTNjLTBpTWRFQW1EU1dsU016NlBXdDJnQXNiR1hBaXZueTBUNG5lMWFpNFRVdFV0U0dsLXFIMmZWMlpfT1ZzTkQyODlPZnZCQVpHN05sdHdPSlA1RVVmaFE3VDNpX0sycXBfekhSRldVRHZYRkxLV2tVZzB4bTlXRWx5WExFYUdLYjZwRm0xNGczcHlOYk1rWkc3NDJhcw?oc=5",
       "publisher": "EWTN News",
-      "publishedAt": "2026-12-10T08:00:00+00:00",
-      "scopes": [
-        "National"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "national"
-      ]
-    },
-    {
-      "id": "b876a3ec77c6ff3c",
-      "title": "Supreme Court to hear case that pits zoning against religious liberty",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTTZLZ2ctdVFrUmtnSmRzQTRSSFRIVnRxLWY5LWxEaGRYUjZ2aW1LUVk1RHBHaHhIX0ZTZm5KX0xaaG5HOVZaS01uRW1lRGh0TUNJa0I1R0x6VVFfQ2N6Y2U4bkFJNGMtRWhHa2FUTHo2LWtfS0VYTC1iNUg1aE9Id1M1Zm9IZ0Z5YUVrTHBEVUY2dnQ2LWpCVzFvOTVKWlpjWGNpNnNIWDhYWUZ6?oc=5",
-      "publisher": "Planetizen",
       "publishedAt": "2026-12-10T08:00:00+00:00",
       "scopes": [
         "National"
