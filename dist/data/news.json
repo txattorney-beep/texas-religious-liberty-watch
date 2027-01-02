@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-02T02:25:08.475352+00:00",
-  "checkedAt": "2027-01-02T02:25:08.475352+00:00",
+  "updatedAt": "2027-01-02T02:45:31.609867+00:00",
+  "checkedAt": "2027-01-02T02:45:31.609867+00:00",
   "status": "ok",
   "sources": [
     {
@@ -9,10 +9,10 @@
       "label": "Texas religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (Texas OR \"Fifth Circuit\" OR \"5th Circuit\") when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28Texas+OR+%22Fifth+Circuit%22+OR+%225th+Circuit%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2027-01-02T02:25:08.475352+00:00",
+      "checkedAt": "2027-01-02T02:45:31.609867+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-02T02:25:08.475352+00:00",
-      "count": 49
+      "lastSuccessAt": "2027-01-02T02:45:31.609867+00:00",
+      "count": 48
     },
     {
       "id": "national",
@@ -20,10 +20,10 @@
       "label": "United States religious liberty news",
       "query": "(\"religious liberty\" OR \"religious freedom\" OR \"free exercise\" OR \"religious discrimination\" OR \"church-state\") (\"United States\" OR U.S. OR \"U.S. Supreme Court\" OR Congress OR federal) when:30d",
       "url": "https://news.google.com/rss/search?q=%28%22religious+liberty%22+OR+%22religious+freedom%22+OR+%22free+exercise%22+OR+%22religious+discrimination%22+OR+%22church-state%22%29+%28%22United+States%22+OR+U.S.+OR+%22U.S.+Supreme+Court%22+OR+Congress+OR+federal%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-      "checkedAt": "2027-01-02T02:25:08.475352+00:00",
+      "checkedAt": "2027-01-02T02:45:31.609867+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-02T02:25:08.475352+00:00",
-      "count": 20
+      "lastSuccessAt": "2027-01-02T02:45:31.609867+00:00",
+      "count": 21
     },
     {
       "id": "cns-texas-rss",
@@ -32,9 +32,9 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2027-01-02T02:25:08.475352+00:00",
+      "checkedAt": "2027-01-02T02:45:31.609867+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-02T02:25:08.475352+00:00",
+      "lastSuccessAt": "2027-01-02T02:45:31.609867+00:00",
       "count": 0
     },
     {
@@ -44,9 +44,9 @@
       "url": "https://www.courthousenews.com/feed/",
       "publisher": "Courthouse News Service",
       "screen": "Texas/Fifth Circuit or national evidence required",
-      "checkedAt": "2027-01-02T02:25:08.475352+00:00",
+      "checkedAt": "2027-01-02T02:45:31.609867+00:00",
       "status": "ok",
-      "lastSuccessAt": "2027-01-02T02:25:08.475352+00:00",
+      "lastSuccessAt": "2027-01-02T02:45:31.609867+00:00",
       "count": 0
     }
   ],
@@ -152,6 +152,20 @@
       ]
     },
     {
+      "id": "63d2cd569f81c520",
+      "title": "Opinion - Congress can shut down the persecutor lobby",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUXNLaGo3MWFlQWRURUU4UTNSczBaVGl3T1UxNC15MWVYUDI2NGFWRzdxTVBDQ1RVbldpcktMVEx3UmZxT1JFYnF0UEtHWnM4Q05MLUFNUTZyd2tQb1Fiem84cWVsUVNCOHBPLUJyZ01xZnVPazg3X0JnUHNiVmJ6ckowUE9yMEU?oc=5",
+      "publisher": "AOL.ca",
+      "publishedAt": "2026-12-25T14:00:00+00:00",
+      "scopes": [
+        "National"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "national"
+      ]
+    },
+    {
       "id": "7864f67f3910098e",
       "title": "U.S. Senate confirms Cissie Graham Lynch as international religious freedom ambassador",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYW1MaENxUGtkY3pWZVpSVG5aMGgwWWdmcTVtcWZ3blR5ZU1YR1VyVk5IS1h1bUQ4S2hjbnA3ODV3VTRmalAzTVdBaXlhMkhOczZZYXB3Ynp2YW5aMUhqbjB1dTczWEtTRERhbHNwUzA5VFhoaFdfaVJZN1RHbHZBTmVwT0JiQmhqeVRLZXkyU2d4MnRqdTN1Tk1Ka0REcnBKRGRacU1QQjF3U2x4VDR6R3dvcXlsM3Jjd2Jr?oc=5",
@@ -171,6 +185,20 @@
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVDVWS25PRVVfSEhOY1o4SzVrWWNFanY3a0J1cFM5Zi10VmhTZHlkVmFMSWl0UW1yT0FBRnRESmZiNWZuc19sUTBQVEhuNm1YdGNIYlIwVFlrOEFaaVFfMmJfYmdJVWdsbWtpZk40eEpuaEdfT1dveV9ELS13T29pUHdfRk9vUHY5ZnFUS3N4ajJGYm1BRnRObm5KTE5lbTljQ091NnNSWG0xUnFnWHlCNGtwS1phd0xacjN3UVZweHBGNkZ0b2tuNTBNZkRKY1d4c1BCYUdLVFZIYlM5QW94V3lySkpLQQ?oc=5",
       "publisher": "Beliefnet",
       "publishedAt": "2026-12-21T22:30:30+00:00",
+      "scopes": [
+        "Texas"
+      ],
+      "scopeVersion": 1,
+      "feedIds": [
+        "texas"
+      ]
+    },
+    {
+      "id": "75d01a5dd884558e",
+      "title": "Ten Commandments Will Continue to Be Displayed in Texas Schools",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRjJ4OF9CMFlyRllXalJvZWl2STd1aWZCcEcySDJvLWNTeHZNNUdYTUVQaWVhZzFscTJhWGFmNG5UaGo1dkk0c3hGNGpmMU1WN3p6RFhBRlVYQi01d2dYNVFBZ1JLVERwSGxLd3I3Rk9jZkdiMk1laXR4UDlkRXJpRnRudHA5bkV6aWlNczgtcy1CYldCZW85M3p3?oc=5",
+      "publisher": "First Liberty Institute",
+      "publishedAt": "2026-12-18T21:24:52+00:00",
       "scopes": [
         "Texas"
       ],
@@ -276,20 +304,6 @@
       "scopes": [
         "National",
         "Texas"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "texas"
-      ]
-    },
-    {
-      "id": "8f6ca4a67e8c5d12",
-      "title": "Supreme Court Declines Challenge to Appellate Ruling, Allowing 10 Commandments in Classrooms",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOR3J4SklXdjBjR1VFNU8xTVBfSWNseGtoTXdGLTA3X1Z0VGhZRDk1aG5Mc05pdVZMMGFpNWVLZ3hjZGtCMHRZR181NnliMUZsYkNqLTF6SllpTEFHWXdmT25kUEtmWHM3VkN6TGVxX1RkbUg2Q0o1S01ZUXhkOWFxazVTeFlvdkNZQTdNajNQN0RmQVFibi1Ob0VVU3NYREFfZTR2ckpoZHcxdUVTRnF2UHdqRnhhNkhuaV9vdWJucGhQaEg4UEVramFxRUhmOHhiUEp3c0xoX294UQ?oc=5",
-      "publisher": "The Presidential Prayer Team",
-      "publishedAt": "2026-12-15T08:00:00+00:00",
-      "scopes": [
-        "National"
       ],
       "scopeVersion": 1,
       "feedIds": [
@@ -653,20 +667,6 @@
       "title": "Supreme Court leaves Ten Commandments school laws intact",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLVRVUEgtemI5Q3RLbFU0ODl3d0N1U1hSNHp3ZGJqYnJIX0RPRjJPWlpLYVlSSy1MTXF2aW9mZWxjVmF5MnRtM1hBeHVHU3JIQjJoSUhKLTNfZ2JXbnk0eUFmWkRRMzdQS2NHN180VGpQaXFzMmlpLUFMb1l5RGl2aC1YTWNrUk5oSzVV?oc=5",
       "publisher": "AOL.co.uk",
-      "publishedAt": "2026-12-14T08:00:00+00:00",
-      "scopes": [
-        "National"
-      ],
-      "scopeVersion": 1,
-      "feedIds": [
-        "texas"
-      ]
-    },
-    {
-      "id": "85c012cf6a212e63",
-      "title": "SCOTUS Allows Ten Commandments In Every Classroom, But Not Books About LGBTQ+ People",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Pd2Z6MFZDUy0tRlFrNlpJZ3hmaEI4QkZ0a3J2VThVYzlscHFFaTRJU2VZN01LbzRLcDkwdDEwUDdwT3kzMVBKdWlRMnlWYnQ1eHR4LVhaMmNyVHFmbHdLR1NJeWxrS1lrRjlheWVwNEhoYXNsSWZV?oc=5",
-      "publisher": "Erin In The Morning | Substack",
       "publishedAt": "2026-12-14T08:00:00+00:00",
       "scopes": [
         "National"
